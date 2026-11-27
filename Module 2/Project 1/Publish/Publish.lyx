@@ -1,0 +1,565 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Publish Project
+\end_layout
+
+\begin_layout Standard
+In this video I'll discuss the steps in publishing your Solar System project.
+ 
+\end_layout
+
+\begin_layout Standard
+Our objectives will be to gather screenshots,
+ compress the builds for distribution and publish the project on the Internet 
+\end_layout
+
+\begin_layout Standard
+There are many ways to publish games on the Internet including game sites such as itch.io,
+ GameJolt,
+ or Kongregate.
+ 
+\end_layout
+
+\begin_layout Standard
+We'll use itch.io to host our game for this assignment.
+ Lastly you'll provide the URL to the location of your project for assessment.
+\end_layout
+
+\begin_layout Standard
+The first thing that we want to do is gather a few screenshots for our published game.
+ There are several ways to capture screenshots such as tools built into the operating system.
+ On Windows you can use the Windows key Shift-S,
+ which brings up the snipping tool within Windows 11.
+\end_layout
+
+\begin_layout Standard
+On the Mac you have a similar functionality by using Command-Shift-5.
+ 
+\end_layout
+
+\begin_layout Standard
+You can also use third-party tools such as Snagit.
+ 
+\end_layout
+
+\begin_layout Standard
+For this project we want to grab a screenshot of our Unity project's hierarchy and your project assets just to make sure that you've followed good practices of naming and organizing your project within Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll go back to Unity here and get this so I can see my project hierarchy.
+ Maybe I'll open up the cascade so I can see everything organized.
+ 
+\end_layout
+
+\begin_layout Standard
+You can hold down the Windows key Shift-S which will bring up the option where we can use the rectangular mode.
+ If you're on the Mac hold down the Command key Shift-5 which will bring up a similar palette at the bottom of the screen where you can do the same sort of rectangular mode for selecting.
+ I can drag across the hierarchy and get a nice screenshot of that.
+ then I'm going to do that again.
+\end_layout
+
+\begin_layout Standard
+Once again,
+ Windows key Shift-S or Command-Shift-5 on the Mac and we can do our projects tab as well.
+ I'll drag across the projects tab showing the nicely assets and I get those screenshots.
+ 
+\end_layout
+
+\begin_layout Standard
+On Windows screenshots are put in your pictures folder within screenshots.
+ Those are some earlier screenshots I took and then the screenshots that I just took.
+\end_layout
+
+\begin_layout Standard
+On the Mac when you do screenshots by default they will be put in the downloads folder.
+ 
+\end_layout
+
+\begin_layout Standard
+Now go back to Unity.
+ I also want to grab a few screenshots of my game working or my solar system project working.
+ 
+\end_layout
+
+\begin_layout Standard
+To do that I could play the game maximized and use a similar process,
+ grabbing screenshots like I just did.
+ But for purposes of example,
+ I've included a screenshot utility script within the assets that makes this process quite a bit more elegant.
+ 
+\end_layout
+
+\begin_layout Standard
+Within the scripts,
+ you can see the screenshot utility script.
+ I'm going to create a new empty game object and call it my screenshot game object.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll drag the screenshot utility on that game object to attach the component.
+ You can see that the component has a couple properties.
+ One of them is to set your screenshot key.
+ It defaults to the S key.
+ You can change that if you want.
+ 
+\end_layout
+
+\begin_layout Standard
+Then there's also a scale factor.
+ Probably leave this as one.
+ If you made it two it will make the screenshot twice as large.
+ 
+\end_layout
+
+\begin_layout Standard
+If you need a higher resolution image or something like that you can do that.
+ 
+\end_layout
+
+\begin_layout Standard
+This is going to take a screenshot of the game view.
+ Make sure to set your resolution that you want the screenshot at.
+ Mine is selected to full HD 1920 by 1080 which is a pretty nice size.
+ I'm going to keep it on that option.
+ 
+\end_layout
+
+\begin_layout Standard
+A nice thing about this screenshot utility is that you don't have to play maximized and the resolution of your computer doesn't really matter or your monitor.
+ It will grab it at the size that you specify here.
+ 
+\end_layout
+
+\begin_layout Standard
+Now if I go ahead and play while playing I could tap the S key a couple times.
+ I'll center on the earth and tap the S key as it comes by.
+ Try to get one with a good comet coming by so I'll wait a couple moments and see if we can get a nice comet coming by.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll go ahead and stop.
+ We now have grabbed a couple screenshots.
+ I'll go back to my file system and go back to my project.
+ 
+\end_layout
+
+\begin_layout Standard
+So within my solar system project it actually created a screenshots folder and you can see my three screenshots right there.
+ It names them screenshot underscore and then the resolution 1920 by 1080 underscore 1,
+ 2,
+ and 3.
+ So I've got three nice screenshots there.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll open a new window and go into pictures,
+ screenshots and then take those two screenshots that I took earlier and move them into the same folder.
+ 
+\end_layout
+
+\begin_layout Standard
+Now I have everything contained here within my project screenshots folder.
+ 
+\end_layout
+
+\begin_layout Standard
+To prepare the builds for distribution we typically want to provide zip compressed archives of the builds.
+ So,
+ within the projects folder,
+ go to builds and pretend that these are final builds.
+ 
+\end_layout
+
+\begin_layout Standard
+On Windows I can right click on the Windows build and compress to zip file.
+ On the Mac right click on the folder and choose compress.
+ This will create a zip archive for us of the Windows build.
+ I could just call it Windows or whatever name you want.
+ I'm going to do the same process on the other two folders so that we ultimately will have three zip archives,
+ one for Windows,
+ one for Mac and one for WebGL.
+ 
+\end_layout
+
+\begin_layout Standard
+Now let's distribute or publish the game to the Internet.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to open my browser and navigate to itch.io.
+ If you already have an account go ahead and log in.
+ If not,
+ click register and go through the process of registering for an itch.io account.
+ 
+\end_layout
+
+\begin_layout Standard
+I already have a login so I'm going to log in.
+ 
+\end_layout
+
+\begin_layout Standard
+Once you log in make sure you're on your dashboard and in your projects tab.
+ 
+\end_layout
+
+\begin_layout Standard
+Currently I don't have any projects in this account so I'm going to create a new project.
+ 
+\end_layout
+
+\begin_layout Standard
+This is where you're going to specify all the details for your project.
+ I'm going to call mine my solar system.
+ 
+\end_layout
+
+\begin_layout Standard
+You could provide a different URL if you wanted to.
+ I'll just go with the default.
+\end_layout
+
+\begin_layout Standard
+This is ultimately the URL that is going to be at for me.
+ 
+\end_layout
+
+\begin_layout Standard
+You can give a short description whatever you want to put here.
+ 
+\end_layout
+
+\begin_layout Standard
+I set an awesome interactive model of the solar system.
+ 
+\end_layout
+
+\begin_layout Standard
+We can specify what it is.
+ I'm just going to say it's a game that you can play,
+ the type of project,
+ if it's a downloadable typically I would pick HTML because I'm going to provide WebGL and downloadable options.
+ 
+\end_layout
+
+\begin_layout Standard
+For release status you can say if it's released or if it's in development,
+ if it's the prototype and that sort of thing.
+ I'll just say that this is in development.
+ 
+\end_layout
+
+\begin_layout Standard
+For price for this class I recommend choosing no payment.
+ We're not going to pay to grade your projects.
+ These are just tutorial learning projects so you probably don't need to get paid or even get donations for them but that is an option in the future with Itch.
+ 
+\end_layout
+
+\begin_layout Standard
+You can put projects up and charge for them or ask for donations related to them.
+ 
+\end_layout
+
+\begin_layout Standard
+Under uploads is where we're going to upload the builds that we made.
+ Notice that it's asking for zip archives.
+ So I'm going to choose upload and navigate into my Unity projects,
+ into my solar system then into builds.
+ 
+\end_layout
+
+\begin_layout Standard
+Make sure that you're getting the final version in this case,
+ not the tutorial.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll go ahead and choose my Windows zip archive,
+ not the folder and open that,
+ which will upload it to Itch.
+ 
+\end_layout
+
+\begin_layout Standard
+Once it is uploaded I can pick the platform.
+ This is the Windows icon so I'll choose that and it's an executable.
+ Then I'm going to upload again and this time I'll choose the Mac zip archive and upload that.
+ I'll choose the Apple icon for that.
+ 
+\end_layout
+
+\begin_layout Standard
+Then,
+ last but not least,
+ I'll upload the WebGL zip archive.
+ This one's going to be a little bit different.
+ I'm going to choose this file will be played in the browser.
+ 
+\end_layout
+
+\begin_layout Standard
+Now,
+ down below for WebGL you can specify the viewport dimensions,
+ how big you want it to be.
+ Mine was actually 960 by 600 based on the dimensions that we set up in the player settings for WebGL.
+ You can set whatever you want there or just go with the defaults.
+ 
+\end_layout
+
+\begin_layout Standard
+Down here I can provide a description.
+ I provided a little description here.
+ I said that this is my solar system project and added the following elements.
+ I listed the modifications that I made and then put a little bit of credits.
+ 
+\end_layout
+
+\begin_layout Standard
+This would also be a great place to reference any assets that you used from the asset store or things like that.
+ You can specify genre.
+ You can specify tags.
+ Feel free to do that.
+ I'm just going to skip that for now.
+\end_layout
+
+\begin_layout Standard
+Any additional instructions?
+ This visibility option we're going to change later.
+ 
+\end_layout
+
+\begin_layout Standard
+Over on the side is where we upload our screenshots.
+ We can upload a cover image.
+ Back in my screenshots folder within my project I'll just pick my first image of the project and make that the cover.
+ The 1920 by 1080,
+ I believe it scales it down,
+ so it's going to look fine.
+ It might have clipped it a little bit but you can change that if you want to.
+ Then I can add screenshots.
+ I want to add my hierarchy because the assignment asked for it.
+ Typically you wouldn't do this in a normal game but here for this learning initial tutorial we're doing this for project one.
+ So I've got the hierarchy,
+ I've got the projects then I can add a couple screenshots from the game.
+ I'll add my additional three screenshots.
+ Then I'm going to save and view the page which will bring it up here on itch.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see there's the game view here which if I click will load WebGL and run it.
+ It's got my description,
+ it's got the downloads here and so forth.
+\end_layout
+
+\begin_layout Standard
+Notice that it doesn't have the screenshots which is a little bit odd.
+ Itch.io by default doesn't show screenshots so I need to edit the theme and then on the side where it says layout,
+ where it says screenshots,
+ I need to change this to sidebar so I'll change that to sidebar and save.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice that there's some other properties that you can specify for color schemes and things like that.
+ 
+\end_layout
+
+\begin_layout Standard
+Now that I've got my screenshots here on the sidebar,
+ which is what I want so users can see this.
+\end_layout
+
+\begin_layout Standard
+Now that we've got that set I'll go back and edit the game one last time.
+ 
+\end_layout
+
+\begin_layout Standard
+I need to go to the very bottom and change the visibility.
+ 
+\end_layout
+
+\begin_layout Standard
+Because it was in draft,
+ that means only I could really view it but I want to make this public now so others can see it.
+ 
+\end_layout
+
+\begin_layout Standard
+If you click configure settings you can say check this unlisted in search and browse.
+ 
+\end_layout
+
+\begin_layout Standard
+Because this is a learning project I don't really want to show the entire itch community this thing.
+ Later on when you make games that you do want to share with others you wouldn't check this option.
+ But for purposes of this project,
+ my solar system project,
+ I probably want to check this unlisted in search and browse then if I save this it will change the visibility access to public.
+ 
+\end_layout
+
+\begin_layout Standard
+People can now view it.
+ If I view the page you can see the result of that.
+ Double check that everything is good here.
+ I recommend trying to download the build to make sure that it actually works.
+\end_layout
+
+\begin_layout Standard
+If you're on Mac download your Mac version and make sure it works,
+ Windows respectively.
+ 
+\end_layout
+
+\begin_layout Standard
+Maybe check if the WebGL works if you're providing a WebGL build then,
+ last but not least,
+ you copy the URL out right there from the browser.
+ 
+\end_layout
+
+\begin_layout Standard
+You can take this URL and share it with your friends and your family.
+ You can post it on socials if you want to and of course you can use it for the assignment.
+\end_layout
+
+\begin_layout Standard
+So congratulations,
+ you've just published the project to the Internet.
+ 
+\end_layout
+
+\begin_layout Standard
+The solar system is not truly a game but it was an important learning tool and a stepping stone to our first full-fledged game which is the goal of our next project.
+\end_layout
+
+\begin_layout Standard
+As you finish your project the most important thing is to follow the instructions of the assignment in terms of the required modifications,
+ what builds you should include,
+ what screenshots to include,
+ how to compress your builds,
+ how to publish the project to the Internet and how to turn it in.
+ 
+\end_layout
+
+\begin_layout Standard
+Please re-read the assignment while you go through these steps.
+\end_layout
+
+\end_body
+\end_document

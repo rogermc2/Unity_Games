@@ -1,0 +1,427 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Player Visual Setup
+\end_layout
+
+\begin_layout Standard
+In this video we're going to set up the visual representation of the player.
+\end_layout
+
+\begin_layout Standard
+The first thing that we're going to do is ditch the sample scene.
+ If you open the scenes folder notice that we have a sample scene provided to us.
+ This was created when we created our original project using the 2D core template.
+ So I'll right click on this and select delete to get rid of it.
+ 
+\end_layout
+
+\begin_layout Standard
+Then I'm going to create a new scene.
+ One little shortcut to put something right in a folder is that we can right click on the folder itself,
+ go down to create and create a scene which is created right in the folder.
+\end_layout
+
+\begin_layout Standard
+I'm going to name this scene level one because it's going to be my level one scene.
+ 
+\end_layout
+
+\begin_layout Standard
+Then let's open that scene by double clicking on it.
+ We don't want to save the previous sample scene that we have open here so I'll say don't save that since we just deleted it.
+ 
+\end_layout
+
+\begin_layout Standard
+Lastly I like to rename my scenes folder as we did in the solar system project.
+ So I'll right click on that and rename.
+ I'm going to add an underscore in front of that which brings it right to the top so that when everything is sorted alphabetically the underscore scenes are the first things that we see so that we can quickly see our scenes at the top of assets and switch between them once we have multiple scenes.
+ 
+\end_layout
+
+\begin_layout Standard
+Now that we have a level one scene we can start building the player in it.
+\end_layout
+
+\begin_layout Standard
+The first step to doing this is putting together the player's representation.
+\end_layout
+
+\begin_layout Standard
+If we navigate within the assets and open the art folder and then the player folder you can see that we have a player sprites asset.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to click on that and we can look at the various import settings.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice that the texture type is set to sprite and if we scroll down there's a preview at the bottom.
+ I could pull this up and get a preview.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice that this one 2D asset actually has three different versions of a ship in it.
+ Each of these versions ultimately will represent a sprite.
+ 
+\end_layout
+
+\begin_layout Standard
+Because the texture type is set at sprite it has already done that for us.
+ If you click the little cascade you can see that we have three sprites.
+ If I click on them in the inspector we can see each of these sprites.
+ You can see that they're roughly the same.
+ 
+\end_layout
+
+\begin_layout Standard
+There are just some lights that light up and so forth.
+\end_layout
+
+\begin_layout Standard
+I'll select the first sprite in the list then hold down the shift key and select the last sprite.
+ This will select all three sprites at the same time.
+ With all three selected I'll drag them into either the hierarchy or the scene.
+ I'll drop it into the hierarchy which will open a file explorer window prompting you to save a new animation that has been created from that operation.
+ 
+\end_layout
+
+\begin_layout Standard
+In the file explorer I'll navigate within art and we've already created an animation folder for this so I'll go in that.
+ Then we have a player folder so I'll go into that.
+ Then we need to name this animation.
+ I'll call this player idle and hit save.
+\end_layout
+
+\begin_layout Standard
+That created the file within animations,
+ player and you can see the player idle animation there.
+ 
+\end_layout
+
+\begin_layout Standard
+Now we can see a second file here called player sprites underscore zero.
+ This is actually what Unity calls an animation controller.
+ 
+\end_layout
+
+\begin_layout Standard
+The name's a little confusing,
+ so I'll click on it and rename it as just player.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice that in the hierarchy we also created a game object.
+ If I select that it also has a cryptic name so I'll rename it.
+ We can right click,
+ select rename and rename it as player.
+ 
+\end_layout
+
+\begin_layout Standard
+You can also rename in the inspector at any time.
+ You can also click on something and move the mouse down slightly and then we get our insertion point and rename that way.
+ So there's multiple ways of doing these things.
+ 
+\end_layout
+
+\begin_layout Standard
+We've got our player game object created.
+ Let's save the scene.
+ On Windows that would be control S.
+ On the Mac it would be command S.
+ 
+\end_layout
+
+\begin_layout Standard
+Now let's look at the player game object so select that.
+ Let's go through some of the components on it so that we understand them a bit.
+\end_layout
+
+\begin_layout Standard
+The first component of a game object is always the transform component.
+ It includes the position,
+ the rotation and the scale of the game object.
+ 
+\end_layout
+
+\begin_layout Standard
+The second component on the player is a sprite renderer component which is important because it determines what sprite is displayed and how it's displayed.
+\end_layout
+
+\begin_layout Standard
+Notice that the first property is the actual sprite.
+\end_layout
+
+\begin_layout Standard
+If you tap on a thing that is already targeted it will select it over in the project view.
+ So that's a quick way to see what it is.
+ Once I do that I can select it over here and get the preview in the inspector.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll go back to the player object.
+ The third component on this game object is the animator component.
+ 
+\end_layout
+
+\begin_layout Standard
+The first property specifies the animator controller we just created which we renamed as player.
+ You can always click on the little question mark icon at the top of any of these components to open the reference documentation and read more about the various settings and what they do.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's just play our scene.
+ I'll hit the play button to go into play mode.
+ If you look closely in the game view you'll be able to see that our sprite is actually animated.
+ You can increase the scale if you want to see it cycling through those three frames,
+ those three sprites to create this simple animation.
+ 
+\end_layout
+
+\begin_layout Standard
+Now exit play mode by hitting the play button again.
+ 
+\end_layout
+
+\begin_layout Standard
+Unity provides various animation editing tools.
+\end_layout
+
+\begin_layout Standard
+If we go to window and go down to animation we can pick the animation window which opens that window which has lots of different UI in it.
+ 
+\end_layout
+
+\begin_layout Standard
+We can dock these windows within our editor.
+ 
+\end_layout
+
+\begin_layout Standard
+Whenever you're going to be using a tool often rather than have it as a floating window it's nice to kind of dock it.
+ 
+\end_layout
+
+\begin_layout Standard
+I like to put the animation window docked down here,
+ if I drag onto the tab and then let it go it makes a new tab down in this panel.
+ 
+\end_layout
+
+\begin_layout Standard
+So I can switch between the game view tab and the animation tab.
+ 
+\end_layout
+
+\begin_layout Standard
+If you're not already selected make sure to click on the player so that we're looking at the animation on the player.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that the player idle animation is set here.
+ If there were multiple animations we would see all of them if we click this little dropdown menu we could create a new one here but let's just stick on player idle for now.
+\end_layout
+
+\begin_layout Standard
+If you look at the first row here it says player sprite and if I click the little dropdown it will show the sprite at each keyframe in the timeline.
+ 
+\end_layout
+
+\begin_layout Standard
+If you hit play in the animation window you can see it loop over those frames and if you look in the scene view and zoom in you can see that it is  looping through each of those frames.
+ I'll stop this.
+ 
+\end_layout
+
+\begin_layout Standard
+We'll come back and look at the animation interface more later.
+ 
+\end_layout
+
+\begin_layout Standard
+We can do a lot of things,
+ add keyframes,
+ modify things,
+ add additional properties beyond the sprite that change over time,
+ for example.
+ 
+\end_layout
+
+\begin_layout Standard
+For now,
+ let's go to window once again,
+ go down to animation and pick the second thing in the list which is the animator.
+ 
+\end_layout
+
+\begin_layout Standard
+It's common to confuse animation which is the window that we just looked at and the animator.
+ So let me choose animator.
+\end_layout
+
+\begin_layout Standard
+This will open up the animator window which I  already have docked.
+ If you don't,
+ it might come up as a floating window like this.
+ And just like we did with the animation window,
+ you can grab the tab and drag it and drop it.
+ You can also drop it in this view above,
+ parallel to the scene view.
+ So I can switch between the scene view and the animator.
+ And this way,
+ I could kind of have the animator and the animation window open at the same time because you often use these in parallel.
+ Now the animator window shows a state diagram of the last selected animator controller.
+ In our current case,
+ this would be the player controller.
+ Each state of the animation is represented by these orange boxes.
+ And currently,
+ we only have one state.
+ You can actually use your scroll wheel to zoom in and zoom out.
+ So let me do that.
+ And you can click the center scroll wheel to actually pan around this.
+ So we can see that one state.
+ You can click and drag these around to reorganize.
+ Like I said,
+ currently,
+ we only have one animation,
+ the player idle animation clip that we just looked at in the animation view down below.
+ Notice there's an arrow from the entry rectangle to the player idle state.
+ This means that when the animator starts,
+ it transitions immediately to the player idle state.
+ And if we actually hit play up here,
+ you can see the animator demonstrate what is happening as the game plays.
+ Right now,
+ it is very simple because we just have the one player idle state.
+ And you can see the sort of looping through that state.
+ Of course,
+ while these are playing,
+ you can switch back and forth between the tabs.
+ They're all fully functional.
+ And once again,
+ we'd have to select the player to see this clip.
+ When the game is playing,
+ it doesn't actually play the animation down here.
+ That would be a separate operation within that window.
+ But if I go back to animator,
+ once again,
+ we can see that sort of transition.
+ Now the animator is another interface we'll discuss much more later.
+ For now,
+ let's go ahead and stop and save our scene.
+\end_layout
+
+\end_body
+\end_document

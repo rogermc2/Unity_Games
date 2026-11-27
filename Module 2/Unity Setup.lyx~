@@ -1,0 +1,500 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Unity Setup
+\end_layout
+
+\begin_layout Standard
+In this video,
+ we'll walk through the process of setting up your workstation with Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+Our objectives will be to download the Unity Hub,
+ set up your Unity account and install the Unity Editor,
+ so we're ready to start using Unity to develop games.
+ 
+\end_layout
+
+\begin_layout Standard
+The first thing to do is open our web browser and direct it to the Unity website which is at unity.com.
+ This is the homepage for Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+Unity is constantly updating it,
+ so your current view may differ from my pre-recorded view.
+ 
+\end_layout
+
+\begin_layout Standard
+We'll use this site from time to time to access various resources and get in touch with the Unity community and we'll talk more about these things later.
+\end_layout
+
+\begin_layout Standard
+For now,
+ we want to download Unity.
+ Up at the top right there is a Download Unity option.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll go ahead and click that.
+ 
+\end_layout
+
+\begin_layout Standard
+If you're not logged into your Unity account this will bring up a Create Account page.
+ You need to create a Unity account to get access to Unity.
+ There's no cost to create a Unity account.
+ 
+\end_layout
+
+\begin_layout Standard
+If you don't yet have a Unity account click your desired option to create an account such as Continue with Email and go through the steps to create an account.
+ 
+\end_layout
+
+\begin_layout Standard
+I already have an account,
+ so I'll click Sign In down here and sign in to my Unity account.
+ 
+\end_layout
+
+\begin_layout Standard
+Once signed in to a Unity account the Download Unity page should come up.
+\end_layout
+
+\begin_layout Standard
+As an aside,
+ if you click the Licensing link you can see different Unity plans and costs.
+ 
+\end_layout
+
+\begin_layout Standard
+Most of the versions of Unity are essentially the same in terms of the software but there is a difference in terms of cost and what additional services come with the license.
+ 
+\end_layout
+
+\begin_layout Standard
+In this course we'll use the Unity Personal Edition which is free and more than sufficient for learning and developing games as a student,
+ hobbyist or indie game developer.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's go back to the Download Unity page.
+ 
+\end_layout
+
+\begin_layout Standard
+This page outlines the steps to getting up and running with Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+There are versions of Unity for Mac OS,
+ Linux and Windows.
+ 
+\end_layout
+
+\begin_layout Standard
+The page should detect what operating system that you're on.
+ 
+\end_layout
+
+\begin_layout Standard
+The installation process is nearly identical on Windows and Mac OS.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll primarily demonstrate on Windows but highlight any major differences on Mac.
+ 
+\end_layout
+
+\begin_layout Standard
+First,
+ you need to download Unity Hub.
+\end_layout
+
+\begin_layout Standard
+Unity Hub is an application that allows you to manage your Unity Editor installations and Unity projects.
+\end_layout
+
+\begin_layout Standard
+Let's download and install it now.
+ You most likely,
+ if you're on Windows,
+ will click the X64 button.
+ 
+\end_layout
+
+\begin_layout Standard
+If you're on Mac you'll probably click the Apple Silicon button.
+ 
+\end_layout
+
+\begin_layout Standard
+Depending on your desired platform click the appropriate option.
+ 
+\end_layout
+
+\begin_layout Standard
+I happen to be on an ARM64 Windows computer so I'll click that.
+ This will download the EXE and I'll go ahead and open that and run the Unity Hub setup.
+ 
+\end_layout
+
+\begin_layout Standard
+Of course,
+ this will walk me through the wizard installation here on Windows.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to verify that I want to install and go through the licensing agreement,
+ pick the location and go ahead and click install.
+ 
+\end_layout
+
+\begin_layout Standard
+Now you can see my install is complete.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to keep this run Unity Hub checked and say finish which will directly launch the Unity Hub.
+\end_layout
+
+\begin_layout Standard
+Unity Hub will start you on the Get Setup tab which will walk you through the process of getting set up.
+\end_layout
+
+\begin_layout Standard
+However,
+ since we want a specific version of the Unity Editor we'll not follow the steps shown there.
+\end_layout
+
+\begin_layout Standard
+The first thing we need is a license to use Unity.
+ Click the Licenses tab.
+ 
+\end_layout
+
+\begin_layout Standard
+This will show you if you already have a license or not.
+\end_layout
+
+\begin_layout Standard
+If you don't have a license shown here you can get a license by clicking Add License.
+ You'll want to get the Unity Personal License.
+\end_layout
+
+\begin_layout Standard
+Go ahead and follow the steps to get a license if you need one.
+\end_layout
+
+\begin_layout Standard
+Once you have a license to use Unity you'll need to install the Unity Editor.
+\end_layout
+
+\begin_layout Standard
+Within the Unity Hub select the Installs tab to see what versions of the Unity Editor that you have installed on your computer.
+\end_layout
+
+\begin_layout Standard
+Of course,
+ since this is a fresh install you can see I have no installs.
+ 
+\end_layout
+
+\begin_layout Standard
+For this course I want to make sure everyone uses the same version of Unity so you will be synced with my lessons and with each other.
+ 
+\end_layout
+
+\begin_layout Standard
+Check the course website for what version of Unity we are currently using in this course.
+ 
+\end_layout
+
+\begin_layout Standard
+For purposes of example in this video I'll choose Unity 2022.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll click Install Editor.
+ This will show various options that I can directly click Install for but the option that I want is not in this list so I'll go to the Archive tab and click the Download Archive option.
+\end_layout
+
+\begin_layout Standard
+This will direct my web browser to the Unity Download Archive page and you can see all the different versions of Unity through time.
+\end_layout
+
+\begin_layout Standard
+I'm going to go ahead and click on 2022.
+ 
+\end_layout
+
+\begin_layout Standard
+I am a Unity Personal Edition user so I don't want the Enterprise and Industry only options so I'll scroll down to the first option that doesn't have that which happens to be Unity 2022.3.62f3.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll click Install which will then start the process of installing in Unity Hub.
+ 
+\end_layout
+
+\begin_layout Standard
+Make sure to select the version of Unity specified within the course assignment.
+ 
+\end_layout
+
+\begin_layout Standard
+If you use a different version than specified in the course proceed at your own risk.
+ 
+\end_layout
+
+\begin_layout Standard
+Some of the projects may not work if you're not using the proper version of Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+So back here in Unity Hub you can see it's about to install Unity 2022.3 LTS and then the specific version number here.
+\end_layout
+
+\begin_layout Standard
+Within the Add Modules window,
+ we select the modules that we want to install.
+\end_layout
+
+\begin_layout Standard
+One of the options is to install a version of Visual Studio so I've got that selected here.
+ You can also pick which platforms you want to support.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that there's quite a few platforms here.
+ For purposes of this class,
+ we mostly want the Mac build support the WebGL build support and the Windows build support.
+\end_layout
+
+\begin_layout Standard
+You're welcome to include other modules but they're not necessary for this course.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll click Continue and agree to whatever comes up here then click Install.
+ 
+\end_layout
+
+\begin_layout Standard
+Unity Hub will begin the process of downloading what I just selected and installing it.
+ 
+\end_layout
+
+\begin_layout Standard
+Up at the top you can see that there's a Download Options.
+ If I click on that it will show me the current progress of the install.
+\end_layout
+
+\begin_layout Standard
+It may take a while to download and install all the components depending on the speed of your internet connection and your hardware.
+ 
+\end_layout
+
+\begin_layout Standard
+On Windows,
+ during the installation for Visual Studio Community,
+ you can pick different options and one of those is under the Gaming section and I'm going to pick Game Development with Unity then click Install on that.
+ 
+\end_layout
+
+\begin_layout Standard
+Okay,
+ I now have this version of the Unity Editor installed.
+ 
+\end_layout
+
+\begin_layout Standard
+Using Unity Hub,
+ you can actually have multiple versions of Unity installed.
+ 
+\end_layout
+
+\begin_layout Standard
+For example,
+ I can click the Install Editor button again to add another version of Unity or I can click the Locate button to locate a version of Unity that is already installed on my drive but not yet added to the Unity Hub.
+ 
+\end_layout
+
+\begin_layout Standard
+Why would you want multiple versions of Unity?
+ 
+\end_layout
+
+\begin_layout Standard
+If you have a project that started in one version of Unity you may not want to update it to a newer version of Unity as doing so may break the project.
+ 
+\end_layout
+
+\begin_layout Standard
+For learning purposes in this course I recommend sticking with the version of Unity that I specified for this course's projects.
+ 
+\end_layout
+
+\begin_layout Standard
+If you start a project on your own at some point you may want to install a different,
+ perhaps newer version of Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+From the Unity Hub,
+ you can access all the versions of Unity that you've got installed.
+ 
+\end_layout
+
+\begin_layout Standard
+Within Unity Hub,
+ beyond the Installs tab,
+ the other part you'll use a lot is the Projects tab.
+\end_layout
+
+\begin_layout Standard
+This is where you'll manage your projects throughout the course.
+ 
+\end_layout
+
+\begin_layout Standard
+There's also a Learning tab,
+ which has additional lessons that you can take and there's a Resources tab where you can explore additional Unity resources such as the Unity Manual.
+ 
+\end_layout
+
+\begin_layout Standard
+For now we have Unity Hub installed,
+ a Unity account created,
+ logged into a license to use Unity and our version of Unity installed.
+ 
+\end_layout
+
+\begin_layout Standard
+We are ready to start using Unity for game development.
+ 
+\end_layout
+
+\end_body
+\end_document

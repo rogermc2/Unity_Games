@@ -1,0 +1,310 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+More Levels
+\end_layout
+
+\begin_layout Standard
+In this video,
+ we'll go over how to add more levels to the game.
+ 
+\end_layout
+
+\begin_layout Standard
+Start by opening the main menu scene.
+\end_layout
+
+\begin_layout Standard
+Open the cascade on the main menu game object to see that we've got a canvas.
+\end_layout
+
+\begin_layout Standard
+If I open that we've got various screens.
+ Right now we're actually looking at the main menu but let me open up the level select and that has various buttons.
+\end_layout
+
+\begin_layout Standard
+So let me disable the main menu so that it goes away and let's enable the level select so we see what that looks like.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see when I enable that it's got the level one button turned on.
+\end_layout
+
+\begin_layout Standard
+If you select on that and look at it in the inspector you can see that it set up the actual button component with an on click and when we click it targets the button itself and on that has a script called a level load button script and we pass the name of the level to load.
+ In this case,
+ level one.
+ 
+\end_layout
+
+\begin_layout Standard
+Now you can see we've got two other buttons here,
+ one for level two and one for level three but they're disabled by default.
+ 
+\end_layout
+
+\begin_layout Standard
+So let's go ahead and select level two and enable it turning it on.
+ 
+\end_layout
+
+\begin_layout Standard
+So you can see that level two shows up and,
+ in our scene view,
+ we can tap F to zoom to that if we wanted to see it in the scene view.
+ 
+\end_layout
+
+\begin_layout Standard
+If we scroll down on the button itself you can see that it targets that same level load button script and specifies level two as the scene that it should load.
+ 
+\end_layout
+
+\begin_layout Standard
+So now we can quickly load a level two,
+ of course there's a level three that we can also turn on and if you wanted a fourth or fifth level you would duplicate one of these buttons and make the necessary changes.
+ 
+\end_layout
+
+\begin_layout Standard
+So let me go ahead now that I've got that level two turned on.
+\end_layout
+
+\begin_layout Standard
+I'm going to go to its parent which is the level select.
+ I don't want to show this initially so I'll disable that.
+ 
+\end_layout
+
+\begin_layout Standard
+But I do want to show the main menu initially so I'll re-enable that and get back to the way we were.
+ And let's go ahead and save our main menu.
+ 
+\end_layout
+
+\begin_layout Standard
+To add more levels to our game we need to first create scenes for them.
+ 
+\end_layout
+
+\begin_layout Standard
+If we don't want to start completely from scratch we can duplicate an existing level in the project folder.
+ 
+\end_layout
+
+\begin_layout Standard
+As we've got our level one scene I could use that as a template.
+\end_layout
+
+\begin_layout Standard
+So I'm going to go ahead and duplicate that.
+ So I hit control D on Windows or command D on the Mac.
+ But you can duplicate by using the hotkey.
+ So we've got a level one and then a level one space up.
+ So obviously we want to rename this.
+ 
+\end_layout
+
+\begin_layout Standard
+So let's go ahead and rename this one as level two.
+ 
+\end_layout
+
+\begin_layout Standard
+The button that we set up,
+ our level two button,
+ is set up to go to the scene named level two,
+ no spaces.
+ 
+\end_layout
+
+\begin_layout Standard
+Now that we have a level two scene we need to include it in our build settings for it to work.
+ Not only when we do a build,
+ but it also needs to be in there even when we test in the editor.
+ So let me go to file,
+ build settings,
+ and let's just drag and drop the level two scene into the build settings.
+ So we've got all three scenes here now and I'll close that.
+ 
+\end_layout
+
+\begin_layout Standard
+Now we need to add our level two to the rest of the gameplay loop.
+ So if you remember when we made our gameplay loop the first time our level one just cycles back to the main menu when you beat it.
+ So we need to change that.
+\end_layout
+
+\begin_layout Standard
+I'll go into level one and then look at our in-game UI and then at our level victory screen because that's what pops up when you beat the level.
+ If I cascade it out you'll see the next level button.
+ If I look over in the inspector for that and go down you can see that it does that level load button command where it's going to load the main menu.
+ So in this case,
+ within level one,
+ when I beat level one rather than go to the main menu I want to go to level two.
+ So I'll do an override on the prefab there to go to level two rather than the main menu.
+ 
+\end_layout
+
+\begin_layout Standard
+Level two was based on that original prefab.
+ So when you beat level two it'll go back to the main menu.
+ 
+\end_layout
+
+\begin_layout Standard
+If down the road you wanted to add a level three you would go to level two and change this next level button to go to level three.
+ Let's save our scene here.
+ 
+\end_layout
+
+\begin_layout Standard
+Our level two should now be in our entire gameplay loop.
+ 
+\end_layout
+
+\begin_layout Standard
+Go back to the main menu and hit play.
+ If I hit new game it should show load level one which you can see at the top of the menu that I'm in level one.
+ I'll try to beat this quickly.
+ Okay,
+ we get the level complete.
+ Next level.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll tap on next level and it's going to look the same because we just duplicated it.
+ But now I'm in level two,
+ you can see that up there.
+ I can beat this level quickly and when that comes up,
+ if I hit next level,
+ it should go back to the main menu,
+ which it does.
+ 
+\end_layout
+
+\begin_layout Standard
+We should also check our level select.
+ I'll go into that.
+ You can see that we have a level two button.
+ If I tap on that it should go right to level two which it does.
+ 
+\end_layout
+
+\begin_layout Standard
+Now exit play mode.
+ Our complete gameplay loop now works with both levels in.
+ Of course,
+ the level is just a placeholder for demonstration.
+ As you expand your game you'd want to go back to your level two and make it different from your level one.
+\end_layout
+
+\end_body
+\end_document

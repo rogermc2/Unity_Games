@@ -1,0 +1,437 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Setup Score
+\end_layout
+
+\begin_layout Standard
+In this video we'll start to set up our user interface starting with the score.
+ 
+\end_layout
+
+\begin_layout Standard
+Unity supports multiple methods for creating a user interface.
+ IMGUI or Intermediate Mode Graphical User Interface is the original code-based UI system in Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+The original Unity Editor was written using IMGUI.
+ Most people do not use this system anymore unless they're building extensions to the Unity Editor.
+\end_layout
+
+\begin_layout Standard
+UI Toolkit is the newest UI system in Unity.
+ It is inspired by standard web formats such as HTML and CSS to create UI elements.
+ It may become the recommended way to create UI in Unity in the future but it's still missing some key features.
+\end_layout
+
+\begin_layout Standard
+The third method is the Unity UI Package or UGUI.
+ This is a game object-based UI system that uses the canvas as its organizing element.
+ 
+\end_layout
+
+\begin_layout Standard
+By default a canvas is a 2D overlay to put user interface elements within.
+ It can hold objects such as text,
+ images and buttons.
+ 
+\end_layout
+
+\begin_layout Standard
+We'll be using UGUI in this project.
+\end_layout
+
+\begin_layout Standard
+Click on the canvas game object.
+ Notice that it has a canvas component on it,
+ a canvas scaler component and a graphic raycaster component.
+ These are the default components that will be on most canvas game objects.
+ We'll leave the settings alone for now and start adding the UI we want to the canvas.
+ Then we'll come back and look at some of the components on the canvas.
+ 
+\end_layout
+
+\begin_layout Standard
+If you right-click on the canvas it brings up the add option.
+ We want to create a new UI -> Select Text -> Text Mesh Pro.
+ You'll get a little warning that says that we need to import the Text Mesh Pro essentials package.
+ Text Mesh Pro is a package that is provided by Unity.
+ It's a third-party package that they acquired and now ships with Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+We need to bring that into our project the first time that we use this.
+ So click this import essentials button and it will go through the process of importing that into our project.
+ We don't need the examples and extras so just close this.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice that we have a new Text Mesh Pro folder in our assets.
+ There should now be a text TMP object as a child of our canvas.
+ Within the scene view you probably can't see that game object but can see it in the game view.
+ 
+\end_layout
+
+\begin_layout Standard
+The reason you can't see it in the scene view is that your canvas is actually a very large thing.
+ 
+\end_layout
+
+\begin_layout Standard
+If you click F or if tap F on the keyboard it's going to zoom to this object in the scene.
+ 
+\end_layout
+
+\begin_layout Standard
+If you use your mouse wheel to scroll out you can see that the actual game is a little small area in the left bottom corner of the canvas.
+ The big box is the canvas that represents the 2D overlay screen.
+ Right here is our text object.
+ 
+\end_layout
+
+\begin_layout Standard
+We're going to use this text game object to hold our score.
+ So rename it from text to Score Text to make it more descriptive.
+ Now look at its components.
+ One of the primary components is the Text Mesh Pro text component.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to make the preview area a little smaller here to get more visibility.
+ 
+\end_layout
+
+\begin_layout Standard
+The first option that I'm going to do is set the text of this component.
+ I'll change it from new text to score:
+ 0 because it is going to be,
+ our score indicator.
+ One of the things that we can set is a font asset.
+ 
+\end_layout
+
+\begin_layout Standard
+Text Mesh Pro comes with a couple of fonts to choose from.
+ One of the things that you can do is provide a visual style in your game that uses your own fonts or third party fonts.
+\end_layout
+
+\begin_layout Standard
+As we are making a retro sort of 2D shooter game we've included a font for use within the assets folder.
+ 
+\end_layout
+
+\begin_layout Standard
+Within Art->UI Elements there is a Fonts subfolder in which there's a font called Mana Space.
+ 
+\end_layout
+
+\begin_layout Standard
+This font is actually a TrueType font which is a common font format that can be found on the internet.
+ We acquired this and there's a license file that saying that we have the rights to use this in the project.
+ 
+\end_layout
+
+\begin_layout Standard
+Unfortunately Text Mesh Pro does not support TrueType fonts directly so we need to convert the TrueType font into a Text Mesh Pro friendly font.
+ 
+\end_layout
+
+\begin_layout Standard
+We do this by right clicking on manaspc and then Create->Text Mesh Pro->Font Asset.
+ Based on the font being selected it allows us to create a new font asset.
+ It created a new asset called manaspace SDF.
+\end_layout
+
+\begin_layout Standard
+As you find TrueType or OpenType fonts on the internet and want to use them within Unity with Text Mesh Pro a common thing that you'll need to do is convert it into a Text Mesh Pro font asset.
+ 
+\end_layout
+
+\begin_layout Standard
+Now that we have our Text Mesh Pro compatible font asset this font is ready to use.
+ 
+\end_layout
+
+\begin_layout Standard
+We can customize a few settings to make it look a little bit better since this is a retro sort of pixel aesthetic.
+ 
+\end_layout
+
+\begin_layout Standard
+We don't want it to have smooth edges.
+ We want it to be more pixelated.
+ So with that font selected one of the things that we can look at is the Atlas Render Mode.
+ You'd really need to read the documentation to understand all these things but just follow along here.
+ I'm going to switch this to SDF as the mode of rendering.
+ Down below you need to click Apply to make that change take effect.
+ This will remove some of the blurriness in the font.
+\end_layout
+
+\begin_layout Standard
+One other thing that we can do is remove the blurriness and make this more pixelated is if you drop the little cascade beside manaspace SDF and select Mana space Atlas the one with the brick icon.
+ In the inspector there is a filter mode setting and it's set to bilinear.
+ Select that and switch it to point which will make it more of like a pixelated sort of rendering.
+ Whenever you want to be exact pixels for filter mode,
+ switch it to point.
+ 
+\end_layout
+
+\begin_layout Standard
+If you want more like anti-aliasing one of the other options is typically okay.
+ I'll switch it to point which will further reduce the blurriness of the font making it pixel perfect.
+ Depending on your font you may not need to do these last few steps but I just wanted to make this look the way we want it to look.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's go back to our score text object.
+ I'm going to reset my layout back to favorite as I moved the panes around a little bit.
+ 
+\end_layout
+
+\begin_layout Standard
+Going back to my score text game object under the canvas we can select our font asset now so I'll hit the little target symbol next to Font Asset and pick the mana space font and you can see it changed in our game view and has a sort of pixelated looking font.
+ 
+\end_layout
+
+\begin_layout Standard
+If your text isn't white already you can change the color under vertex color and pick whatever color you want.
+ I actually want white as it's to be over a dark space background.
+ So I've got that set there.
+\end_layout
+
+\begin_layout Standard
+I want this in the upper corner of my game view.
+ So with the game object selected you can see the outline of the overall canvas.
+ I want to move it up in the corner so I'll change the move tool and drag it up here in the corner.
+ 
+\end_layout
+
+\begin_layout Standard
+Okay,
+ we'll make some changes later but for now let's just put it up there in the corner.
+\end_layout
+
+\begin_layout Standard
+Now that we have our score text created let's add a text object for our high score.
+ A shortcut is,
+ as we want to use essentially the same settings here with the font asset and the color,
+ I'll duplicate Score Text.
+ So I'll right click Score Text,
+ duplicate and rename it to high score.
+ Of course it's overlapping the other one so I'll move it down a little bit and then change the text that's displayed to High Score:
+ 0.
+ Notice that it actually wraps here and that's defined by this yellow box that defines basically the size of this,
+ the width and height that you can see in the rect transform component at the top of this UI asset.
+ I can grab the little anchor point here and drag it out until it doesn't wrap anymore.
+ Now let's save our scene.
+ 
+\end_layout
+
+\begin_layout Standard
+The last thing that we want to do is get our score and high score to update correctly.
+ 
+\end_layout
+
+\begin_layout Standard
+Fortunately,
+ we have some scripts to do this for us.
+ 
+\end_layout
+
+\begin_layout Standard
+Click on the score text game object and go down to the bottom of the inspector then choose add component.
+ 
+\end_layout
+
+\begin_layout Standard
+We provided a score display script.
+ So start typing score and see the score display script here so select that.
+ 
+\end_layout
+
+\begin_layout Standard
+One of the settings is the actual display text which is essentially itself so we can drag itself onto this spot.
+ So that's the score display script.
+ We'll target that when it's updating the score.
+ 
+\end_layout
+
+\begin_layout Standard
+Basically what this script does is update the score display when the game manager tells it to do so.
+\end_layout
+
+\begin_layout Standard
+For example,
+ when the player shoots an enemy the player get points for that so the score is updated which will then update what's shown in the score text property.
+ 
+\end_layout
+
+\begin_layout Standard
+Hit the play mode to see how this works.
+ Okay,
+ I killed the enemy.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that I went from zero to five.
+ So everything is working there.
+ The game manager recognized and updated the score.
+ Then the score display script updated the actual property here.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see in the inspector under the TextMeshPro component the actual text now says score five.
+ And of course,
+ I'm in play mode,
+ as soon as I hit stop,
+ this will reset back to score zero.
+ Okay,
+ the high score is set up in a similar manner.
+ So if I select the high score text game object,
+ I can click on add component,
+ and I want to add the high score display script.
+ Since I was already searching for score,
+ it shows up here and I'll go ahead and select that.
+ And once again,
+ it's one property is the display text.
+ And we want to set the target to be the TextMeshPro object that we want to update.
+ In this case,
+ it's itself.
+ So I can drag the high score text onto that,
+ and it will target that TextMeshPro component on this game object.
+ And let's go ahead and enter play mode again to test this.
+ And you can see as soon as the game starts,
+ it actually updated it.
+ And it just says hi colon five.
+ So my mistake earlier for adding in score,
+ but you can see it pulls this because it remembers from the previous game,
+ you know,
+ it saved that as sort of a preference that we had acquired five points previously.
+ So it immediately updates that.
+ And of course,
+ the score is back to zero.
+ If I kill this enemy,
+ I get five there.
+ And there's only one enemy,
+ so we can't go above five at this point.
+ Let me go ahead and stop that.
+ And I'll go ahead and update the default from high score to just high colon zero.
+ So it looks similar to the way the script is set up in terms of what it replaces when it actually gets a high score.
+ Okay,
+ let's go ahead and save our scene.
+\end_layout
+
+\end_body
+\end_document

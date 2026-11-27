@@ -1,0 +1,261 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+In this video,
+ we're going to start setting up the controls for our player and take our first look at the console window.
+ Back in our project once again,
+ we have our level one scene open.
+ I'm going to switch to the scene view once again and the game view.
+ Our player is visible in the scene,
+ but this is a game and we want it to be interactive.
+ Interactivity is created in Unity using pieces of code called scripts.
+ These scripts are written in the C sharp programming language.
+ We aren't going to make you write any scripts just yet.
+ Instead,
+ we provided you with several scripts to get started.
+ If we navigate in our assets to the scripts folder,
+ let me go ahead and close that and open scripts and look into the player subfolder,
+ you will see a controller script here.
+ We want to attach this controller script to our player game object and we can do that in several ways.
+ One of them is to just drag and drop that onto the player.
+ If we click on the player now,
+ we can see we've got a new component attached,
+ the controller script component.
+ We can see it has a bunch of different settings for us to mess with.
+ Now the controller script isn't set up completely yet,
+ but if we enter play mode,
+ we can see what happens.
+ Now the player sort of flips there,
+ but it doesn't actually move in response to any input,
+ you know,
+ neither the WASD keys nor the arrow keys nor moving the mouse around,
+ but eventually we'll set it up to do this.
+ Now if you're a programmer,
+ your first instinct might be to open the script and start reading,
+ but fortunately for us,
+ we don't have to do that just yet.
+ Most of the scripts that we've provided will tell you what's wrong through descriptive warnings and errors in what's called the console window in Unity.
+ Now you can open the console window in a number of ways under the window menu here,
+ but the common most fastest way is using the very bottom of the Unity interface.
+ You can see this message here in red.
+ This is actually the last message in the console window and if I tap on this,
+ it actually brings up the console window.
+ The console window has a lot of options to help you in debugging what is going wrong.
+ On the top of the interface,
+ there are several toggles for various output types that get sent to the console window.
+ They're over here.
+ From left to right,
+ you can see the first one is our debug output.
+ Currently it's zero.
+ There's no debug output.
+ Now these would be statements that Unity's internal debugging would send to the console.
+ The second is warnings.
+ You can see there's one warning currently.
+ This tells us any issues that probably won't crash the game,
+ but they're warnings for us and we may want to fix them if we need to.
+ And the last is the errors and you can see I've got lots of errors here,
+ 999 plus,
+ which are usually issues that will prevent your game from running properly.
+ So these are probably the most important ones when we see them pop up in the console window.
+ Now on the top left is a clear button.
+ You can see we've got a lot of things here.
+ If I clear it,
+ it restarts and you can see since I'm playing,
+ it's constantly generating messages here.
+ Let me actually stop playing for a moment and you can see now when I clear it,
+ we don't get new messages here.
+ Now if you click the little cascade dropdown here,
+ this will bring up a menu where you can see we've got clear on play,
+ which basically means when we hit the play button,
+ it will actually clear it,
+ clear on build and clear on recompile.
+ I generally like to leave these things turned on,
+ but you can adjust them if you so choose.
+ The next option is collapse.
+ Remember we had 999 plus messages before.
+ Collapse will collapse identical entries into one.
+ So let me go ahead and turn this on and then hit play again.
+ Now you can see that we don't get,
+ you know,
+ lots and lots and lots of messages here in the console window.
+ We just have two messages and this number over here tells you how many times that error occurred.
+ So you can see we're getting lots of them,
+ but it doesn't mess up our display.
+ Now after that is the error on pause button,
+ which pauses playback whenever there's an error.
+ If I actually tap this,
+ it's going to immediately pause the game because I'm getting errors continually.
+ Now I typically personally leave this off unless I want to be very aware of when an error occurs.
+ I like to always kind of pay attention to the console window,
+ either have it up or look at the bottom line here to see if something pops up.
+ But if you kind of miss those things,
+ you might want to click error on pause,
+ which basically once again,
+ whenever there's an error,
+ you know,
+ one of these red indications,
+ it will actually pause the game.
+ So it really draws attention to like,
+ hey,
+ an error just happened.
+ And the last button here in the console window is the editor.
+ Now we're going to just ignore this for now,
+ but you can explore it on your own time if you so choose.
+ Now if we clear the console window once again,
+ and you know,
+ stop from playing.
+ So everything is cleared.
+ Let me go ahead and hit play again.
+ And let's actually look at the console log.
+ Now the first thing that we have is a warning.
+ When debugging,
+ we almost always want to look at what's first or what's on top.
+ This is because issues and errors tend to cascade,
+ meaning that the first problem often causes additional problems down the road.
+ So if I actually click on this,
+ notice that we get more details on it down below.
+ If you read the warning,
+ it says an input action does not have a binding set.
+ Make sure that each input action has a binding set or the controller will not work.
+ This warning is generated by the controller script.
+ You can see that right here,
+ you know,
+ at an asset scripts player controller.cs.
+ So that is the controller script that we just attached to the player.
+ And it actually gives a line number as well,
+ line 106.
+ So once again,
+ this is a great way to quickly find where there's a warning or where there's an error.
+ You can actually click on this and it will open the script and bring you to that line number so you can help diagnose that.
+ Now we're not actually going to do that right now.
+ We're just going to kind of look at this.
+ Now if we look at the next error,
+ once again,
+ we can read about it,
+ we can read where it occurs and so forth.
+ You can see that it occurs,
+ you know,
+ later on in that script at line 166.
+ And this is sort of a cascade where,
+ you know,
+ it causes additional problems.
+ Now once again,
+ often when we're debugging,
+ we want to look at the first thing because these latter issues in this case are actually caused by the first issue.
+ In this case,
+ we see the warning and we know what's wrong.
+ We need to set up the input actions or the bindings for our script.
+ This is the topic of our next video.
+ But for now,
+ I'm going to go ahead and stop playing and I'll turn off the error on pause option and close the console window.
+ Once again,
+ you can always get back to it by clicking down here.
+ And I'm going to go ahead and save my scene.
+\end_layout
+
+\end_body
+\end_document

@@ -1,0 +1,206 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Modify The Project
+\end_layout
+
+\begin_layout Standard
+Now that we've completed most of the tutorial portion of the Solar System project,
+ it's your turn to take the reins and modify the project to make it your own.
+ Our objectives will be to Back up the tutorial project so we can return to it if we make a mistake.
+ Expand and modify the project to make it your own.
+ Do final testing of the project.
+ Create the final builds and test the builds.
+ Okay,
+ the first thing that I want to do after I finish effectively the tutorial part of the assignment and before I move on to the modifications is I want to back up my project so I can return to my work.
+ To back up a project in Unity,
+ remember that the project itself is contained within the project folder.
+ So all of these files,
+ all of these folders,
+ make up my project.
+ Now if you go to your project folder and you notice there's a temp folder,
+ that means that Unity is actually still running.
+ So if I go back to Unity and close Unity and go back,
+ notice that temp folder goes away.
+ So there's no really reason to back up that temp folder.
+ Okay,
+ so if I go one level back to the Unity projects folder,
+ you can see my Solar System folder there.
+ And here in Windows 11,
+ I can simply copy that folder and then paste it.
+ And that will make a duplicate of that folder.
+ Now if you're on a Mac,
+ you could just simply right-click on the folder and choose the duplicate option.
+ It will effectively do the same thing.
+ So now I've got a Solar System copy.
+ You might want to rename this something like Solar System Tutorial or whatever you want to call it.
+ So now I've got basically an exact copy of what was in the Solar System folder called Solar System Tutorial.
+ Once again,
+ I'm going to start on my modifications.
+ And if I ever had a problem,
+ I could go back to the Solar System Tutorial.
+ Now within Unity Hub,
+ you can see in projects,
+ I've only got the one project.
+ Now if I wanted to open the original project,
+ you can choose this open option and then navigate in your file system here within my Unity projects folder.
+ I could go into that folder and then say open.
+ It's going to add that project to my list and then it's going to open it in Unity.
+ Okay,
+ here I've got my Solar System Tutorial project.
+ This one I actually don't want to modify.
+ I want to keep that the way it is.
+ So let me go ahead and close that,
+ go back to my Unity Hub and then launch the other one,
+ the Solar System project.
+ Now if anything ever disappears from Unity Hub,
+ you might have relocated it.
+ Because if you relocate a project from its path,
+ it will forget where it is.
+ And you could do that same process,
+ you know,
+ using open,
+ locate where the new path is and then add that project here to Unity Hub.
+ Okay,
+ Unity is launching in the background.
+ So in terms of modifying this project,
+ definitely follow the instructions in the assignment to make the modifications required.
+ Modifying the project,
+ of course,
+ is on you.
+ So I will not be making a video walking you through how to do those modifications.
+ But once again,
+ refer to the assignment instructions and follow them closely.
+ And while making modifications,
+ continue to test iteratively within the Unity Editor.
+ Always make sure the game is working as you expect and resolve any issues as they pop up.
+ Once you make the modifications,
+ the next step would be to create the final builds of the project,
+ including all the modifications.
+ So we made the builds before in the build and test video.
+ You would want to,
+ of course,
+ go back to the build settings and,
+ you know,
+ make a new WebGL build,
+ make a new Windows build and a new Mac build of your final project.
+ For brevity purposes,
+ I'll just use the builds that I already created in the previous steps since I'm not actually doing the modifications.
+ Builds should work the same as they do in the editor,
+ as I mentioned before,
+ but that is not always the case.
+ So you should also test your builds once they're made,
+ particularly before you deliver the project.
+ Okay,
+ if I go back to the file system within the Solr system,
+ I've got my builds folder.
+ I've got my builds made and we're ready to publish them to the Internet.
+ This is the topic of the next step.
+\end_layout
+
+\end_body
+\end_document

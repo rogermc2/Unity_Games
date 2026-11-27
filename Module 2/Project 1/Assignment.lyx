@@ -1,0 +1,296 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Solar System Assignment
+\end_layout
+
+\begin_layout Section
+Overview
+\end_layout
+
+\begin_layout Standard
+In this assignment you will complete the Solar System Unity project which will demonstrate your understanding of the Unity editor,
+ creating and positioning game-objects,
+ apply behaviors,
+ creating and applying materials,
+ adding lighting and audio,
+ adjusting cameras,
+ building the project,
+ building the projects and packaging it for sharing.
+\end_layout
+
+\begin_layout Section
+Instructions
+\end_layout
+
+\begin_layout Standard
+Follow along with the videos that accompany this lesson to build the basis of your Solar System project.
+\end_layout
+
+\begin_layout Standard
+Add at least three additional planets,
+ such as Mercury,
+ Venus,
+ and Mars complete with materials,
+ behaviors,
+ and audio.
+\end_layout
+
+\begin_layout Standard
+Adjust the position of the planets to be representative of a simple (partial) model of the solar system.
+\end_layout
+
+\begin_layout Standard
+Adjust the two cameras and the comet spawner,
+ if necessary,
+ so it looks how you want it to look.
+\end_layout
+
+\begin_layout Standard
+Optionally make other modifications to your project such as adding additional objects to the scene.
+ 
+\end_layout
+
+\begin_layout Standard
+This is not required but feel free to be creative,
+ have fun,
+ push yourself,
+ differentiate your project and impress your fellow learners!
+\end_layout
+
+\begin_layout Standard
+Ideally create Windows,
+ MacOS,
+ and WebGL builds of the project (but at least 2 out of 3).
+ 
+\end_layout
+
+\begin_layout Standard
+NOTE:
+ For WebGL,
+ make sure to select "Decompression Fallback" in the "Publishing Settings" within "Player Settings" prior to building WebGL.
+ 
+\end_layout
+
+\begin_layout Standard
+Some computer configurations have trouble building to WebGL particularly if you use non-English characters in your file structure.
+ If this is the case,
+ Windows and MacOS builds will suffice.
+\end_layout
+
+\begin_layout Standard
+Test that your build works.
+\end_layout
+
+\begin_layout Standard
+NOTE:
+ Ideally you can test on all platforms but you should test at least one (Windows or MacOS).
+ 
+\end_layout
+
+\begin_layout Standard
+NOTE:
+ It is difficult to test WebGL games locally due to security features in the browser.
+ You can test WebGL once you submit the build to itch.io below.
+\end_layout
+
+\begin_layout Standard
+Create a ZIP compressed archive of each of the build folders.
+ 
+\end_layout
+
+\begin_layout Standard
+To create a zip archive in MacOS you can right-clicking on a folder and then select "Compress" from the contextual menu.
+\end_layout
+
+\begin_layout Standard
+Create a page on itch.io for your game.
+\end_layout
+
+\begin_layout Standard
+Include a screenshot of your scene hierarchy with all parent game objects opened to show your scene organization.
+\end_layout
+
+\begin_layout Standard
+If you need instructions on how to grab screenshots,
+ check out the reading that follows.
+\end_layout
+
+\begin_layout Standard
+Include a screenshot of your project assets with all folders opened to show your asset organization.
+\end_layout
+
+\begin_layout Standard
+Include the builds created above.
+\end_layout
+
+\begin_layout Standard
+For Windows and Mac builds make sure to select "Executable" and select the corresponding platform.
+ 
+\end_layout
+
+\begin_layout Standard
+For WebGL make sure to click "This file will be played in the browser".
+ 
+\end_layout
+
+\begin_layout Standard
+Include a description of the modifications made AND your game credits ("Created by ...").
+\end_layout
+
+\begin_layout Standard
+Optionally include a cover image.
+\end_layout
+
+\begin_layout Standard
+Set the "Release Status" to "Released".
+\end_layout
+
+\begin_layout Standard
+Set the Pricing to "No Payment"
+\end_layout
+
+\begin_layout Standard
+Save the page and click "View page"
+\end_layout
+
+\begin_layout Standard
+Make sure the screenshots show by clicking on "Edit Theme" and set the "Screenshots" layout to "Sidebar" and save.
+\end_layout
+
+\begin_layout Standard
+Click "Edit Game" again and set the Visibility to "Public".
+ 
+\end_layout
+
+\begin_layout Standard
+You can also check "Unlisted in search & browse".
+\end_layout
+
+\begin_layout Standard
+Make any other desired modifications.
+\end_layout
+
+\begin_layout Standard
+Save the page and then click "View page" to bring up what your players will see.
+\end_layout
+
+\begin_layout Standard
+Submit the URL to your itch.io game page to the peer review assignment.
+\end_layout
+
+\begin_layout Standard
+You are responsible for ensuring that you've submitted correctly according to these instructions.
+ 
+\end_layout
+
+\begin_layout Standard
+Test your submission on another computer if possible.
+\end_layout
+
+\end_body
+\end_document

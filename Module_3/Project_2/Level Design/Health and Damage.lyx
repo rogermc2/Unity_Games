@@ -1,0 +1,545 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Player Health/Damage Setup
+\end_layout
+
+\begin_layout Standard
+In this video we'll set up the player to use 2D physics to collide and take damage.
+\end_layout
+
+\begin_layout Standard
+As a brief review,
+ in Unity there are three things we typically have on a game object when we want to have physics-based interactions such as collisions.
+ 
+\end_layout
+
+\begin_layout Standard
+The first thing we need is for the game object to have a Collider Component.
+ Collider Components define the shape of an object for purposes of physical collisions as shown here as the green outline around the sprite.
+ 
+\end_layout
+
+\begin_layout Standard
+A Collider,
+ which is not visible in the game need not be the same shape as the visual representation of the object and a rough approximation is often more efficient and indistinguishable by the player when playing the game.
+\end_layout
+
+\begin_layout Standard
+You can have a Collider alone on a game object but you often also want to combine a Collider with a Rigidbody Component.
+\end_layout
+
+\begin_layout Standard
+A Rigidbody tells Unity that the game object should interact with the physics engine.
+ That is,
+ the game object has mass and should react to forces and collisions in a realistic manner.
+ 
+\end_layout
+
+\begin_layout Standard
+With a Rigidbody Component you can have a game object affected by the forces of gravity,
+ for example.
+ 
+\end_layout
+
+\begin_layout Standard
+Lastly,
+ we often want a Custom Script Component that determines what happens when the collision occurs,
+ such as health being lost and perhaps a visual or audio effect playing.
+ 
+\end_layout
+
+\begin_layout Standard
+Back in our Level 1 scene we've got our player moving using player input but there's more that we want our player to do than just move and look around.
+ We want our player to be able to take damage and lose the game.
+ 
+\end_layout
+
+\begin_layout Standard
+To do this we're going to need to add a few more things to our player and the scene.
+ 
+\end_layout
+
+\begin_layout Standard
+The first thing that we want to do is actually give our player health.
+ 
+\end_layout
+
+\begin_layout Standard
+If we navigate under Scripts there is a folder called Health and Damage.
+ Opening that you can see two scripts,
+ one for damage and one for health.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to select the health script and drag and drop it on my player game object over here in the hierarchy.
+ 
+\end_layout
+
+\begin_layout Standard
+Now if I click on the player I should have a new component generally added at the bottom.
+ So you can see my Health Script Component.
+ 
+\end_layout
+
+\begin_layout Standard
+Under the Health Script Component on the player are several different settings.
+\end_layout
+
+\begin_layout Standard
+The first is the Team Settings.
+ All of these things,
+ if you roll over them,
+ will give you a tooltip to further describe it.
+ 
+\end_layout
+
+\begin_layout Standard
+The Team Settings is the setting that works with the damage script to prevent friendly fire.
+\end_layout
+
+\begin_layout Standard
+Basically,
+ health will not take damage from anyone with the same Team ID.
+ 
+\end_layout
+
+\begin_layout Standard
+For our purposes we'll leave this as Team ID 0.
+ 
+\end_layout
+
+\begin_layout Standard
+There are various health settings.
+ The first is the Default Health which is how much health your player starts with and then there's Maximum Health which is the maximum amount of health the player is allowed to take during the game.
+ 
+\end_layout
+
+\begin_layout Standard
+The Current Health where the player currently is a nice debugging thing.
+ As your game is playing you can look at the current health.
+\end_layout
+
+\begin_layout Standard
+There's an Invincibility Time which is how long in seconds your player is invincible after getting damaged.
+ So we have three seconds of invisibility which we can change.
+ 
+\end_layout
+
+\begin_layout Standard
+There is also an Is Always Invincible checkbox.
+ If we want the player to always be invincible we can check that.
+ 
+\end_layout
+
+\begin_layout Standard
+The next settings are our Live Settings.
+ 
+\end_layout
+
+\begin_layout Standard
+So the first thing is to use lives or not.
+ Right now it's not checked so we're not using lives but we want to use lives for this game so I'm going to go ahead and check this box to use lives.
+ 
+\end_layout
+
+\begin_layout Standard
+The next thing is the Current Lives which is how many lives the player currently and is currently set at three.
+\end_layout
+
+\begin_layout Standard
+Then the Max Number of Lives,
+ maybe you have a power-up in the game and you can earn additional lives and you can set what the max is.
+ Currently that's set at five.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to go with the defaults.
+ You can always set those things later.
+ 
+\end_layout
+
+\begin_layout Standard
+The last set of properties in our Health Component are Effects and Polish.
+ 
+\end_layout
+
+\begin_layout Standard
+The first thing is a death effect.
+ We can specify a game object that will spawn when the player dies.
+\end_layout
+
+\begin_layout Standard
+There's also a hit effect which is the same thing,
+ a game object that is created when a player takes damage.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's go ahead and set them up right now.
+ Within Assets find the Prefabs subfolder and within that there is an Effects folder which has a Player Effects.
+ 
+\end_layout
+
+\begin_layout Standard
+We tried to organize these to be logical so that you can quickly find things.
+ It might take you a little while to figure out how we organize them but there's a lot here.
+ We tried to organize them so that it's not just a huge list of assets.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that within the Player Effects subfolder is a Player Death Prefab.
+ 
+\end_layout
+
+\begin_layout Standard
+If you click on this it changes the Inspector to be that.
+ Sometimes when you're working in Unity you accidentally click and you wanted this over here.
+ I wanted to see the player object.
+\end_layout
+
+\begin_layout Standard
+One thing you can do is to lock the Inspector.
+ So see this little lock at the top?
+ Clicking that locks the Inspector to the player.
+ So if I click over here,
+ the Inspector doesn't change.
+ This is a nice feature to have but just realize that it is locked.
+ 
+\end_layout
+
+\begin_layout Standard
+If I wanted to actually look at that I would have to unlock it.
+ Then it's going to change the Inspector to whatever's selected.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll go back to the player,
+ lock the Inspector and then drag and drop the Player Death Effect Prefab onto the Death Effect.
+ You could do this unlocked if you just click and drag but if you click and then click and drag it will change the Inspector.
+ So obviously for the Hit Effect,
+ we want to drag the Player Hit Effect onto the Hit Effect property.
+\end_layout
+
+\begin_layout Standard
+I'll unlock the Inspector so I don't get confused later.
+ 
+\end_layout
+
+\begin_layout Standard
+I've got those two things set now.
+ I'll save the scene incrementally as we go.
+ 
+\end_layout
+
+\begin_layout Standard
+To test this we need something that can deal damage to the player so I'll navigate into our Prefabs.
+ 
+\end_layout
+
+\begin_layout Standard
+I recommend that you open and close things as you go to keep things organized so that we don't have tons of things here that we're looking at.
+ 
+\end_layout
+
+\begin_layout Standard
+Within Prefabs we have Enemies and within the Enemies folder we have Individual Enemies.
+ 
+\end_layout
+
+\begin_layout Standard
+Opening that we have a Stationary Shooter.
+ I'll open that.
+ One of the Prefabs is a Straight Shooter.
+ I'll drag the Straight Shooter Prefab into my scene.
+ You can see that it looks like a little enemy here.
+ I'll drop it.
+ I can zoom out a little bit in my scene and use the Move tool and move it up a little bit to give a little space between the player and the enemy.
+ 
+\end_layout
+
+\begin_layout Standard
+Doing all this created a Straight Shooter game object which is based on a Prefab.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that it's a blue box rather than the empty box.
+ 
+\end_layout
+
+\begin_layout Standard
+Whenever there's a Prefab,
+ there's actually a little arrow which we could click on to go into the Prefab edit mode where we can edit the Prefab.
+ We don't want to do that now but I just wanted to remind you of that functionality.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll back out to my scene level.
+ 
+\end_layout
+
+\begin_layout Standard
+Now that we have an enemy in our scene let's hit Play.
+ You can see and hear the enemy.
+ It's moving around,
+ it's shooting and bullets are going to my player.
+ If we move into the line of fire we don't get hit yet so things aren't completely set up.
+ I'll exit Play mode.
+ 
+\end_layout
+
+\begin_layout Standard
+This is because we haven't set up any collision detection or physics for our player yet so the projectile cannot hit the player and affect that health script that we attached to the player.
+ 
+\end_layout
+
+\begin_layout Standard
+There are two different types of physics engines in Unity.
+ One is for 2D and one is for 3D.
+ This distinction is important because the two do not interact with each other.
+ 
+\end_layout
+
+\begin_layout Standard
+For this project make sure that you use the 2D version of the physics components as this is a 2D game.
+\end_layout
+
+\begin_layout Standard
+Now click on the player game object.
+ Then,
+ in the Inspector,
+ scroll to the very bottom and click Add Component which gives an organized list of possible components.
+ 
+\end_layout
+
+\begin_layout Standard
+Go down to Physics 2D which is 2D physics.
+ Notice that there's one that doesn't have 2D.
+ These are for 3D.
+ I'll go into Physics 2D and select,
+ toward the bottom,
+ there is a Rigidbody 2D.
+ I'll add that component.
+ 
+\end_layout
+
+\begin_layout Standard
+With a Rigid body on this object hit Play to go into Play mode.
+ Now you can see the player immediately fall.
+ Because its a Rigidbody one of the properties is giving gravity to things.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll stop this and look back in the Inspector at the Rigidbody.
+ 
+\end_layout
+
+\begin_layout Standard
+One of the things is the gravity scale.
+ I'm going to change that from 1 to 0 which is a way of effectively turning off gravity.
+ I'll also give the player's Rigidbody 2D a few more setting changes to make it work better.
+ 
+\end_layout
+
+\begin_layout Standard
+Collision Detection is currently set to Discrete.
+ I'll change this to Continuous,
+ because this is more of a Twitch game.
+ I want to continually check for collisions all the time.
+ Discrete is often.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll choose Continuous.
+ This will make the collision detection happen more smoothly and I'll change the Sleep mode from Stay Awake to Never Sleep.
+ Changing to Never Sleep means that the Rigidbody will always be active which is what we want for our player to make sure that its collisions always happen in a Twitch-style game like this.
+ 
+\end_layout
+
+\begin_layout Standard
+Enter Play Mode once again.
+ Now our player is using physics without gravity but the projectile of the enemy still passes through the player.
+ Why is this?
+ 
+\end_layout
+
+\begin_layout Standard
+Our Rigidbody 2D is only part of the physics puzzle.
+ The other part is a collider or a 2D collider in this case.
+ 
+\end_layout
+
+\begin_layout Standard
+Typically for physics operations such as collisions we need both a Rigidbody and a collider component on the game object.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll exit Play Mode so that we don't have that shooting going on continually.
+ 
+\end_layout
+
+\begin_layout Standard
+Now we can see an example of a 2D collider.
+ If we click on our enemy we can see that it has both a Rigidbody 2D component and a collider component.
+ In this case,
+ a polygon collider.
+ Now within the scene view,
+ we can actually see the collider on this object.
+ It's actually the little green outline that you see over the body of the enemy player.
+ Now we want to have the same thing set up on our player.
+ So if we click on the player game object,
+ and once again go to the very bottom in the inspector and click Add Component,
+ we're going to go into Physics 2D once again,
+ and we want the Polygon Collider 2D.
+ Okay,
+ so I'll select Polygon Collider 2D.
+ It adds that component.
+ Now in the scene view,
+ the polygon collider tries to match itself to the sprite based on basically the transparency values of that sprite.
+ You can see the green outline here.
+ Now obviously in this case,
+ it didn't match up perfectly.
+ If you look back at the polygon collider component in the inspector where it says Edit Collider,
+ we can actually click this little button here where it says Edit the Collider Geometry.
+ And when you do that,
+ we can now go back to the scene view and notice when I'm dragging around,
+ I get these little anchor points.
+ And I can actually drag these in to adjust the collider on this object to be a little more in line with the actual shape of the ship.
+ So go ahead and do that.
+ You probably want to look something like this,
+ a polygon that roughly matches the outline of the ship.
+ And when you're done,
+ you can go back to the Edit Collider and click that button again to go out of edit mode.
+ Once you are satisfied with that,
+ go ahead and hit play again and try to get hit by the enemy projectile.
+ You can see I'm actually getting hit.
+ If I move away and it shoots,
+ it misses it.
+ If I come back and get hit,
+ I get hit.
+ And there is a three second invincibility once again.
+ So if you're not hit for three seconds,
+ you're okay.
+ And I actually died because it killed three of my lives.
+ So my player went away.
+ Let me go ahead and stop that.
+ Now remember when adding game objects that you want to have collisions upon,
+ you typically need both a rigid body and a collider component upon them.
+ Let's go ahead and save our scene for now.
+\end_layout
+
+\end_body
+\end_document

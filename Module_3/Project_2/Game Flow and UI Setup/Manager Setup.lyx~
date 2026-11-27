@@ -1,0 +1,269 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Manager Setup
+\end_layout
+
+\begin_layout Standard
+In this video we'll begin setting up the game loop and user interface through the use of two manager scripts,
+ the Game Manager and the UI Manager.
+ 
+\end_layout
+
+\begin_layout Standard
+Back in our level 1 scene we still don't have that much for our player to do.
+ We've defined play space for the player to move around in and created one enemy for the player to interact with.
+ But there still are a lot of typical elements you'd see in a game missing from our game.
+ These elements include an actual gameplay loop that distinguishes a start and end of gameplay as well as a user interface to report performance back to the player and give the player additional controls over their gameplay experience.
+ 
+\end_layout
+
+\begin_layout Standard
+To manage the gameplay loop we have provided a Game Manager prefab.
+ 
+\end_layout
+
+\begin_layout Standard
+Look for the management folder within our prefabs which has a Game Manager prefab.
+ 
+\end_layout
+
+\begin_layout Standard
+Drag and drop the Game Manager prefab in the scene.
+ Its position in space doesn't matter because it's purely for management not for rendering so move it outside of the play space so that it's not confusing.
+ 
+\end_layout
+
+\begin_layout Standard
+The Game Manager prefab only has one important component which is the Game Manager script component.
+ The transform doesn't matter for this.
+ 
+\end_layout
+
+\begin_layout Standard
+The Game Manager script keeps track of the game state information such as whether or not the player has won or lost.
+ The Game Manager also handles responding to the player losing or winning the game.
+ 
+\end_layout
+
+\begin_layout Standard
+Creating a Game Manager script is a common thing you should do in most Unity games as we've done here.
+\end_layout
+
+\begin_layout Standard
+Notice that Unity recognizes the importance of the script by putting a little gear icon here versus if we go back to the player and look at a typical script icon it looks like a little page with a sharp symbol on it for a C-sharp script.
+ 
+\end_layout
+
+\begin_layout Standard
+This Game Manager is also a C-sharp script but,
+ as it's a Game Manager,
+ it uses the little gear icon to signify its importance.
+ 
+\end_layout
+
+\begin_layout Standard
+The Game Manager script that we provided has several settings.
+ 
+\end_layout
+
+\begin_layout Standard
+To start with it wants a reference to the player so drag and drop the player into this spot so it knows where the player is.
+ There are also settings for the game score and high score.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice that there's also game progress,
+ victory settings and game over settings.
+ We'll look at these more later and get them all set up.
+ 
+\end_layout
+
+\begin_layout Standard
+One of the things that I want to point out about the Game Manager that we provided in this project is that it's made specifically for this game which means that if you want to use this Game Manager for another project you really couldn't whereas many of the other scripts that we provided can easily be reused with little or no modification such as the health and damage script.
+ At some point,
+ we'll discuss ad hoc code as well as generalization in code but I wanted to point out that these more managerial scripts that we provided cannot be reused without modification in other projects.
+ With that said,
+ you can use them as a reference for your own Game Manager scripts.
+ 
+\end_layout
+
+\begin_layout Standard
+While the Game Manager manages the gameplay loop there is another manager,
+ the UI Manager,
+ that manages the user interface in the game.
+ Let's add the UI Manager now.
+ 
+\end_layout
+
+\begin_layout Standard
+Drag and drop it in the scene and move it out of the visible area of the camera.
+ 
+\end_layout
+
+\begin_layout Standard
+The UI Manager prefab has a script on it called the UI Manager that controls the user interface displayed in the game.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's enter play mode.
+ Now,
+ you'll see that we don't have any UI set up and we get a set of warnings in the console window.
+ If we click on this,
+ we can see those.
+ Both messages are generated by the scripts that we provided and are meant to help us figure out how things should be set up.
+\end_layout
+
+\begin_layout Standard
+Let's stop for now and we can look at these a little bit in the console window.
+ The first warning says that there is no event system in the scene but the UI in Unity requires an event system to run.
+ 
+\end_layout
+
+\begin_layout Standard
+Unity UI needs two things to operate,
+ an event system and a canvas.
+ If you create a canvas Unity will add an event system game object for you automatically.
+ So this is typically how you get your event system.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's close the console window .
+\end_layout
+
+\begin_layout Standard
+If we right-click in the hierarchy and choose UI and pick Canvas this will create a canvas game object and an event system game object.
+ 
+\end_layout
+
+\begin_layout Standard
+Unity's UI navigation uses the event system so whenever a canvas is created and no event system exists Unity creates one for us.
+ 
+\end_layout
+
+\begin_layout Standard
+Before we start fiddling with the canvas to get our UI set up we need to edit the event system game object.
+ So click on the event system game object and look at the inspector.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice that one of the components is called Standalone Input Module and there's a big warning at the top here that alerts us that we need to replace it with an input system UI input module which we need to do for the event system to work with the new Unity input system that we're using and set up earlier in the project.
+ And we can just simply click this Replace button at the bottom,
+ which will take care of that for us.
+ Now,
+ our event system should be set up correctly,
+ and we've got a canvas game object that we'll use to create user interface within.
+ And that is the topic of our next video.
+ Let's go ahead and save our scene.
+\end_layout
+
+\end_body
+\end_document

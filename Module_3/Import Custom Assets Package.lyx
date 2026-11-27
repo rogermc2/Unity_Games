@@ -1,0 +1,185 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Import Custom Assets Package
+\end_layout
+
+\begin_layout Standard
+We have provided a custom asset package to help you build your project.
+ In fact,
+ we provided everything you need for the tutorial portion of this assignment.
+ Later on,
+ you can add your own assets in the modifications part of the assignment.
+ 
+\end_layout
+
+\begin_layout Standard
+We provided the assets within what Unity calls a Unity Asset Package.
+ This is a single file that bundles up potentially many game assets much like a zip archive.
+ 
+\end_layout
+
+\begin_layout Standard
+The Unity Asset Packages have the .unitypackage file extension and it is commonly used to transfer game assets from one Unity project to another.
+ 
+\end_layout
+
+\begin_layout Standard
+You can create your own Unity Assets Package by selecting Assets in a Unity project,
+ going to the Assets menu and choosing to Export Package then clicking Export to export those assets to a .unitypackage file.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's import the assets.
+ The first step is to download the asset package from the link we provided in the assignment.
+ It likely comes down into the Downloads folder.
+ The link that we provided is actually a zip file so the first thing to do is extract the contents of that file.
+ If you're on Windows,
+ you can simply right-click on the file and choose Extract All.
+ So here's the 2D Shooter Assets.
+ I'll right-click and choose Extract All.
+ This will ask where we want to store it.
+ I'm just going to put it right there in the Downloads as well and extract that.
+ If you're on a Mac when you first download it,
+ it likely auto-extracts the file for you.
+ If not,
+ you can just double-click on it and it will extract it for you in the same location.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see here that we've got our 2D Shooter Assets Unity Package.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's go back to Unity where we've got our Project Open of course.
+ 
+\end_layout
+
+\begin_layout Standard
+The next thing that we want to do is go to the Assets menu and go down to Import Package and select Custom Package.
+ I'll navigate to my Downloads folder where I should have the 2D Shooter Assets folder.
+ If I go inside of that it should have the 2D Shooter Assets Unity Package that we just extracted.
+ So I'll select that and open it.
+ This will open the Import Unity Package window which shows all of the folders and files that are part of that package.
+ And we can select or deselect things that we want to import into our package.
+ Now,
+ of course,
+ we want to select All,
+ so if I click the All button,
+ it should select everything in the package,
+ which is generally the default.
+ And I'm going to go ahead and click Import to import all those assets into our package.
+ Once the import is complete,
+ you should have several new folders within your assets within the Project tab.
+ And these folders contain many wonderful assets for us to use to build our game.
+\end_layout
+
+\end_body
+\end_document

@@ -1,0 +1,309 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+If you noticed in the last video,
+ when I maximized the game view on play,
+ my score indicators were no longer in the top left of the screen.
+ That is because I set their position based on the size of the game view.
+ When I maximized the game view,
+ it became much larger.
+ Effectively,
+ I went from a small game screen to a large game screen.
+ The games we make often need to play back on different size screens with different resolutions set.
+ We need our user interface to be designed in a way to be responsive and scale to the size of the screen the game is playing upon.
+ That is the topic of this video.
+ So let me start by turning the pause screen back on just so we have some additional UI on the screen.
+ So let me select the pause screen game object and make it active once again.
+ So we can see it there in the game view.
+ Now in the game view,
+ notice right here it says free aspect ratio.
+ If you scroll down,
+ notice there is a 16 by 9 aspect ratio.
+ Let me select that and notice it actually clips off a big part of my scoreboard because I lost effectively these edges of the screen.
+ And let me make one additional aspect ratio.
+ So I'm going to make a 4 by 3 aspect ratio.
+ And right now it doesn't exist,
+ so I'm going to click the little plus here.
+ And I'm going to name this 4 by 3 aspect.
+ And the type here,
+ rather than fixed resolution,
+ which would be if you want to set an exact width and height resolution,
+ I'm going to change this to aspect ratio.
+ And I'm going to set this to 4 by 3.
+ And say okay.
+ And that's going to make a new custom setting here.
+ So if I select 4 by 3,
+ notice that I can't see my score at all.
+ Okay.
+ So let me go back to free aspect so we can see it again.
+ So overall,
+ you can see that our user interface doesn't uniformly adjust when we change between aspect ratios.
+ And this is certainly problematic when we go from one screen to another.
+ So both the size of the screen matters and the position of UI elements on the screen.
+ So let's click on our canvas game object.
+ One of the most important things about a canvas is the canvas scaler.
+ So if you scroll down,
+ here is the canvas scaler component.
+ This controls how the canvas scales across different screen sizes and displays.
+ Its default setting is constant pixel,
+ which means the UI in the canvas will always take up the same pixel size.
+ This can be problematic when we're playing back on different screen resolutions.
+ Let's go ahead and change the UI scale mode from constant pixel and switch it to scale with screen size.
+ Now the reference resolution is the screen resolution that the UI layout is designed for.
+ If your game was designed for a specific resolution initially,
+ you could set that here.
+ So for example,
+ maybe 1920 by 1080 if it was a high definition display.
+ For now,
+ we'll just leave the reference resolution with the default 800 by 600.
+ But you can play with that later if you so chose.
+ And the next thing is when we scale,
+ what do we want our screen match mode to be?
+ So we can choose match width or height,
+ expand or shrink.
+ I'm just going to leave it at the default for now.
+ But then we can decide do we match the width,
+ do we match the height,
+ or do we match somewhere in between?
+ And I'm going to set this to 0.5 to be kind of right in the middle between width and height.
+ So now if we come back here and go from free aspect to 16 by 9 to 4 by 3,
+ you can see it's somewhat helped with our problem.
+ And notice the size of our pause screen is effectively scaling as we go to different sizes based on that reference resolution.
+ But we still have an issue with our score indicator in the upper left of our screen.
+ So let's go ahead and click on our score text object.
+ And one thing you'll see in the scene view is you see these little triangle points.
+ And these are your anchor for your UI object.
+ And typically the anchors are set at the middle of the parent's game object or the middle of the canvas in this case.
+ So the position of this object,
+ if I look at the top where you can see the position X and the position Y,
+ is based on that anchor position.
+ So it's 343 pixels negative in the X direction and it's 140 pixels up from that anchor point.
+ So one thing that we can do is we can change where our anchor exists within the canvas.
+ So if I click on this little gizmo here where it says middle center,
+ we can then get this anchor presets.
+ And for the case of a game object that we wanted to be based on the corner of the screen,
+ we can actually pick one of these presets.
+ And let me go ahead and notice it says shift to also set the pivot and alt to set the position.
+ If I hold shift and alt on my keyboard and then click this,
+ it's going to move this game object to be in the top left corner of the canvas or the parent game object.
+ And you can see it actually moved the anchor points from the center where it was before up into this top left corner.
+ And now that I've done that,
+ because I held the alt key,
+ it actually repositioned this game object.
+ So right now it's at 0,
+ 0 from the anchor.
+ So if I go back to my move tool,
+ notice when I move it off the edge a little bit,
+ the X is going up.
+ And if I move it down a little bit,
+ it's going below the anchor,
+ so it's going negative.
+ So now this is based on that anchor position.
+ And if I change effectively my screen size by using this dropdown here,
+ so let me go to free aspect to 16 by 9,
+ you can see that it stays at the same relative position to the top left corner or 4 by 3.
+ Once again,
+ it stays the same relative position off of the anchor point,
+ which changes as we change the size of the display.
+ And you can see it up in the scene view.
+ Okay,
+ so we've made our score display responsive.
+ So let's do the same thing for our high score.
+ If you click on your high score game object,
+ let's click on the little gizmo again.
+ And we want this to be based on,
+ once again,
+ the top left of the screen.
+ And if you once again hold down shift and alt on your keyboard,
+ it's going to set the pivot points and also set the position of the game object.
+ Okay,
+ so our high score now is off the edge.
+ Of course,
+ we don't want them to overlap.
+ So if I look at my score text,
+ it was 18 in the X.
+ So let's set the high score text to be the same thing,
+ 18,
+ so they're effectively aligned.
+ And then let me just drag it down to be below the score wherever you want it.
+ Okay,
+ so once again,
+ if I go through different aspect ratios,
+ it's always going to adjust properly so we can always see the score and the high score.
+ Now let's look at our actual pause screen.
+ Now the pause screen,
+ once again,
+ its anchors are in the middle,
+ which is actually probably what we want because we always want the pause screen centered.
+ So once again,
+ if we click on this,
+ you can see that it's aligned with the middle center.
+ Okay,
+ and that's our little pivot points are shown right there.
+ And once again,
+ our position here is 0,
+ 0 from those pivot points.
+ So our pause screen is effectively in the center of the screen.
+ Now,
+ these pivot points are based on the parent game object.
+ So the parent of the pause screen is the canvas.
+ But if I go to the title,
+ the parent of this is the pause screen.
+ And its anchor points or its pivot points are the center of the pause screen.
+ But if I always want the pause title to be toward the top center of the screen,
+ I can do the same thing using this little tool here.
+ I could go to the top center.
+ Once again,
+ maybe hold down the shift and the alt.
+ And now that moved this to the top center.
+ Once again,
+ maybe it's kind of too top.
+ You know,
+ it's at position 0.
+ So let me pull it down a little bit.
+ Now,
+ you know,
+ if this parent object,
+ the pause screen ever gets bigger or smaller,
+ this is always going to be,
+ you know,
+ the same amount down from the top of the display.
+ Now,
+ once again,
+ if we click on the unpause button,
+ it once again has its pivot points right there in the middle.
+ You know,
+ it's at position 0,
+ 0,
+ which is probably okay for purposes of this UI element.
+ Okay,
+ now our user interface is fairly responsive to different aspect ratios and,
+ you know,
+ screen resolutions.
+ If I go back and choose play maximized,
+ let's go ahead and turn the pause screen back off as we had before so it's not on initially.
+ And then play.
+ Our game view will get very large.
+ And once again,
+ our scores will anchor accordingly.
+ If I hit the escape key,
+ once again,
+ this will be centered.
+ The pause will be at the top center of that area.
+ And the pause button will be right in the center of the pause screen.
+ So now our UI once again is very responsive to,
+ you know,
+ a larger display,
+ virtually in this case when we maximized.
+ And as we change different aspect ratios,
+ we also get the appropriate anchoring or pivot points for these UI elements.
+ Let me go ahead and stop playing.
+ And let's save our scene.
+\end_layout
+
+\end_body
+\end_document

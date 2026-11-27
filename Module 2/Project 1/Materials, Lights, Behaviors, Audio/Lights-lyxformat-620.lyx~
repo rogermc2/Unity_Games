@@ -1,0 +1,446 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Lights
+\end_layout
+
+\begin_layout Standard
+In this video,
+ we'll discuss the goals of lighting,
+ the different types of lights,
+ and their purposes,
+ and then add some light to our world.
+ The goals of lighting include illumination,
+ modeling,
+ focus,
+ and a tool to create a visual style.
+ Let's talk a bit more about the first three goals.
+ Without illumination,
+ we will not be able to see anything in our game world.
+ With illumination,
+ we'll be able to see that there are game objects within our scene.
+ But illumination alone is often not enough.
+ With the proper type of lighting,
+ we will use lights for modeling.
+ That is,
+ we can reveal the structural and dimensional qualities of our game objects.
+ We can also use lights to reveal spatial relationships between models,
+ and help establish the time of day.
+ And lastly,
+ with lights,
+ we can create contrast within the scene.
+ That is,
+ create areas of dark and light.
+ This can be used to help direct and focus the player's attention.
+ This table summarizes the type of basic lights we have in Unity,
+ and their primary purpose.
+ Lights can be either direct or indirect.
+ Direct light is light that is emitted,
+ hits a surface once,
+ and is then reflected directly into a sensor,
+ such as the game camera.
+ Indirect light is all other light that is ultimately reflected into the camera,
+ including light that hits surfaces several times,
+ and skylight.
+ Unity can calculate direct lighting,
+ indirect lighting,
+ or both.
+ The lighting techniques that Unity uses depends on how you configure your project.
+ Lights can also be calculated in real-time or baked.
+ Real-time lighting is when Unity calculates lighting at runtime,
+ while the game plays.
+ Baked lighting is when Unity performs lighting calculations in advance,
+ within the editor,
+ and saves the results as lighting data,
+ which is then applied at runtime.
+ In Unity,
+ your project can use real-time lighting,
+ baked lighting,
+ or a mixture of the two.
+ There are a few things to realize with the lighting in game engines,
+ such as Unity.
+ Lights have no geometry.
+ We see results of light,
+ but we do not see light itself.
+ If you want to see a light,
+ such as a light bulb,
+ you need to have a 3D model of the light bulb,
+ and then put a real-time light inside of it to effectively turn it on.
+ Lights are processor intensive.
+ The more lights you have,
+ the more it will slow down the performance of your game for real-time lights,
+ or the longer it will take to calculate the lighting for baked lighting.
+ Shadows and other lighting effects will also negatively affect performance.
+ So you should use lights sparingly.
+ Overall,
+ lighting is a complex topic with a lot of depth.
+ We'll just scratch the surface in this project.
+ Our objectives will be to adjust the directional light,
+ and add a light to our sun so it looks like it's emitting light out towards the planets.
+ Okay,
+ right now our scene only has one light in it.
+ It's the directional light that Unity provided to us when we created our scene.
+ This light's important,
+ as without it,
+ you would not see the textures on our game objects.
+ To demo this,
+ let's select that directional light game object and turn it off in the inspector.
+ So there's two ways to turn it off.
+ You could either turn off the entire game object.
+ So this checkbox at the top or the inspector,
+ if I choose that,
+ that turns off the game object.
+ Notice it goes gray here in the hierarchy.
+ And notice our world goes kind of dark.
+ But I can turn it back on.
+ The other way to turn it off is I could just simply turn off this light component.
+ So if I turn off the light component,
+ that also turns the light off in essence,
+ and it gets rid of that directional light from the world.
+ So let me go ahead and turn this back on so we can actually,
+ you know,
+ see that.
+ This is a directional light.
+ So if I move the position of it,
+ so right now it's kind of right there.
+ Let me zoom out a little bit so I can see the controls.
+ Notice as I move it around,
+ see the X,
+ Y,
+ and Z changing.
+ Notice that the lighting doesn't actually change in my world.
+ That's because this is a directional light.
+ It's shining from a certain direction and hitting everything.
+ It's sort of like infinitely out there pointing across the world.
+ So position does not matter for a directional light.
+ Since this is a directional light,
+ what we would do to change the lighting is change the rotation of the directional light.
+ So let's adjust the rotation a bit.
+ Let me choose the rotation tool and let's just rotate around.
+ See which axis I want to do.
+ Let me flip it around entirely so the light's coming kind of from the top.
+ You can actually sort of see these little lines coming out of it to kind of show the direction of that.
+ And,
+ you know,
+ whatever you like.
+ You know,
+ I'm just going to try to light my objects a little bit here.
+ Whatever,
+ you know,
+ direction you'd like for that directional light is fine.
+ You don't have to follow exactly what I do.
+ So let's examine some of the light components on the game object.
+ There's a lot of properties here as well.
+ Remember,
+ you can click that little question mark to bring up the documentation and read more about each of the properties.
+ For now,
+ I just want to adjust the intensity property.
+ So right here is the intensity property.
+ And I'll turn it down a little bit.
+ Now,
+ these,
+ notice if you roll over the name,
+ it brings up a tool tip.
+ And for things like numbers that can be adjusted,
+ it also brings up these double arrows.
+ So if I click and drag,
+ I can turn it up or turn it down and kind of,
+ you know,
+ preview what it looks like just through a sort of a quick preview mechanism here.
+ Or,
+ of course,
+ you could click on this and type in a set number.
+ I'm going to turn the intensity down a little bit to something like 0.5.
+ Okay,
+ so that directional light basically lights the surfaces a little bit,
+ but it doesn't really reflect the light coming out from the sun.
+ So for that,
+ we need another light.
+ So over in the hierarchy,
+ I'm going to go ahead and click the plus.
+ And I'm going to go down to light.
+ And I'm going to choose a point light because a point light is like a light bulb.
+ So we want essentially a light bulb in the middle of our sun,
+ you know,
+ emitting out.
+ So let's go ahead and create that.
+ And I'm going to call this my sunlight.
+ And you can see it's selected there in the scene view.
+ So I want to make sure the position of the sunlight is at 0,
+ 0,
+ 0,
+ which it is in my case.
+ It may not be in yours.
+ So if it isn't,
+ go ahead and move it to 0,
+ 0,
+ 0.
+ So it's at the same position as the sun.
+ And I'm going to adjust some of the properties of the light.
+ I'm going to set its range to be a little bit smaller.
+ Right now,
+ the range is 10 meters.
+ And if I zoom out here,
+ you could kind of see the overall range shown.
+ So it goes from the center out 10 meters.
+ And I'm going to dial this back.
+ I could actually grab these little corners and dial it back this way.
+ Notice it's changing the range over there in the inspector.
+ Or,
+ you know,
+ once again,
+ I can click and go this way and kind of see it change in the scene view.
+ And I'm going to set the range at 5 for purposes of example.
+ OK.
+ So if I zoom in a little bit in the scene,
+ you can see it's,
+ you know,
+ I think my earth was what?
+ It was at 1.5 meters out.
+ So the sunlight's going quite a bit farther than that.
+ But,
+ you know,
+ eventually,
+ if an object was out here,
+ it would be outside of that light,
+ meaning,
+ you know,
+ kind of in the darkness of space.
+ The directional light would still light it a bit,
+ but it wouldn't get as much light from this point light.
+ Now,
+ another property of the sunlight below range is the color.
+ Now,
+ the color defines sort of the color temperature of the light.
+ So I'm going to go ahead and click on this.
+ It brings up the color picker once again.
+ And we can set a color.
+ Notice as I do this,
+ it's going to kind of change the color a little bit that you see on the earth there.
+ You know,
+ as I manipulated this.
+ So it's fairly subtle.
+ If I turn up the intensity,
+ we'll see that more.
+ So let me exit out of here for a minute.
+ And I'm going to actually turn up the intensity of this light from 1 to 3.
+ So now it's more intense.
+ Let me go back to the color picker.
+ And now you can really see the color change happening down there in the game view.
+ So I'm going to make this just kind of a off-white color.
+ I don't want it red so much.
+ I want it a little more yellow.
+ So let me pick the yellow part of the spectrum and just a little bit whitish yellow.
+ Okay.
+ And once again,
+ I can kind of turn on and turn off this light to kind of see the effect that it has out in my game view.
+ Okay.
+ One other little property that I want to demo of the point light is halo.
+ So I can actually turn on draw halo and notice what it does.
+ It actually kind of draws a halo around the sun.
+ And,
+ you know,
+ here in the scene view,
+ it's really loud.
+ It's a little hard to see the sun behind it.
+ It's still there.
+ But here in the game view,
+ it's not quite as loud.
+ So that's,
+ you know,
+ sort of an effect that you can actually have if you choose to do that.
+ Once again,
+ based on the range,
+ the halo will be bigger or smaller.
+ So if I increase the range here,
+ you can see,
+ you know,
+ it gets bigger or smaller based on that.
+ Okay.
+ But once again,
+ I'll set my range of five and I'm actually going to turn the halo off.
+ Feel free to keep it on if you like that effect.
+ Now,
+ given that the light is coming from the sun,
+ we want to actually attach it to the sun.
+ We can do this sort of in two ways.
+ First,
+ we could make the game light game object a child of the sun game object.
+ To do this,
+ we would simply grab this game object,
+ drag and drop it on the sun.
+ So now it is a child object of the sun.
+ If the sun ever moves,
+ the light inside of it would move with it.
+ Now,
+ a second way to add the light to the sun is to actually put the light component into the sun game object itself because lights are just components of game objects.
+ So to demonstrate this,
+ let's go to that sun light game object and find the light component.
+ And if I click on these three little dots here,
+ it'll bring up a menu and I could actually copy this component.
+ So let me choose copy component.
+ And then let me go to the sun game object.
+ And if I choose,
+ typically,
+ I would choose the top component,
+ in this case,
+ the transform component,
+ and click those three little dots,
+ just as I did before,
+ and go down and choose to paste component as new.
+ OK,
+ so whatever component I copied,
+ it's going to paste it as a new component here.
+ And if I did that properly,
+ if I scroll down,
+ I'm going to have a new component on my sun game object.
+ And in this case,
+ it's the light component.
+ And it's got all the properties of that component when we copied it.
+ OK,
+ so now that we've got the light on the sun itself,
+ we don't need this sunlight game object.
+ So I can go to that,
+ I can right click,
+ and I can delete that extra game object.
+ OK,
+ so the light itself,
+ you can see the actual icon of the light there in the scene view.
+ The point light is actually shown right there.
+ Now,
+ this directional light,
+ once again,
+ it doesn't matter where it is.
+ So it's just rotation.
+ So I can move it off here.
+ So it doesn't kind of cloud up my space.
+ You know,
+ it's still doing the same lighting effect,
+ no matter where it is within the scene.
+ So as a last step in lighting,
+ let's go back to that window,
+ rendering,
+ lighting option.
+ And within the environment,
+ this is where we set our skybox.
+ Notice there's also a sun source.
+ And it lets us specify a light that's the source of the sun.
+ For this project,
+ it doesn't matter that much.
+ But we'll just go ahead and set it.
+ So if I click the little target here and then choose the scene,
+ it's going to show all the lights in the scene.
+ I'm going to go ahead and target the sun,
+ because that is the sun source in this scene.
+ And go ahead and close the lighting window.
+ OK,
+ our basic lighting is now set up for our solar system.
+ And let's go ahead and save the scene.
+\end_layout
+
+\end_body
+\end_document

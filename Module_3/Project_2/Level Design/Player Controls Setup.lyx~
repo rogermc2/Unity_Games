@@ -1,0 +1,356 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+In this video we're going to start setting up the controls for our player and take our first look at the console window.
+ 
+\end_layout
+
+\begin_layout Standard
+Back in our project we have our level one scene open.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to switch to the scene view and the game view.
+ 
+\end_layout
+
+\begin_layout Standard
+Our player is visible in the scene but this is a game and we want it to be interactive.
+\end_layout
+
+\begin_layout Standard
+Interactivity is created in Unity using pieces of code called scripts that are written in the C sharp programming language.
+ We aren't going to make you write any scripts just yet.
+ Instead,
+ we provided you with several scripts to get started.
+ 
+\end_layout
+
+\begin_layout Standard
+If we navigate in our assets to the scripts folder and open scripts and look into the player subfolder.
+ You will see a controller script.
+ We want to attach this controller script to our player game object which we can do that in several ways.
+ One of them is to just drag and drop that onto the player.
+\end_layout
+
+\begin_layout Standard
+If we click on the player we can see that we've got a new component attached,
+ the controller script component.
+ 
+\end_layout
+
+\begin_layout Standard
+We can see it has a bunch of different settings for us to mess with.
+ 
+\end_layout
+
+\begin_layout Standard
+The controller script isn't set up completely yet but if we enter play mode we can see what happens.
+\end_layout
+
+\begin_layout Standard
+The player is there but it doesn't move in response to any input.
+ 
+\end_layout
+
+\begin_layout Standard
+Neither the WASD keys nor the arrow keys nor moving the mouse around but eventually we'll set it up to do this.
+ 
+\end_layout
+
+\begin_layout Standard
+If you're a programmer your first instinct might be to open the script and start reading but we don't have to do that just yet.
+ Most of the scripts that we've provided will tell you what's wrong through descriptive warnings and errors in what's called the console window in Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+You can open the console window in a number of ways under the window menu but the fastest way is to use the very bottom of the Unity interface.
+ You can see this message here in red.
+ This is actually the last message in the console window and if I tap on this it brings up the console window.
+ 
+\end_layout
+
+\begin_layout Standard
+The console window has a lot of options to help you in debugging what is going wrong.
+\end_layout
+
+\begin_layout Standard
+On the top of the interface there are several toggles for various output types that get sent to the console window.
+ From left to right you can see the first one is our debug output.
+ Currently it's zero.
+ There's no debug output.
+ These would be statements that Unity's internal debugging would send to the console.
+ 
+\end_layout
+
+\begin_layout Standard
+The second is warnings.
+ You can see there's one warning currently.
+ This tells us any issues that probably won't crash the game but they're warnings for us and we may want to fix them if we need to.
+ 
+\end_layout
+
+\begin_layout Standard
+The last is the errors and you can see I've got lots of errors here,
+ 999 plus,
+ which are usually issues that will prevent your game from running properly.
+ 
+\end_layout
+
+\begin_layout Standard
+These are probably the most important ones when we see them pop up in the console window.
+ 
+\end_layout
+
+\begin_layout Standard
+On the top left is a clear button.
+ You can see that we've got a lot of things here.
+ If I clear it it restarts and you can see that as I'm playing it's constantly generating messages here.
+ 
+\end_layout
+
+\begin_layout Standard
+Let me stop playing for a moment and you can see that when I clear it we don't get new messages.
+ If you click the little cascade dropdown here this will bring up a menu where you can see that we've got clear on play which basically means that when we hit the play button it will clear it,
+ clear on build and clear on recompile.
+ 
+\end_layout
+
+\begin_layout Standard
+I generally like to leave these things turned on but you can adjust them if you so choose.
+ 
+\end_layout
+
+\begin_layout Standard
+The next option is collapse.
+ Remember we had 999 plus messages before.
+ Collapse will collapse identical entries into one.
+ 
+\end_layout
+
+\begin_layout Standard
+So I'll turn this on and hit play again.
+ Now you can see that we don't get lots and lots and lots of messages in the console window.
+ We just have two messages and this number over here tells you how many times that error occurred.
+ You can see that we're getting lots of them but it doesn't mess up our display.
+\end_layout
+
+\begin_layout Standard
+After that is the error pause button which pauses playback whenever there's an error.
+ If I tap this it's going to immediately pause the game because I'm getting errors continually.
+ 
+\end_layout
+
+\begin_layout Standard
+I typically leave this off unless I want to be very aware of when an error occurs.
+ I like to pay attention to the console window,
+ either have it up or look at the bottom line to see if something pops up.
+ 
+\end_layout
+
+\begin_layout Standard
+If you miss those things you might want to click error on pause which,
+ whenever there's an error,
+ one of these red indications,
+ it will pause the game.
+\end_layout
+
+\begin_layout Standard
+It draws attention to like,
+ an error just happened.
+ 
+\end_layout
+
+\begin_layout Standard
+The last button in the console window is the editor.
+ We're going to ignore this for now but you can explore it in your own time if you so choose.
+ 
+\end_layout
+
+\begin_layout Standard
+If we clear the console window and stop from playing so that everything is cleared.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll hit play again and look at the console log.
+ The first thing that we have is a warning.
+ 
+\end_layout
+
+\begin_layout Standard
+When debugging we almost always want to look at what's first because issues and errors tend to cascade meaning that the first problem often causes additional problems down the road.
+\end_layout
+
+\begin_layout Standard
+If I click on this notice that we get more details on it down below.
+ 
+\end_layout
+
+\begin_layout Standard
+If you read the warning it says that an input action does not have a binding set.
+ 
+\end_layout
+
+\begin_layout Standard
+Make sure that each input action has a binding set or the controller will not work.
+ 
+\end_layout
+
+\begin_layout Standard
+This warning is generated by the controller script.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see an asset scripts player controller.cs which is the controller script that we just attached to the player.
+  
+\end_layout
+
+\begin_layout Standard
+This is a great way to quickly find where there's a warning or where there's an error.
+ 
+\end_layout
+
+\begin_layout Standard
+You can click on this and it will open the script and bring you to that line number so that you can help diagnose it.
+ 
+\end_layout
+
+\begin_layout Standard
+We're not actually going to do that right now.
+ 
+\end_layout
+
+\begin_layout Standard
+If we look at the next error we can read about it and read where it occurs and so forth.
+ You can see that it occurs later on in that script at line 166.
+ This is sort of a cascade where it causes additional problems.
+ 
+\end_layout
+
+\begin_layout Standard
+Often when we're debugging we want to look at the first thing because these latter issues in this case are actually caused by the first issue.
+\end_layout
+
+\begin_layout Standard
+In this case we see the warning and we know what's wrong.
+ 
+\end_layout
+
+\begin_layout Standard
+We need to set up the input actions or the bindings for our script.
+ This is the topic of our next video.
+ But for now I'm going to stop playing and l turn off the error on pause option and close the console window.
+ You can always get back to it by clicking down here.
+ And I'm going to go ahead and save my scene.
+\end_layout
+
+\end_body
+\end_document

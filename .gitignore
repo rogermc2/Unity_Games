@@ -1,0 +1,63 @@
+# =============== Unity Generated Folders (All Subfolders) ===============
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+
+# Never ignore .meta files inside Assets
+!**/[Aa]ssets/**/*.meta
+
+# =============== Asset Store & Plugins ===============
+**/[Aa]ssets/AssetStoreTools*
+**/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# =============== IDEs & Solution Files ===============
+.vs/
+.idea/
+.vscode/
+.consulo/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# =============== Unity Generated Meta & Crash Files ===============
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# =============== Compiled Game Builds ===============
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+
+# =============== OS & Cache Files ===============
+.gradle/
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+
+

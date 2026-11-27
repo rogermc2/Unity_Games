@@ -1,0 +1,170 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Import Input System
+\end_layout
+
+\begin_layout Standard
+For most games you need to get input from the player.
+\end_layout
+
+\begin_layout Standard
+Unity has two standard input systems that it supports including its original input manager and the newer input system package.
+ 
+\end_layout
+
+\begin_layout Standard
+There are also third-party input systems that you can purchase and use such as Rewired.
+\end_layout
+
+\begin_layout Standard
+For this project we'll use Unity's new input system package but when you start a new Unity project it defaults to the old input manager.
+ 
+\end_layout
+
+\begin_layout Standard
+To switch to the new input system you need to go through a few steps.
+ 
+\end_layout
+
+\begin_layout Standard
+The first thing that we need to do is import Unity's new input system package.
+\end_layout
+
+\begin_layout Standard
+To do this open the window menu and go to package manager then under packages in the top left select Unity registry.
+ 
+\end_layout
+
+\begin_layout Standard
+We can then search for the name of the package which in this case starts with input and you can see the input system comes up right here and it shows the current version and some details about it.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to click install which will go through the process of installing the package into my project.
+ 
+\end_layout
+
+\begin_layout Standard
+Once the installation is complete you should get a pop-up warning about switching to the new input system.
+ Of course we want to do this so I'm going to click yes and then the Unity editor will restart.
+ 
+\end_layout
+
+\begin_layout Standard
+Once Unity restarts back in the package manager I can switch from packages in the Unity registry back to packages in my project,
+ and you can see all of the packages that are in my project,
+ and you should now see the input system is one of those packages.
+ We can go ahead and close the package manager window,
+ and we have the new input system package in our project.
+ You can open up packages and you should see the input system here as well.
+ I'll go ahead and close that.
+\end_layout
+
+\end_body
+\end_document

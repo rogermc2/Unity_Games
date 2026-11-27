@@ -1,0 +1,373 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Setup Score
+\end_layout
+
+\begin_layout Standard
+In this video,
+ we'll start to set up our user interface,
+ starting with the score.
+ Unity actually supports multiple methods for creating user interface.
+ IMGUI,
+ or Intermediate Mode Graphical User Interface,
+ is the original code-based UI system in Unity.
+ The original Unity Editor was actually written using IMGUI.
+ Most people do not use this system anymore unless they're building extensions to the Unity Editor.
+ UI Toolkit is the newest UI system in Unity.
+ It is inspired by standard web formats,
+ such as HTML and CSS,
+ to create UI elements.
+ It may become the recommended way to create UI in Unity in the future,
+ but it's still missing some key features.
+ The third method is the Unity UI Package,
+ or UGUI.
+ This is a game object-based UI system that uses the canvas as its organizing element.
+ By default,
+ a canvas is basically a 2D overlay to put user interface elements within.
+ It can hold objects such as text,
+ images,
+ and buttons.
+ We'll be using UGUI in this project.
+ Go ahead and click on the canvas game object.
+ Notice that it has a canvas component on it,
+ a canvas scaler component,
+ and a graphic raycaster component.
+ These are the default components that will be on most canvas game objects.
+ We'll leave the settings alone for now and start adding the UI we want to the canvas.
+ Then we'll come back and look at some of the components on the canvas.
+ Okay,
+ if you right-click on the canvas,
+ of course it brings up the add option,
+ and we want to create new UI.
+ And let's go ahead and pick Text,
+ Text Mesh Pro,
+ and select that.
+ You're going to get a little warning here that says that we need to import the Text Mesh Pro essentials.
+ And Text Mesh Pro is sort of like a package that is provided by Unity.
+ It's a third-party package that they acquired,
+ they bought,
+ and now it ships with Unity.
+ But we need to bring that into our project the first time that we use this.
+ So I'm going to go ahead and click this import essentials button,
+ and this will go through the process of importing that into our project.
+ And we don't need the examples and extras,
+ so let's go ahead and just close this.
+ Notice we have a new Text Mesh Pro folder in our assets.
+ And there should now be a text,
+ you know,
+ TMP object as a child of our canvas.
+ Now within the scene view,
+ you probably can't see that game object,
+ but you can see it in the game view.
+ And the reason you can't see it in the scene is your canvas is actually a very large thing.
+ So if I actually,
+ you know,
+ go ahead and click F,
+ or if I tap F on the keyboard,
+ it's going to zoom to this object in the scene.
+ And if you,
+ you know,
+ use your mouse wheel to scroll out,
+ you can see that the actual game is this little small area here.
+ And this big box is our canvas that represents kind of the 2D overlay screen.
+ And right here is our text object.
+ Now this text game object we're going to use to hold our score.
+ So let's go ahead and rename this from text to score text to make this a little more descriptive.
+ And then let's look at the components.
+ And you know,
+ one of the primary components is the Text Mesh Pro text component.
+ And I'm going to make the preview area a little smaller here.
+ So I got more visibility here.
+ And the first option I'm going to do is actually set the text of this component.
+ And I'll change it from new text to say score colon zero,
+ because this is going to be,
+ of course,
+ our score indicator.
+ Now one of the things that we can set is a font asset.
+ And Text Mesh Pro comes,
+ you know,
+ with,
+ you know,
+ a couple of fonts to choose from.
+ But one of the things that you can do to provide a visual style in your game is,
+ of course,
+ use your own fonts or use,
+ you know,
+ third party fonts.
+ Since we are making a retro sort of 2D shooter game,
+ we've included a font for you to use within our assets.
+ So within Art,
+ if you open that and find UI Elements,
+ there is a Fonts subfolder.
+ And there's a font called Mana Space.
+ Now this font is actually a TrueType font,
+ which is a common font format that you can find out there on the internet.
+ And we actually acquired this.
+ And there's a license file here that you can see that we have the rights to use this in the project.
+ Unfortunately,
+ Text Mesh Pro does not support TrueType fonts directly.
+ So we need to convert the TrueType font into a Text Mesh Pro friendly font.
+ And we can do this by simply right clicking on this and going to Create and go to Text Mesh Pro.
+ And then we can choose Font Asset.
+ So based on the font being selected,
+ it allows us to create a new font asset.
+ And it does it right here.
+ So it created a new asset called,
+ you know,
+ Mana Space SDF.
+ So as you find TrueType or OpenType fonts on the internet and want to use them within Unity with Text Mesh Pro,
+ this is a common thing that you'll need to do is convert it into a Text Mesh Pro font asset.
+ Okay.
+ Now that we have our Text Mesh Pro compatible font asset,
+ this font is ready to use.
+ But we can customize a few settings to make it look a little bit better since this is a retro,
+ you know,
+ sort of pixel aesthetic.
+ We don't want it to be like smooth edges.
+ We want it to be more pixelated.
+ So with that font selected,
+ one of the things that we can look at is the Atlas Render Mode.
+ And you know,
+ you'd really need to read the documentation to understand all these things,
+ but just follow along here.
+ I'm going to switch this to SDF as the mode of rendering.
+ So I'll change that to SDF.
+ And down below,
+ you need to click Apply to make that change take effect.
+ This will remove some of the blurriness in the font.
+ Now one other thing that we can do to remove the blurriness and make this more pixelated is if you drop the little cascade down here and go to the Mana space Atlas,
+ I know it's a little hard to see that here,
+ but it's this one,
+ the Mana space Atlas,
+ the one with the brick icon.
+ So we'll select that.
+ And in the inspector,
+ we can see there is a filter mode setting and it's set to bilinear.
+ If you select that and switch this to point,
+ that'll make it more of like a pixelated sort of rendering.
+ Whenever you want to be exact pixels for filter mode,
+ switch it to point.
+ If you want more like anti-aliasing,
+ one of the other options is typically okay.
+ So I'll switch this to point and this will further reduce the blurriness of the font,
+ making it pixel perfect.
+ Now depending on your font,
+ of course,
+ you may not need to do these last few steps,
+ but I just wanted to make this look the way we want it to look.
+ Okay,
+ so let's go back to our score text object and I'm going to reset my layout back to favorite since I moved the panes around a little bit.
+ So going back to my score text game object under the canvas,
+ we can go ahead and select our font asset now.
+ So let me hit the little target symbol and I'll pick the mana space font and you can see it changed there in our game view and it's that sort of pixelated looking font.
+ Now if your text isn't white already,
+ you can change the color under vertex color and you can pick whatever color you want,
+ but I actually want white since it's going to be over kind of a dark space background.
+ So I've got that set there and I want this in the upper corner of my game view.
+ So once again,
+ you know,
+ when the game object is selected,
+ you can see the outline of the overall canvas and I want to just kind of move it up in the corner.
+ So I'm going to change the move tool and,
+ you know,
+ I can drag it sort of up here in the corner.
+ Okay,
+ and we'll make some changes later,
+ but for now let's just put it kind of up there in the corner.
+ Now that we have our score text created,
+ let's add a text object for our high score.
+ So a sort of shortcut is we want to use essentially the same settings here with the font asset and the color.
+ So let me go ahead and just duplicate this.
+ So I'll right click the score text and duplicate and rename this to high score.
+ And of course it's overlapping the other one.
+ So let me just move it down a little bit and then I'm going to change,
+ you know,
+ the actual text that's displayed to high score colon zero.
+ And notice that it actually wraps here and that's defined by this yellow box that defines basically the size of this,
+ the width and height that you can see in the rect transform component at the top of this UI asset.
+ And I can just,
+ you know,
+ grab the little anchor point here and drag this out a bit until it doesn't wrap anymore.
+ Okay.
+ And let's go ahead and save our scene.
+ And the last thing that we want to do is get our score and high score to update correctly.
+ Fortunately,
+ we have some scripts to do this for us.
+ So if we click on the score text game object once again,
+ let's go down to the bottom of the inspector and choose add component.
+ And we provided a score display script.
+ So if I just type,
+ start typing score,
+ you can see we've got our score display script here and I'll go ahead and select that.
+ And one of the settings is the actual display text,
+ which is essentially itself,
+ you know,
+ so we want to drag itself onto this spot.
+ So that's the score display script.
+ We'll target that when it's updating the score.
+ And basically what this script does is it updates the score display when the game manager tells it to do so.
+ So for example,
+ when the player,
+ you know,
+ shoots an enemy,
+ they get points for that.
+ So the score is updated and this will then update what's shown in the score text property.
+ So let's go ahead and hit the play mode to see how this works.
+ Okay,
+ I killed the enemy.
+ You can see I went from zero to five.
+ So everything is working there.
+ The game manager,
+ you know,
+ recognized that,
+ updated the score.
+ And then that score display script actually updated the actual property here.
+ So you can see here in the inspector under the TextMeshPro component,
+ the actual text now says score five.
+ And of course,
+ I'm in play mode,
+ as soon as I hit stop,
+ this will reset back to score zero.
+ Okay,
+ the high score is set up in a similar manner.
+ So if I select the high score text game object,
+ I can click on add component,
+ and I want to add the high score display script.
+ Since I was already searching for score,
+ it shows up here and I'll go ahead and select that.
+ And once again,
+ it's one property is the display text.
+ And we want to set the target to be the TextMeshPro object that we want to update.
+ In this case,
+ it's itself.
+ So I can drag the high score text onto that,
+ and it will target that TextMeshPro component on this game object.
+ And let's go ahead and enter play mode again to test this.
+ And you can see as soon as the game starts,
+ it actually updated it.
+ And it just says hi colon five.
+ So my mistake earlier for adding in score,
+ but you can see it pulls this because it remembers from the previous game,
+ you know,
+ it saved that as sort of a preference that we had acquired five points previously.
+ So it immediately updates that.
+ And of course,
+ the score is back to zero.
+ If I kill this enemy,
+ I get five there.
+ And there's only one enemy,
+ so we can't go above five at this point.
+ Let me go ahead and stop that.
+ And I'll go ahead and update the default from high score to just high colon zero.
+ So it looks similar to the way the script is set up in terms of what it replaces when it actually gets a high score.
+ Okay,
+ let's go ahead and save our scene.
+\end_layout
+
+\end_body
+\end_document

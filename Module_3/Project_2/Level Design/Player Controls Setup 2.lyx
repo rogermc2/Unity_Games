@@ -1,0 +1,284 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Player Controls Setup Part 2
+\end_layout
+
+\begin_layout Standard
+In this video we're going to continue setting up the controls for our player including setting up input actions and input bindings.
+ 
+\end_layout
+
+\begin_layout Standard
+Select the player game object and find the attached controller component which should be at the bottom in the inspector.
+ 
+\end_layout
+
+\begin_layout Standard
+Under the controller component there is an input actions and controls section header that has two input actions,
+ one called move action and one called look action.
+\end_layout
+
+\begin_layout Standard
+These are the controls that we want for the player,
+ moving and looking.
+ 
+\end_layout
+
+\begin_layout Standard
+If we click the little plus on the right side of the move actions we can add a new binding to control movement.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll click on that.
+ I want to select the up,
+ down,
+ left,
+ right composite which will let me provide a set of bindings that provide horizontal and vertical input.
+ You can see that it is named 2D vector and we can rename it right away.
+ I'm going to rename this as WASD because these are going to be our WASD controls for our ship.
+ 
+\end_layout
+
+\begin_layout Standard
+We can start assigning key bindings by double clicking on these.
+ Double clicking up will bring up two sets of settings,
+ bindings and processors.
+ The one we care about right now is the first one,
+ the binding.
+\end_layout
+
+\begin_layout Standard
+If we click the dropdown right by path we can specify the path to the binding.
+ 
+\end_layout
+
+\begin_layout Standard
+We have several options for setting bindings.
+ You can see that things are organized by type,
+ for example,
+ keyboard.
+ We can also search for things or we can listen.
+ 
+\end_layout
+
+\begin_layout Standard
+We'll actually explore each of these as we go.
+ For purposes of example click on listen.
+ And now Unity is basically listening for us to do something.
+ I'm going to press the W key on the keyboard.
+ You can see that it pulls up a list of things,
+ either W key or any key.
+ I'm going select W.
+ This will bind the up action to the W key.
+ 
+\end_layout
+
+\begin_layout Standard
+If I down you can see that the up is set to the W key.
+ So now double click on down which brings up the same interface where we see bindings at the top.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll click the dropdown for path and then we can click on listen and press the S key.
+\end_layout
+
+\begin_layout Standard
+This will show various options and I'm going to pick S as the action and that gets set there in the interface.
+\end_layout
+
+\begin_layout Standard
+Now for the left,
+ double click on that then click the down arrow for path.
+ 
+\end_layout
+
+\begin_layout Standard
+This time I'm going to use the search bar and type the A key for left.
+ Notice all the different options.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see A buttons on different types of controllers but one of the options is for A on the keyboard and that's what I want so I'll select that.
+ Then I'll double click on right and then click the down arrow.
+ 
+\end_layout
+
+\begin_layout Standard
+The third method is to just search through these.
+ I can click on the keyboard and pick by ehe location of a key.
+ If I scroll down I can select the D.
+ Notice that it sets it to the D on the keyboard.
+ 
+\end_layout
+
+\begin_layout Standard
+So we've got our WASD set up,
+ W for up,
+ S for down,
+ A for left and D for right.
+ We've got our control inputs bound to various actions for our move action.
+\end_layout
+
+\begin_layout Standard
+If we enter play mode by hitting the play button we now have our move action set up.
+ 
+\end_layout
+
+\begin_layout Standard
+Here in my game view I'm going to scale it back to 1x.
+ Then,
+ if I hit W I go up,
+ S to go down.
+ If I hit A or D I can now have control over the player.
+ 
+\end_layout
+
+\begin_layout Standard
+We can see we're getting an error here on the look action.
+ If I click on that,
+ we can look at the console window because we dealt with the move action but not yet the look action.
+ So let's go ahead and close this and stop playing.
+ Before further ado,
+ let's just save our scene so we don't lose any work if something happens.
+ Now we must assign a binding for our look action.
+ So let's go down on the player and look at the look action.
+ And just like we did before,
+ we'll hit the plus key.
+ And we're going to select add binding.
+ And we'll double click on this to open up the same sort of interface.
+ And under binding,
+ we can click the dropdown.
+ And I'm going to use the search bar for this.
+ So for looking,
+ I want to use the mouse's position.
+ So as I move the mouse around,
+ it's going to look at the position of basically the mouse pointer.
+ So let me start by typing mouse space position.
+ And you can see that I eventually get various options here,
+ the first being the position of the mouse.
+ And I'm going to go ahead and select that.
+ And that sets the binding here.
+ And let's go ahead and hit play mode once again.
+ And notice now when I move my mouse around,
+ my player is actually looking at the mouse pointer.
+ And I can once again use WASD.
+ And in combination now,
+ I've got a controllable ship.
+ I'm going to go ahead and exit play mode and save my scene once again.
+ It's always good practice to save your scene incrementally as you go along and make changes.
+ And with that,
+ the player controller component is now set up.
+ Notice the last time that I played,
+ I did not get any errors in my console window.
+\end_layout
+
+\end_body
+\end_document

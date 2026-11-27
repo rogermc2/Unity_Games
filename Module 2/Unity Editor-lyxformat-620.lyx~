@@ -1,0 +1,690 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Unity Editor Overview
+\end_layout
+
+\begin_layout Standard
+In this video,
+ we'll explore the main interface elements that make up the Unity Editor.
+ Our objectives will be to explore the project,
+ scene,
+ game,
+ and inspector views,
+ and understand the difference between game assets,
+ game objects,
+ and components.
+ So we have the Solar System project open,
+ our Unity Editor is configured with our favorite layout here,
+ and the Solar System assets are imported into the project.
+ So let's start by looking at the Projects tab.
+ This shows the files and folders that make up the project.
+ These files are called Game Assets in Unity.
+ There's a one-to-one relationship in what you see in the project panel and what's in the file system.
+ So if,
+ for example,
+ I right-click on one of these folders,
+ I can select Show in Explorer.
+ On the Mac,
+ it would say Show in Finder.
+ This will open up our file system to the designated location,
+ and you can see there's a one-to-one correspondence.
+ We've got all of these folders here.
+ If I go in,
+ once again,
+ into Textures,
+ you'll see all of those textures.
+ Now,
+ when we actually imported those,
+ it actually made a separate copy of those and brought those right into our project.
+ Our project itself is the Solar System folder.
+ If I actually go all the way back out to the top level,
+ you can see that within the Solar System folder is the Assets folder,
+ which corresponds to what we're seeing over here in the Project tab.
+ There's also a Packages folder,
+ which corresponds to what we see over here.
+ Packages are various things that you add from Unity and other sources to add functionality to the Unity editor or to your project.
+ For purposes right now,
+ you could basically ignore them.
+ Then all of these other folders are parts of the Unity editor that our project will use,
+ various cache files,
+ et cetera,
+ et cetera.
+ You don't actually see library logs,
+ the temp folder,
+ user settings,
+ and those sorts of things in the Project tab because you never actually have to manipulate them,
+ and you should not ever really touch them.
+ Just let Unity manage those.
+ But everything within the Assets is what you're going to actually work with.
+ Once again,
+ when we imported our assets into Unity,
+ it actually copied them right into the Assets folder,
+ so we have those files and folders here.
+ Now,
+ while you can copy new assets directly into the Assets folder within your operating system and they'll be imported in Unity,
+ you should only rename or move files within the Project tab of the Unity editor.
+ This will ensure that any connections to game assets will be maintained within the editor.
+ Okay,
+ let's go back into Unity.
+ Since we're not going to be working with packages,
+ I'm just going to go ahead and click the little cascade arrow here to close that up so we don't have to see all those packages.
+ Let's move over to the Scene view.
+ Right now,
+ we are actually looking at the sample scene.
+ We can tell that because up here in our overall window,
+ it shows you the project name,
+ solar system,
+ and then what scene we're in,
+ sample scene.
+ Now,
+ the sample scene was given to us by default when we started our new project.
+ It was part of the template that we chose,
+ that 3D core template.
+ Now,
+ the Scene view allows us to navigate the 3D world as well as select and manipulate what Unity calls game objects within the scene.
+ Now,
+ to start out with,
+ we've got a couple game objects already here.
+ We've got a camera.
+ You can see the little icon of the camera.
+ And we've got a light.
+ And if I click on it,
+ you can see them there and they're selected.
+ And if I click off of them,
+ it deselects them.
+ So you can think of the Scene view as your visual editor for the current game level or scene.
+ Let's start by creating a cube in our scene.
+ So I'm going to go ahead under Game Object,
+ go down to 3D Object,
+ and select Cube.
+ Now,
+ once again,
+ there's multiple ways of doing this,
+ so we'll show other ways as we move forward.
+ But for now,
+ let's create a cube.
+ You can see that a cube appears in the middle of our scene.
+ And I'm just going to have this here just as sort of a visual reference so we can look at something beyond the camera and the light.
+ So let's learn how to navigate around the scene a little bit.
+ So this is where it's very important to have a two-button mouse with the scroll wheel,
+ essentially a three-button mouse.
+ So if I left-click,
+ once again,
+ out in space,
+ it deselects.
+ And if I click on or left-click on a game object,
+ it will actually select that.
+ Now,
+ if you right-click and hold,
+ notice I can actually manipulate my view by dragging the mouse while I'm holding the right mouse button.
+ So it's sort of spinning around in place.
+ If I use the scroll wheel and,
+ you know,
+ roll up,
+ I zoom in.
+ If I roll back,
+ I zoom out.
+ Okay,
+ so kind of standard camera controls here.
+ Now,
+ if you hold the Alt key on your Windows keyboard or the Option key on the Mac and left-click,
+ you can see that I'm actually rotating the view around the object that's selected there.
+ You can see that.
+ And if I hold the Alt and the middle button,
+ so pressing the scroll wheel down in my case,
+ it serves as a button.
+ I'm actually,
+ once again,
+ panning left and right with the camera.
+ And if you hold the Alt and the right button and then move in and out,
+ it's sort of like the same thing as the scroll wheel.
+ It just zooms in and zooms out.
+ Okay,
+ so those are sort of basic manipulations of the scene view.
+ Now,
+ one other thing that's really nice is with a game object selected,
+ if you just tap on F on the keyboard,
+ it will zoom in to that object.
+ So,
+ once again,
+ if I zoom out with my scroll wheel and maybe click on the camera game object,
+ tap F,
+ it's going to zoom to that.
+ Or the light here,
+ it's going to zoom to that.
+ Or,
+ once again,
+ the cube,
+ it's going to zoom right into that.
+ Now,
+ depending on the size of your monitor,
+ this scene view might be sort of small.
+ So,
+ one thing that you can do is you actually can make it bigger.
+ And like I showed earlier,
+ you can literally drag these to be a little bit larger,
+ but that's kind of a pain to constantly manipulate your interface.
+ Once again,
+ once I do that,
+ if I go back and re-choose my favorite,
+ it will reset it back.
+ But the other thing that you can do is you can actually hold Shift,
+ Space.
+ So,
+ wherever your mouse is,
+ if you hold Shift,
+ Space,
+ it's going to make whatever interface panel I was within large,
+ sort of a full screen view.
+ So,
+ if I hit it again,
+ Shift,
+ Space,
+ it gets small again.
+ And if I was in a different panel and did Shift,
+ Space,
+ it's going to make that panel large.
+ Once again,
+ I'll do it again to make it smaller.
+ So,
+ this is a quick way,
+ in the case of the scene,
+ with my mouse in there again,
+ hold Shift,
+ Space,
+ makes it large.
+ I can then get a really good view on the scene and do manipulations.
+ So,
+ we'll stay in this view here for a minute.
+ Now,
+ notice there are these little sort of interfaced gizmos,
+ you know,
+ throughout the interface here.
+ If we look at the one in the top right corner,
+ it shows the orientation on the world.
+ So,
+ if I actually tap these,
+ let me tap on the side-to-side ones,
+ notice that it gives me a side view.
+ In this case,
+ a left view,
+ it says there.
+ And if I click through these,
+ I get the back view,
+ the right view,
+ the front view,
+ and then the left view again.
+ If I click the top one,
+ notice it's labeled Y.
+ It's a Y axis.
+ I go to a top-down view on the game.
+ If I click the bottom one,
+ it goes back to the kind of the front view,
+ or in this case,
+ the back view.
+ And if I click again,
+ it goes to the bottom view.
+ Okay,
+ so this is sort of a quick way that you can,
+ you know,
+ rotate around and see your world from different orientations.
+ If you click in the middle,
+ it goes to kind of a back to a perspective orientation.
+ And once again,
+ I can,
+ you know,
+ hold the Alt key and kind of direct click with the left click and drag to kind of get a perspective view on that cube again.
+ Now,
+ if your cube is selected,
+ let me deselect it and select it again.
+ Notice that we get the little gizmo here on the game object that's selected.
+ And this is basically the axes of the particular game object.
+ And notice we've got a Y axis here and an X axis and a Z axis.
+ So just as we were showing up here,
+ we can actually click on these.
+ But when you click on a game object,
+ it actually moves the object.
+ So I'm moving it up and down the Y axis here as I click and drag.
+ You know,
+ once again,
+ generally you use the left click for most things.
+ And then if I click on the X axis,
+ once again,
+ it's going to move left and right.
+ Or the Z axis,
+ it's going to move sort of in and out,
+ depending on,
+ you know,
+ my perspective on the world.
+ Right now,
+ my perspective is kind of from the side.
+ So if I kind of go with this perspective,
+ this would be more,
+ you know,
+ in and out for Z,
+ up and down for Y,
+ and left and right for X.
+ Okay,
+ so that's moving.
+ If you look at the little palette over here,
+ these are kind of your standard tools you have for the scene view.
+ So we're in the move tool right now.
+ If I click the next one down,
+ it's the rotate tool.
+ And you can see my little gizmo changed.
+ And now I'm actually rotating the cube.
+ And once again,
+ you can select whatever axis that you want.
+ And then drag to kind of get whatever orientation you're trying to get.
+ You know,
+ rotating the object sort of around that given axis.
+ If I move to the next tool down,
+ this is the scale tool.
+ Once again,
+ my gizmo changes.
+ And this allows me to scale.
+ Now if I click in the middle,
+ the middle cube,
+ and drag,
+ it scales X,
+ Y,
+ and Z all at the same time.
+ So kind of a symmetrical scaling.
+ Now if I select on one of the individual axis,
+ for example,
+ the X,
+ and drag,
+ notice it's going to take my cube and make it more of a rectangle.
+ Because it's just stretching out in the X direction.
+ Okay,
+ so there are various tools here within the scene that you can use to manipulate your game objects.
+ And know you can always undo things that you do in the Unity editor,
+ in most cases I should say.
+ So under the edit menu,
+ I can undo the last operation,
+ that scaling.
+ And,
+ you know,
+ if you know your keyboard shortcuts on Windows,
+ it's Control Z.
+ On Mac it would be Command Z.
+ You know,
+ I can hit Control Z a few times and kind of get back to where I was before I did all the rotations and the moving and so forth.
+ Okay,
+ it doesn't really matter.
+ This is just an example object.
+ So it doesn't matter if you get back to the exact location that I am.
+ Okay,
+ let's go ahead and shift space to make the scene view smaller.
+ And let's move to the view that's right below the scene,
+ which is the game view.
+ Notice the game view is a different view on the game than the scene.
+ The game view shows what the player sees through the current active camera within the scene.
+ You can't edit the scene through the game view.
+ So I can't click down here and actually edit my game.
+ I can only preview what's in the game.
+ The game view becomes most useful while playing your game.
+ We can play the game by clicking the play button up here.
+ So let me go ahead and click play.
+ Okay,
+ so now I'm in play mode.
+ Notice the play button is depressed.
+ And my game is currently playing.
+ And if I want to stop it from playing,
+ I can hit the play button again.
+ And now I'm back into edit mode.
+ You may want to make the game view larger while playing.
+ Now you can do the same sort of,
+ you know,
+ shift space thing.
+ And then hit the play button that we did before.
+ But Unity actually has this nice operation to make the game view auto maximize when you play.
+ So notice here there's various controls.
+ One of these is it says play focused for me right now.
+ If I click it,
+ I can choose to play maximized.
+ So let me do that.
+ And now when I hit play,
+ notice what happens.
+ The game view auto maximizes.
+ And when I stop playing,
+ it goes back to the default size.
+ This is nice when you want a more immersive experience while playing.
+ There are times,
+ however,
+ where you want to see rest of the editor while the game plays to aid in debugging and modifications.
+ We'll see this as we get further into the project.
+ Now within the game view,
+ notice you can set the scale and aspect ratio of the game.
+ So the scale here,
+ I can zoom in.
+ Notice the magnification size.
+ And if you zoom in,
+ notice you get actual scroll bars left and right.
+ Because I'm zoomed in to the screen and I can actually scroll over the screen.
+ Zoom back out to 100% would be the default zoom level.
+ And over here where it says free perspective,
+ I can actually pick a different aspect ratio.
+ So if I was targeting a given platform,
+ maybe an HDTV,
+ I might set this to a 16 by 9 aspect ratio.
+ Notice it now makes my game view a little bit different.
+ And if I play this,
+ it's not going to,
+ you know,
+ cover my entire monitor now.
+ It's going to be just the 16 by 9 aspect ratio.
+ And,
+ you know,
+ I can choose other things.
+ I can do full HD,
+ which also would be a 16 by 9 aspect ratio.
+ So it's not going to really change,
+ but it's a set pixel width and height.
+ And you could actually create additional setups here.
+ So if you were targeting,
+ for example,
+ like an iPad with a specific resolution or a specific aspect ratio,
+ you could go in and,
+ you know,
+ set whatever that resolution was here or set the aspect ratio and actually name it something.
+ Okay,
+ we'll do that later in the class.
+ So for now,
+ let me just cancel that and go back.
+ The last thing I want to demo within the game view is the stats button.
+ If you tap on this option,
+ a stats window will open within the game view,
+ which is a nice way to quickly get some performance metrics such as frames per second as your game plays within the editor.
+ Okay,
+ let's go ahead and turn off the stats view for now and stop playing.
+ And I'm going to go ahead and turn off the play maximize and go back to play focus for now.
+ Now,
+ one important thing to note is that there is a really big distinction within the Unity editor between playing and not playing.
+ When your project is not playing,
+ you're editing your scene.
+ When your project is playing,
+ you're in play mode and testing the game.
+ We'll talk more about this distinction later in this project.
+ For now,
+ though,
+ let's modify the editor to help distinguish between playing and not playing.
+ within Edit,
+ Preferences.
+ This will bring up the preferences for Unity.
+ Now if you're on a Mac,
+ go to the Unity menu and choose Settings.
+ And what I want to do is I want to move to the color options within the Preferences or Settings,
+ and notice there's various colors we can modify in the interface,
+ and one of those is the Play Mode Tint.
+ So let me go ahead and select that,
+ and this will bring up my color picker,
+ and I'm going to set this relatively precisely.
+ So I'm gonna set the red to 255,
+ the green to 225,
+ and the blue to 225.
+ Okay,
+ so we all kind of have the same thing here.
+ It's kind of a pinkish color,
+ and you can set whatever color you want,
+ but just for purposes of example,
+ this is what I chose.
+ And I'll go ahead and close that,
+ and close this again.
+ Now notice when I play,
+ my editor colors will change.
+ So I got this sort of pinkish version,
+ kind of a almost like a red.
+ So I know that I'm in Play Mode,
+ and I shouldn't be editing while I'm in Play Mode because I'm in Play Mode.
+ Now if I stop,
+ you can see the editor goes back to the default color.
+ So this helps us realize that we are in Play Mode versus Edit Mode.
+ Okay,
+ let's move on to the next part of the interface,
+ which is the Hierarchy.
+ Now the Hierarchy is a hierarchical list of game objects that are in the scene.
+ From the Hierarchy,
+ you can select a game object.
+ So for example,
+ the cube,
+ and I can rename it,
+ I can delete it,
+ among other things.
+ There is a direct link between the Hierarchy and the Scene View.
+ So let me go back to my Move tool here,
+ and if I select off in the scene,
+ and then click on the cube,
+ notice it selected it over in the Hierarchy.
+ If I click off in the Hierarchy,
+ and then select the cube in the Hierarchy,
+ it selects it in the scene.
+ So there is a one-to-one relationship.
+ It's essentially a different view on the scene.
+ So the scene is a visual view on the scene.
+ The Scene View is a visual view of the scene,
+ and the Hierarchy is a more outlined view of the scene.
+ Now the reason they call this the Hierarchical View is because you could actually have a Hierarchy.
+ So notice that I've got my scene name here,
+ and a little cascade arrow.
+ So everything is inside of the scene,
+ so that's sort of a Hierarchy.
+ And these are all game objects,
+ and game objects could actually have child game objects.
+ So for example,
+ I can grab my directional light here,
+ and then drop it on the cube,
+ and now it is a child game object of the cube game object.
+ And once again,
+ I have a little cascade arrow here that I could close or open.
+ When I close it,
+ it still exists,
+ you're just not seeing it within the Hierarchy.
+ If I zoom out,
+ you can see there's the light,
+ and once again,
+ it just is a child of that game object.
+ So if I go back to the cube now,
+ and move the cube,
+ notice the light goes with it.
+ Okay,
+ so that's sort of the parent-child relationship.
+ If I drag the light back outside of the cube,
+ and then select the cube,
+ and move it,
+ notice the light does not move with the cube game object.
+ We'll talk more about the parent-child relationship as we go,
+ but for now,
+ you can clearly see this relationship in the Hierarchy view.
+ All right,
+ the last thing that we want to look at is the Inspector over here.
+ The Inspector will show details on whatever's selected within the Unity interface.
+ In this case,
+ the cube is selected,
+ so the Inspector shows you all the details on the cube.
+ So game objects,
+ in this case the cube game object,
+ are made up of what are called Components,
+ which you can see in the Inspector.
+ So all of these things are Components.
+ The Transform,
+ the Mesh Filter,
+ the Mesh Renderer,
+ Box Collider,
+ and so forth.
+ So for example,
+ every game object,
+ if I select through these,
+ notice they've all got Components,
+ but all of them start with a Transform Component.
+ So the Transform Component is a default component of all game objects,
+ and the Transform Component is the position,
+ the rotation,
+ in the scale of the game object.
+ So once again,
+ if I move this cube,
+ notice the numbers are changing over in the Inspector.
+ And in the Inspector,
+ I could go back and I can reset this,
+ let's say back to zero,
+ and it moved over there in the scene.
+ So once again,
+ there's a direct relationship between what we are doing in the Inspector,
+ on the cube,
+ and what actually happens in the scene.
+ Now notice the little question mark at the top of each of these Components.
+ If you click on this,
+ it will bring up the documentation about the respective Component.
+ Let me go ahead and do that.
+ This will fire off your web browser and bring up the documentation,
+ in this case,
+ on the Transform Component.
+ So I can read through it,
+ I can read about the different properties,
+ what they are,
+ what they do,
+ and so forth.
+ So this is a great way to kind of get just-in-time information as you're exploring the Unity Editor and you're trying to figure out what this is,
+ what it does.
+ Remember that little question mark,
+ click it,
+ read the documentation,
+ and learn as you go.
+ Okay,
+ let's go back to the Unity Editor.
+ Okay,
+ as a quick review,
+ once again,
+ we've got GameObjects here in our scene and in our Hierarchy.
+ If we select a GameObject,
+ we see the Components of that GameObject over in the Inspector,
+ and we could edit their values there.
+ We can preview and test our game in the Game View by clicking the Play button,
+ and then we enter Play Mode when we do that,
+ and we changed our color a little bit so we can recognize that Play Mode.
+ And of course,
+ we could play Maximized if we wanted to.
+ And then when we stop playing,
+ we go back into Edit Mode.
+ And our Project Panel shows all of our project files,
+ or what Unity calls Game Assets,
+ that we can organize into files and folders.
+ And,
+ you know,
+ this Project Panel represents directly what we see out in the file system in the case of our Assets or our overall project folder that contains our entire project,
+ you know,
+ Assets,
+ Packages,
+ and so forth,
+ within our file system.
+ Now that we know a bit about the Unity Editor,
+ we're ready to start building our solar system scene.
+\end_layout
+
+\end_body
+\end_document

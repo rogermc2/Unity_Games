@@ -1,0 +1,494 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+In this video,
+ we'll set up our solar system with the sun and a few planetary bodies.
+ 
+\end_layout
+
+\begin_layout Standard
+Our objectives will be to create the scene and then populate it with game objects that make up the sun,
+ earth,
+ and moon,
+ and modify their transforms to set their position and scale in 3D space.
+\end_layout
+
+\begin_layout Standard
+The first thing that we want to do is create a new scene that we're going to build .
+ 
+\end_layout
+
+\begin_layout Standard
+Currently,
+ I'm actually within my sample scene so I'll go ahead and close down this folder to keep it organized so that you can see the sample scene.
+\end_layout
+
+\begin_layout Standard
+This is the scene that Unity gave us when we chose that 3D core template and we've been building off of that.
+ 
+\end_layout
+
+\begin_layout Standard
+But I want to create a new scene.
+\end_layout
+
+\begin_layout Standard
+So one thing I can do is click File,
+ New Scene which will bring up my new scene window.
+ 
+\end_layout
+
+\begin_layout Standard
+There's two ways of creating new scenes.
+ We can create them completely empty or we can create the basic sort of built-in template for the scene which I will do.
+ 
+\end_layout
+
+\begin_layout Standard
+So let me go ahead and choose Create.
+ 
+\end_layout
+
+\begin_layout Standard
+I will ask us if we want to save our sample scene.
+ I'm going to end up deleting it so it doesn't matter either way.
+ I'll click Save.
+\end_layout
+
+\begin_layout Standard
+Now I'm in my new scene.
+ Notice at the top,
+ you can see that I'm in the untitled scene because I haven't actually saved my scene.
+ 
+\end_layout
+
+\begin_layout Standard
+I can start working on my scene right away but it's not actually saved yet.
+ 
+\end_layout
+
+\begin_layout Standard
+For purposes of example I'll go to File and choose Save which is essentially saving the scene.
+\end_layout
+
+\begin_layout Standard
+It will ask me where I want to put my scene.
+ Just for purposes of example I'll put it at the top level of my assets.
+\end_layout
+
+\begin_layout Standard
+I'll call it my test scene and go ahead and click Save.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see over here in my project that I've got my test scene right here but we always want to keep organized within Unity.
+ 
+\end_layout
+
+\begin_layout Standard
+Our games will bloat to thousands of files so that's why I try to always make logically named folders.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that we already have a scenes folder so I can actually drag and drop this into the scenes folder.
+ 
+\end_layout
+
+\begin_layout Standard
+Now I've got both of my scenes there and when I named this I didn't name it a very logical name.
+ It's always important to name things logically as well.
+\end_layout
+
+\begin_layout Standard
+This is going to end up being my solar system scene so I'll right click on this and rename it.
+\end_layout
+
+\begin_layout Standard
+I'm going to name it solar system.
+ Just like that it's already a scene so I don't have to add the world scene onto it.
+ 
+\end_layout
+
+\begin_layout Standard
+The sample scene was something that we just got when we started.
+ We don't need it anymore so I'm going right click on that and delete it.
+ 
+\end_layout
+
+\begin_layout Standard
+Make sure that you've got the right scene selected,
+ the sample scene,
+ and choose delete.
+ 
+\end_layout
+
+\begin_layout Standard
+It does give me a warning because this is actually a destructive process that I can't undo.
+ This is actually deleting the file in the file system.
+\end_layout
+
+\begin_layout Standard
+So whenever you're working in the projects panel it's kind of more of a destructive process versus everything else in the editor that you can undo.
+ I'll choose delete.
+ 
+\end_layout
+
+\begin_layout Standard
+I deleted that sample scene.
+ 
+\end_layout
+
+\begin_layout Standard
+Another thing that I like to do with my project panel is to not only put things in logically named folders but also make them so that I can find them quickly.
+ 
+\end_layout
+
+\begin_layout Standard
+Eventually my project might blow out to lots of different folders,
+ lots of different files.
+ 
+\end_layout
+
+\begin_layout Standard
+Scenes is something that you're always trying to find quickly.
+\end_layout
+
+\begin_layout Standard
+Unity by default sorts your assets alphabetically.
+ 
+\end_layout
+
+\begin_layout Standard
+If I right click on the scenes folder I'm going to rename it and also add a simple underscore in front of the scene's name.
+\end_layout
+
+\begin_layout Standard
+When I do that,
+ the scenes will be sorted to the top of the assets.
+ It's still called scenes but we added that underscore to sort it to the top so that we can quickly find our scenes.
+ It's at the top of our assets.
+ 
+\end_layout
+
+\begin_layout Standard
+Now that we have our scene created,
+ let's populate it with some game objects.
+ 
+\end_layout
+
+\begin_layout Standard
+We're going to create a simple model of the solar system.
+ 
+\end_layout
+
+\begin_layout Standard
+We start by creating the sun.
+ 
+\end_layout
+
+\begin_layout Standard
+Earlier I used the game object menu and 3D objects to create objects but that's a multi-step process.
+ 
+\end_layout
+
+\begin_layout Standard
+There's a shortcut right here in your hierarchy,
+ this little plus drop down.
+\end_layout
+
+\begin_layout Standard
+We can click that and go right to 3D object and select the sphere.
+ OK,
+ so it's just kind of a shortcut,
+ a little quicker way to create things.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice the sphere game object in our hierarchy,
+ I'm going to rename this as sun because we're going to end up having a bunch of spheres in our solar system models.
+\end_layout
+
+\begin_layout Standard
+We want to be logical,
+ be organized and name our things accordingly.
+ 
+\end_layout
+
+\begin_layout Standard
+Now I want to move this and position it into the middle of the world and by chance,
+ based on my view,
+ it actually did that.
+ 
+\end_layout
+
+\begin_layout Standard
+So I'm at position 0,
+ 0,
+ 0 in the X,
+ Y,
+ and Z.
+ If yours is not that way go ahead in the inspector and set it to 0,
+ 0,
+ 0,
+ 
+\end_layout
+
+\begin_layout Standard
+If I click on that game object and tap F with the cursor in the scene view it will zoom right in to the sun game object.
+ 
+\end_layout
+
+\begin_layout Standard
+Now I am in a perspective on that and I want to do a top-down view so I'm going to click on the orientation of the Y-axis and we'll get a top-down view of our sun.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's go ahead and create the earth now.
+ I'll click the little plus,
+ go to 3D object and create a sphere which I'lll name earth.
+ 
+\end_layout
+
+\begin_layout Standard
+You don't see it because it's right on top of the sun.
+\end_layout
+
+\begin_layout Standard
+So we're going to move it.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice as I drag it out you can see both of the spheres.
+ Or we can move it using the inspector.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to set this at 2 in the X which is in the metric system.
+ So it's two meters out from the center of the world,
+ 0,
+ 0.
+ 
+\end_layout
+
+\begin_layout Standard
+By doing that I can't quite see it so in the scene view I'll use my scroll wheel and zoom out a little so that I can see both the sun and the earth.
+ 
+\end_layout
+
+\begin_layout Standard
+The sun and the earth are the same size but we want the earth to be smaller.
+ 
+\end_layout
+
+\begin_layout Standard
+This isn't going to be a scale model of the solar system by any means.
+ It's more of a simplified model that you might see in an elementary science class.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to set the scale of the earth to 0.5 in the X direction,
+ 0.5 in the Y and 0.5 in the Z.
+ So that it's basically half the size of the sun.
+\end_layout
+
+\begin_layout Standard
+We want to create one last sphere for the moon.
+ We can create it from scratch using the same process that we did for the other two objects but for purposes of example I'm going to go ahead and duplicate the earth.
+ 
+\end_layout
+
+\begin_layout Standard
+Right-click on the earth game object and I can select Duplicate which creates a new earth.
+ Notice it slightly renamed it.
+ 
+\end_layout
+
+\begin_layout Standard
+If you tap and then move your mouse down a little bit,
+ it'll go into kind of auto-rename mode.
+ Or you can right-click and choose Rename .
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to rename it as Moon.
+ It's right on top of the earth now because we duplicated it.
+ So we need to move it.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to move it a little bit.
+ I'll go to 1.5 in the X direction and leave the Y and the Z as 0 and I'm going to set it scaled quite a bit smaller.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to set the scale to 0.1,
+ 0.1,
+ and 0.1.
+\end_layout
+
+\begin_layout Standard
+So we've now got our scene view which is a a top-down view on the world and then we've got our game view which is a side view on the world.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that in our game view all of the spheres look relatively small.
+ That's because of the position of the camera in relationship to those spheres.
+\end_layout
+
+\begin_layout Standard
+So let's find the main camera within our hierarchy and select it.
+ Cameras are game objects themselves with a transform.
+ 
+\end_layout
+
+\begin_layout Standard
+We're going to reposition that game object.
+ Notice that it's at 0,
+ 1,
+ -10.
+ Let's set it to 0,
+ 0.
+ so that it's right on the base of the world and rather than -10,
+ move it in a little bit and set it to -3 meters so that it's a lot closer to the center of the world which is where the sun is.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that the game view updated and we can now see our solar system quite a bit closer.
+ 
+\end_layout
+
+\begin_layout Standard
+But you can see everything is pretty plain looking so far,
+ just this kind of off-white color.
+ 
+\end_layout
+
+\begin_layout Standard
+We'll resolve this in the next step through the use of materials.
+ 
+\end_layout
+
+\begin_layout Standard
+For now,
+ go ahead and save our scene.
+ 
+\end_layout
+
+\end_body
+\end_document

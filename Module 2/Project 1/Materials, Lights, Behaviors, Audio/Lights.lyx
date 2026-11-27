@@ -1,0 +1,829 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Lights
+\end_layout
+
+\begin_layout Standard
+In this video we'll discuss the goals of lighting,
+ the different types of lights and their purposes and then add some light to our world.
+ 
+\end_layout
+
+\begin_layout Standard
+The goals of lighting include illumination,
+ modeling,
+ focus and a tool to create a visual style.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's talk a bit more about the first three goals.
+ 
+\end_layout
+
+\begin_layout Standard
+Without illumination we will not be able to see anything in our game world.
+ 
+\end_layout
+
+\begin_layout Standard
+With illumination we'll be able to see that there are game objects within our scene.
+ 
+\end_layout
+
+\begin_layout Standard
+But illumination alone is often not enough.
+ With the proper type of lighting we will use lights for modeling.
+\end_layout
+
+\begin_layout Standard
+That is we can reveal the structural and dimensional qualities of our game objects.
+ 
+\end_layout
+
+\begin_layout Standard
+We can also use lights to reveal spatial relationships between models and help establish the time of day.
+\end_layout
+
+\begin_layout Standard
+Lastly,
+ with lights we can create contrast within the scene.
+ That is,
+ create areas of dark and light.
+\end_layout
+
+\begin_layout Standard
+This can be used to help direct and focus a player's attention.
+ 
+\end_layout
+
+\begin_layout Standard
+This table summarizes the type of basic lights we have in Unity and their primary purpose.
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset Float table
+placement H
+alignment center
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Light
+\begin_inset Newline newline
+\end_inset
+
+Type
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Description
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Primary
+\begin_inset Newline newline
+\end_inset
+
+Purpose
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Ambient
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Reflected
+\begin_inset Newline newline
+\end_inset
+
+Light
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Illumination
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Directional
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Sunlight
+\begin_inset Newline newline
+\end_inset
+
+(parallel rays)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Illumination and
+\end_layout
+
+\begin_layout Plain Layout
+modeling
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Point
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Light Bulb
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Illumination and
+\end_layout
+
+\begin_layout Plain Layout
+modeling
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Spot
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Flashlight
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Modeling and
+\begin_inset Newline newline
+\end_inset
+
+focus
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+Purpose Of Lights
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Lights can be either direct or indirect.
+\end_layout
+
+\begin_layout Standard
+Direct light is light that is emitted,
+ hits a surface once and is then reflected directly into a sensor such as the game camera.
+ 
+\end_layout
+
+\begin_layout Standard
+Indirect light is all other light that is ultimately reflected into the camera including light that hits surfaces several times and skylight.
+\end_layout
+
+\begin_layout Standard
+Unity can calculate direct lighting,
+ indirect lighting and both.
+ 
+\end_layout
+
+\begin_layout Standard
+The lighting techniques that Unity uses depends on how a project is configured.
+ 
+\end_layout
+
+\begin_layout Standard
+Lights can also be calculated in real-time or baked.
+ 
+\end_layout
+
+\begin_layout Standard
+Real-time lighting is when Unity calculates lighting at runtime while the game plays.
+ 
+\end_layout
+
+\begin_layout Standard
+Baked lighting is when Unity performs lighting calculations in advance within the editor then saves the results as lighting data which is then applied at runtime.
+ 
+\end_layout
+
+\begin_layout Standard
+In Unity a project can use real-time lighting,
+ baked lighting or a mixture of the two.
+\end_layout
+
+\begin_layout Standard
+There are a few things to realize with the lighting in game engines such as Unity.
+\end_layout
+
+\begin_layout Standard
+Lights have no geometry.
+ Results of light are seen but the light itself is not seen.
+\end_layout
+
+\begin_layout Standard
+If you want to see a light,
+ such as a light bulb,
+ you need to have a 3D model of the light bulb and then put a real-time light inside of it to effectively turn it on.
+ 
+\end_layout
+
+\begin_layout Standard
+Lights are processor intensive.
+ The more lights you have the more it will slow down the performance of your game for real-time lights or the longer it will take to calculate the lighting for baked lighting.
+ 
+\end_layout
+
+\begin_layout Standard
+Shadows and other lighting effects will also negatively affect performance.
+\end_layout
+
+\begin_layout Standard
+So you should use lights sparingly.
+\end_layout
+
+\begin_layout Standard
+Overall,
+ lighting is a complex topic with a lot of depth.
+\end_layout
+
+\begin_layout Standard
+We'll just scratch the surface in this project.
+ 
+\end_layout
+
+\begin_layout Standard
+Our objectives will be to adjust the directional light and add a light to our sun so that it looks like it's emitting light out towards the planets.
+\end_layout
+
+\begin_layout Standard
+Right now our scene only has one light in it.
+ It's the directional light that Unity provided to us when we created our scene.
+ 
+\end_layout
+
+\begin_layout Standard
+This light is important as without it the textures on our game objects could not be seen.
+ 
+\end_layout
+
+\begin_layout Standard
+To demo this select the directional light game object and turn it off in the inspector.
+\end_layout
+
+\begin_layout Standard
+There are two ways to turn it off.
+ You can either turn off the entire game object using this checkbox at the top or the inspector.
+ 
+\end_layout
+
+\begin_layout Standard
+Choosing that it turns off the game object in the Game view.
+ Notice that it goes gray in the hierarchy and that the world goes dark then I can turn it back on.
+ 
+\end_layout
+
+\begin_layout Standard
+The other way to turn it off is to turn off this light component.
+ If I turn off the light component it also turns the light off in essence and gets rid of the directional light from the world.
+\end_layout
+
+\begin_layout Standard
+I'll turn this back on so that we can see it.
+ 
+\end_layout
+
+\begin_layout Standard
+This is a directional light so if I move the position of it,
+ right now it's right there.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll zoom out a little bit so I can see the controls.
+ Notice that as I move it around the X,
+ Y and Z is changing.
+\end_layout
+
+\begin_layout Standard
+Notice that the lighting doesn't change in my world.
+ That's because this is a directional light.
+ It's shining from a certain direction and hitting everything.
+ It's like being infinitely out there pointing across the world so position does not matter for a directional light.
+ 
+\end_layout
+
+\begin_layout Standard
+As it is a directional light to change the lighting we change the rotation of the directional light.
+ 
+\end_layout
+
+\begin_layout Standard
+So let's adjust the rotation a bit by choosing the rotation tool and rotating around.
+\end_layout
+
+\begin_layout Standard
+See which axis I want to do.
+ I'll flip it around entirely so the light's coming kind of from the top.
+ You can see these little lines coming out of it to kind of show the direction of it.
+ I'm just going to try to light my objects a little bit here.
+\end_layout
+
+\begin_layout Standard
+Whatever direction you'd like for that directional light is fine.
+ You don't have to follow exactly what I do.
+\end_layout
+
+\begin_layout Standard
+So let's examine some of the light components on the game object.
+ 
+\end_layout
+
+\begin_layout Standard
+There are a lot of properties here as well.
+ Remember,
+ that you can click that little question mark to bring up the documentation and read more about each of the properties.
+\end_layout
+
+\begin_layout Standard
+For now I just want to adjust the intensity property.
+ I'll turn it down a little bit.
+ Notice that if you roll over the name it brings up a tool tip so that things like numbers can be adjusted.
+ It also brings up these double arrows so if I click and drag I can turn it up or turn it down and preview what it looks like through a quick preview mechanism here.
+ Or you could click on this and type in a set number.
+\end_layout
+
+\begin_layout Standard
+I'm going to turn the intensity down a little bit to something like 0.5.
+ so that the directional light lights the surfaces a little bit but it doesn't really reflect the light coming out from the sun.
+ 
+\end_layout
+
+\begin_layout Standard
+For that we need another light.
+ 
+\end_layout
+
+\begin_layout Standard
+So over in the hierarchy I'm going to click the plus and go down to light.
+\end_layout
+
+\begin_layout Standard
+I'm going to choose a point light because a point light is like a light bulb.
+ We want a light bulb in the middle of our sun emitting out.
+\end_layout
+
+\begin_layout Standard
+Let's go ahead and create that and call it my sunlight.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that it's selected in the scene view.
+ 
+\end_layout
+
+\begin_layout Standard
+I want to make sure the position of the sunlight is at 0,
+ 0,
+ 0,
+ which it is in my case.
+ It may not be in yours.
+ So if it isn't go ahead and move it to 0,
+ 0,
+ 0 so that it's at the same position as the sun.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to adjust some of the properties of the light.
+\end_layout
+
+\begin_layout Standard
+I'm going to set its range to be a little bit smaller.
+ Right now the range is 10 meters and if I zoom out here you can see the overall range;
+ it goes from the center out 10 meters.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to dial this back.
+ I could grab the little corners and dial it back that way.
+\end_layout
+
+\begin_layout Standard
+Notice that it's changing the range in the inspector.
+\end_layout
+
+\begin_layout Standard
+Or I can click and go this way and see it change in the scene view.
+\end_layout
+
+\begin_layout Standard
+I'm going to set the range at 5 for purposes of example.
+ So if I zoom in a little bit in the scene you can see that it's I think my earth was was at 1.5 meters out so the sunlight's going quite a bit farther than that but eventually if an object was out here it would be outside that light in the darkness of space.
+ 
+\end_layout
+
+\begin_layout Standard
+The directional light would still light it a bit but it wouldn't get as much light from the point light.
+\end_layout
+
+\begin_layout Standard
+Now,
+ another property of the sunlight below range is the color.
+ The color defines the color temperature of the light so I'm going to click on this.
+ 
+\end_layout
+
+\begin_layout Standard
+It brings up the color picker once and we can set a color.
+ Notice that as I do this,
+ it changes the color a little bit seen on the earth as I manipulate it.
+ 
+\end_layout
+
+\begin_layout Standard
+It's fairly subtle,
+ if I turn up the intensity we'll see that more.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll exit out of here for a minute.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to turn up the intensity of this light from 1 to 3 so that it's more intense.
+ 
+\end_layout
+
+\begin_layout Standard
+Now I'll go back to the color picker and you can really see the color change happening down there in the game view.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to make this an off-white color.
+ I don't want it red so much.
+ I want it a little more yellow.
+ So I'll pick the yellow part of the spectrum and a little bit whitish yellow.
+ 
+\end_layout
+
+\begin_layout Standard
+Now I can turn on and turn off this light to see the effect that it has in my game view.
+ 
+\end_layout
+
+\begin_layout Standard
+One other property that I want to demo of the point light is halo.
+ 
+\end_layout
+
+\begin_layout Standard
+I can turn on draw halo and notice what it does.
+ It actually draws a halo around the sun and in the scene view it's really loud.
+ It's a little hard to see the sun behind it.
+ It's still there.
+ But in the game view,
+ it's not quite as loud.
+ 
+\end_layout
+
+\begin_layout Standard
+So that's an effect that you can have if you choose to do that.
+\end_layout
+
+\begin_layout Standard
+Based on the range the halo will be bigger or smaller.
+ So if I increase the range can see that it gets bigger or smaller based on that.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll set the range to five and turn the halo off.
+ Feel free to keep it on if you like that effect.
+ 
+\end_layout
+
+\begin_layout Standard
+Now,
+ given that the light is coming from the sun we want to attach it to the sun.
+ We can do this in two ways.
+\end_layout
+
+\begin_layout Standard
+First,
+ we could make the game light game object a child of the sun game object.
+ To do this we grab this game object and drag and drop it on the sun so that now it is a child object of the sun.
+\end_layout
+
+\begin_layout Standard
+If the sun ever moves the light inside of it will move with it.
+ 
+\end_layout
+
+\begin_layout Standard
+A second way to add the light to the sun is to put the light component into the sun game object itself because lights are just components of game objects.
+ 
+\end_layout
+
+\begin_layout Standard
+To demonstrate this let's go to the sun light game object and find the light component.
+ 
+\end_layout
+
+\begin_layout Standard
+If I click on the three little dots here it'll bring up a menu and I could copy this component so I'll choose copy component then go to the sun game object.
+ Typically I would choose the top component,
+ in this case the transform component,
+ and click the three little dots then go down and choose to paste component as new so whatever component I copied it's going to paste it as a new component.
+ 
+\end_layout
+
+\begin_layout Standard
+If I did that properly and scroll down I'm going to have a new component on my sun game object.
+ 
+\end_layout
+
+\begin_layout Standard
+In this case,
+ it's the light component which has all the properties of that component when we copied it.
+ 
+\end_layout
+
+\begin_layout Standard
+So now that we've got the light on the sun itself we don't need the sunlight game object so I can go to that,
+ I can right click,
+ and delete that extra game object.
+ 
+\end_layout
+
+\begin_layout Standard
+So for the light itself you can see the icon of the light in the scene view.
+ The point light is actually shown right there.
+ 
+\end_layout
+
+\begin_layout Standard
+Now,
+ for the directional light,
+ it doesn't matter where it is,
+ it's just rotation.
+ 
+\end_layout
+
+\begin_layout Standard
+I can move it off here so that it doesn't crowd up my space.
+ It's still has the same lighting effect no matter where it is within the scene.
+ 
+\end_layout
+
+\begin_layout Standard
+As a last step in lighting go back to the window,
+ rendering,
+ lighting option and within the environment is where we set our skybox.
+\end_layout
+
+\begin_layout Standard
+Notice that there's also a sun source which lets us specify a light that's the source of the sun.
+ 
+\end_layout
+
+\begin_layout Standard
+For this project it doesn't matter but we'll set it.
+ If I click the little target here and then choose the scene it's going to show all the lights in the scene.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to target the sun because the sun is the source in this scene.
+ 
+\end_layout
+
+\begin_layout Standard
+Now close the lighting window.
+ 
+\end_layout
+
+\begin_layout Standard
+Our basic lighting is now set up for our solar system so go ahead and save the scene.
+\end_layout
+
+\end_body
+\end_document

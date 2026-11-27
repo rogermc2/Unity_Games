@@ -1,0 +1,213 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Create 2D Unity Project In Unity Hub
+\end_layout
+
+\begin_layout Standard
+In this video we'll create our 2D Unity project in Unity Hub.
+ 
+\end_layout
+
+\begin_layout Standard
+The first step is to open Unity Hub and select Projects on the left-hand side then click the New Project button.
+\end_layout
+
+\begin_layout Standard
+In the middle you can set the version of Unity that you want to use.
+ 
+\end_layout
+
+\begin_layout Standard
+Make sure to pick the version specified in the course.
+ 
+\end_layout
+
+\begin_layout Standard
+In the middle we can select our template.
+ 
+\end_layout
+
+\begin_layout Standard
+As this is a 2D project we want to select the 2D core template.
+ 
+\end_layout
+
+\begin_layout Standard
+On the left-hand side we can set our project name.
+ I'm going call this project 2D Shooter.
+ 
+\end_layout
+
+\begin_layout Standard
+Before we click the Create button let's see where your files for the project will be saved.
+ 
+\end_layout
+
+\begin_layout Standard
+If you click on the little folder icon here by location Unity will open a window that allows you to browse through your file system.
+ Select the location where you want to save your project.
+ 
+\end_layout
+
+\begin_layout Standard
+If you recall in the Solar System project I created a Unity Projects folder within my user folder to store my Unity projects.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll select this folder.
+ If you don't already have it you can create your own Unity Projects folder using the New Folder button on Windows and there's an equivalent button on the Mac.
+ Remember not to place your Unity projects within a cloud-syncing folder such as your Documents folder or on the desktop.
+ 
+\end_layout
+
+\begin_layout Standard
+With those things set I'll go ahead and click Create Project.
+ 
+\end_layout
+
+\begin_layout Standard
+Unity will create a new empty 2D project for us based on the 2D core template which can sometimes take some time to do.
+ 
+\end_layout
+
+\begin_layout Standard
+Once your project has been created it should open in the version of Unity that you specified.
+ You can see that in the title up here at the top of my window.
+ 
+\end_layout
+
+\begin_layout Standard
+In the Solar System project we set up a favorite layout which I have currently selected.
+ 
+\end_layout
+
+\begin_layout Standard
+Unity generally will remember the previous layout that you selected.
+ If your editor does not look like mine,
+ you may want to choose your favorite layout.
+ 
+\end_layout
+
+\begin_layout Standard
+If you did that in the previous project in the Layout drop-down.
+ If you didn't create a favorite layout,
+ the one that I'm using is the two-by-three layout.
+ 
+\end_layout
+
+\begin_layout Standard
+Then I'm going to the Project tab and selecting the dot-dot-dot and switching to a one-column layout,
+ and that's essentially the same thing that I saved as my favorite.
+ So if you want to save that,
+ you can go ahead and click Save Layout,
+ and then save it as a favorite layout if you don't already have that done.
+\end_layout
+
+\end_body
+\end_document

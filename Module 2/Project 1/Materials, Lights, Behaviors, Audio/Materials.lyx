@@ -1,0 +1,499 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Materials
+\end_layout
+
+\begin_layout Standard
+In this video,
+ we'll enhance the look of our solar system through the use of materials.
+ 
+\end_layout
+
+\begin_layout Standard
+A game object is often made up of 3D geometry,
+ sometimes called a 3D model.
+ 
+\end_layout
+
+\begin_layout Standard
+It is represented here as a wireframe.
+ You could think of the material as wrapping paper around the geometry.
+\end_layout
+
+\begin_layout Standard
+All game objects that are visible have a material and all materials have a shader.
+\end_layout
+
+\begin_layout Standard
+A shader basically defines a formula for how material is rendered.
+ That is,
+ how the material looks.
+ 
+\end_layout
+
+\begin_layout Standard
+The material and shader are what makes the game object visible on the screen.
+ 
+\end_layout
+
+\begin_layout Standard
+There are different types of shaders,
+ each with their own properties.
+\end_layout
+
+\begin_layout Standard
+One of the common properties of a shader is a texture.
+ 
+\end_layout
+
+\begin_layout Standard
+In this example the texture is what makes the sphere look like the planet Earth.
+ 
+\end_layout
+
+\begin_layout Standard
+Our objectives are to create materials for the sun,
+ the earth and the moon as well as create a skybox material.
+ 
+\end_layout
+
+\begin_layout Standard
+A skybox is a special type of material that is wrapped around the entire scene that displays the vastness beyond of the world which in our case is outer space.
+\end_layout
+
+\begin_layout Standard
+Let's start by creating a material in the textures folder the sun texture.
+ This is a JPEG image provided by NASA of the sun.
+\end_layout
+
+\begin_layout Standard
+The shortcut is to drag a texture and drop it onto a game object so I'm going to drop it onto the sun game object.
+ 
+\end_layout
+
+\begin_layout Standard
+You can see that it immediately updated both in the scene view and the game view to basically wrap like wrapping paper that texture around the sun game object.
+ 
+\end_layout
+
+\begin_layout Standard
+This shortcut does several things.
+ It creates a new material game asset.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice we've got a new folder called materials that appeared.
+ Unity auto did that for us and within that folder we've got material assets.
+ 
+\end_layout
+
+\begin_layout Standard
+If I go back to the sun game object you can see that it actually applied that material right here to that mesh renderer component on the sun.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's now set up the earth the same way.
+ So we're going to find that earth texture and we can drag and drop it right on the earth game object.
+ You can drop it in the hierarchy or you can drop it right in the scene if you can find the game object and target it accordingly.
+ So I'll drop and it created a new material for that texture.
+ 
+\end_layout
+
+\begin_layout Standard
+On the game object it applied the material to the mesh renderer component of the earth game object.
+ Let's do the moon now.
+ But let's create a material from scratch so we can see what exactly happens during the shortcut.
+\end_layout
+
+\begin_layout Standard
+Within the materials folder I'm going to create a new material.
+ Just like the hierarchy has the plus within the projects we also have this plus menu.
+ So let's select that and scroll down to material.
+ 
+\end_layout
+
+\begin_layout Standard
+So these are things that we can actually create within our project and in this case it's a material.
+\end_layout
+
+\begin_layout Standard
+I created a new material and I'll name it in the same way the other ones were.
+ I'll call it the moon texture material and hit return to apply that name.
+ 
+\end_layout
+
+\begin_layout Standard
+In the inspector we've got all of the properties of the material.
+ We'll look at more of these down the road.
+ There's a lot of them here.
+ You could click the little question mark to bring up the documentation and learn more about materials.
+ It's a fairly deep topic.
+ But for now we can just do the basics.
+ 
+\end_layout
+
+\begin_layout Standard
+What we want to do is to set the texture.
+ These little boxes here are for textures and we want to set the albedo texture accordingly.
+ 
+\end_layout
+
+\begin_layout Standard
+There's multiple ways of doing this.
+ One way is to find it,
+ drag it and drop it over here or you can click this little target thing and this will bring up all of the appropriate things that you can set for that option.
+ 
+\end_layout
+
+\begin_layout Standard
+In this case it's saying select a texture.
+ I can scroll down through,
+ find the moon texture,
+ select it and then close it.
+ Notice that the moon now is set as the texture for the albedo map of this material.
+ 
+\end_layout
+
+\begin_layout Standard
+Okay,
+ we've got our material created.
+ Now if I go over to the moon game object I can go down to the mesh renderer and hit the little target here which will bring up a select material window now.
+ 
+\end_layout
+
+\begin_layout Standard
+I can scroll down,
+ there's a bunch of default ones.
+ But I can find the one that we just created which is called the moon texture and close that.
+ 
+\end_layout
+
+\begin_layout Standard
+You could do this in many different ways.
+\end_layout
+
+\begin_layout Standard
+For example,
+ if I go to the earth and let's change the earth to be the moon,
+ I could just drag and drop it right there and it will change it there.
+\end_layout
+
+\begin_layout Standard
+As you can see in this case both the earth and the moon are using the same material right now.
+ 
+\end_layout
+
+\begin_layout Standard
+If I go back to the moon and change it,
+ let's say to the Jupiter texture,
+ and drag and drop it on there,
+ notice that it changed it both for the earth and for the moon.
+\end_layout
+
+\begin_layout Standard
+So,
+ if you change a material it's going to change it for all the game objects that use that material.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to just undo back a few steps.
+ Once again,
+ edit,
+ undo or you can do the undo history and it shows all of the history so I could just go back to maybe here before I modified the earth's material and modified the texture and so forth,
+ that is,
+ back to the step where the earth has the earth material and the moon has the moon material.
+ 
+\end_layout
+
+\begin_layout Standard
+Let's go to the sun material now and look at some additional properties here.
+ 
+\end_layout
+
+\begin_layout Standard
+What I want to do is make the sun a little emissive because,
+ as it's the sun,
+ it should be emitting light.
+ Being emissive means that the sun's surface will appear to emit light although it does not emit light that reflects on other surfaces.
+ 
+\end_layout
+
+\begin_layout Standard
+We'll talk more about lights later but for now we want the sun to appear like it's shining.
+ 
+\end_layout
+
+\begin_layout Standard
+If we go to the sun material and scroll down we can turn on emissive.
+ 
+\end_layout
+
+\begin_layout Standard
+When I turn it on I can set a texture here.
+ I''ll set it to the same texture as the sun by dragging and dropping the sun texture right there.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice that it immediately becomes bright.
+ We can also choose the color.
+ Clicking on this little color picker thing brings up the color picker.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to dial the intensity back quite a bit and set it to negative four and just set everything as it is then close that.
+ 
+\end_layout
+
+\begin_layout Standard
+Now if I turn off emissive and then turn it back on you can just see that it adds a little bit of light emitting from the sun.
+ Of course,
+ you could go back into the color and turn up the intensity or change the color of the emissiveness to have different effects.
+ 
+\end_layout
+
+\begin_layout Standard
+The last thing that we want to do in relationship to materials is make the scene look as if it's taking place in outer space.
+ 
+\end_layout
+
+\begin_layout Standard
+We can do this by creating a skybox material.
+ So create a new material and call it my skybox.
+ 
+\end_layout
+
+\begin_layout Standard
+Now notice that as you're creating these it doesn't create in the materials folder.
+ 
+\end_layout
+
+\begin_layout Standard
+For example,
+ suppose that or some reason it was down here in textures you could drag and drop it into materials.
+ You want all of your materials to be in the materials folder.
+ You want your textures to be in the textures folder and so forth.
+ 
+\end_layout
+
+\begin_layout Standard
+As I'm working I like to constantly open and close these things just to make sure that I can focus my eyes on what I need to focus on.
+ 
+\end_layout
+
+\begin_layout Standard
+We've got the skybox material that we just created.
+ There's a lot of different types of materials that you can create that are defined by the shader of the material.
+ 
+\end_layout
+
+\begin_layout Standard
+By default it starts with a standard shader but if I click this little dropdown I can pick from several different things.
+\end_layout
+
+\begin_layout Standard
+Notice there is a category for skybox so choose that.
+ There are several different types of skyboxes.
+ I'm going to choose the six-sided skybox.
+\end_layout
+
+\begin_layout Standard
+Based on the shader it will change the properties of the material.
+ 
+\end_layout
+
+\begin_layout Standard
+For the six-sided skybox material there are six textures that we need to define for the front,
+ back,
+ left,
+ right,
+ up and down.
+ 
+\end_layout
+
+\begin_layout Standard
+When we're inside a box looking out,
+ like inside a room,
+ there's the ceiling,
+ the floor and the walls.
+\end_layout
+
+\begin_layout Standard
+We need to set the material for that.
+ So we can target.
+ I can hit the little select here and then pick the appropriate material.
+ I'm going to pick the space texture.
+ You can have different textures for each side of the cube but I'm going to use the same one for all of them.
+ 
+\end_layout
+
+\begin_layout Standard
+If you tap this it will open where it is over in the project panel.
+ I'm going to simply drag and drop the same texture in all of these spots.
+ You could do this in multiple ways.
+ 
+\end_layout
+
+\begin_layout Standard
+Now the last thing I need to do is y set the skybox for the world.
+ Notice that there is a skybox here.
+ That's what the blue of the horizon is in the gray,
+ it's a default skybox that Unity provides for us.
+ 
+\end_layout
+
+\begin_layout Standard
+We need to figure out where to set that skybox.
+ 
+\end_layout
+
+\begin_layout Standard
+To set it click on the window menu which has a rendering option.
+ Within that there is a lighting sub option.
+ So window,
+ rendering,
+ lighting.
+ Select that to bring up the lighting panel.
+ 
+\end_layout
+
+\begin_layout Standard
+We set the skybox within the environment tab of the lighting panel.
+\end_layout
+
+\begin_layout Standard
+By default he default skybox is set as the skybox material.
+ So click the little target which will show all of the potential materials .
+ We've need to find ours to can choose the skybox.
+ I'll and close those windows.
+\end_layout
+
+\begin_layout Standard
+Voila,
+ we've got a solar system in outer space now.
+\end_layout
+
+\begin_layout Standard
+Our solar system now looks much more realistic.
+ 
+\end_layout
+
+\begin_layout Standard
+Material shaders and textures helped with this greatly.
+\end_layout
+
+\begin_layout Standard
+The last step in this is lighting which is the topic of our next video.
+\end_layout
+
+\end_body
+\end_document

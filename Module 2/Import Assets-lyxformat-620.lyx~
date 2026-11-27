@@ -1,0 +1,179 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Import Assets
+\end_layout
+
+\begin_layout Standard
+In this video,
+ we'll obtain and import the assets for our project.
+ You can think of assets as just files containing graphics,
+ sounds,
+ behaviors,
+ and more.
+ Our objectives will be to download the assets and import the assets into our Unity project.
+ To locate the assets for downloading,
+ just follow the link in the assignment.
+ I've already downloaded the Solar System Assets zip archive from the assignment.
+ It's in my Downloads folder here.
+ On Windows,
+ I need to extract the zip archive.
+ I do this by right-clicking on the zip archive and choosing Extract All.
+ So if I do that,
+ it asks where I want to store it.
+ I'm just going to open it up right here in the Downloads folder and extract that.
+ Now,
+ if you're on a Mac,
+ the operating system likely will auto-extract it when you first download it.
+ If not,
+ just double-click on the zip archive and it will extract it for you.
+ Okay,
+ now that we have the Solar System folder extracted,
+ let me double-click to open it and look inside of it.
+ You can see there's various subfolders for textures,
+ icons,
+ scripts,
+ and sounds.
+ If I go into one of these,
+ like Textures,
+ you can see there's a bunch of JPEG images.
+ Okay,
+ so these are all assets that we're going to bring into our project.
+ So let's now return to Unity,
+ and it's best if you could kind of reposition your windows so you can actually see your extracted files and then with the Unity interface behind it.
+ So one way to import these assets is you could simply drag them and drop them within the Projects tab here.
+ So,
+ for example,
+ I'm going to click on the Texture folder.
+ Then I'm going to hold the Shift key down and click on the Sounds folder.
+ So it'll select all of those subfolders,
+ and then I can basically drag these,
+ and I can drop them right on the Assets folder within the Unity interface.
+ And if I let go,
+ it's going to start the process of importing all of those assets into my project.
+ If I go back to Unity now,
+ but you can see now within my Assets folder,
+ I've got my Icons folder,
+ my Scenes,
+ my Scripts,
+ my Sounds,
+ and my Textures.
+ So we brought all of these in except for Scenes.
+ That was already there.
+ So if I open up Textures,
+ you can see I've got the various JPEG images here.
+ You can see little thumbnail previews of them here in the Editor.
+ Okay,
+ the Solar System assets are now imported into our Unity project,
+ and we're ready to start building our project.
+ But first,
+ we need to learn a little bit more about the Unity Editor,
+ and that is the topic of the next step.
+\end_layout
+
+\end_body
+\end_document

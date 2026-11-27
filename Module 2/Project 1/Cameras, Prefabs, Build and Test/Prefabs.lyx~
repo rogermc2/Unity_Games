@@ -1,0 +1,575 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Prefabs
+\end_layout
+
+\begin_layout Standard
+In this video,
+ we'll discuss the use of prefabs in Unity.
+\end_layout
+
+\begin_layout Standard
+You can think of a prefab as a template of a GameObject that you want to copy and use several times.
+\end_layout
+
+\begin_layout Standard
+Our objectives for this video will be to create a Comet GameObject,
+ turn it into a prefab and then spawn several Comets into the scene based on this prefab.
+\end_layout
+
+\begin_layout Standard
+We want to start by setting up a GameObject for our Comet.
+\end_layout
+
+\begin_layout Standard
+Let's create another sphere as we did before.
+ So I'll hit plus here in the hierarchy,
+ 3D Object,
+ Sphere which creates a sphere here and I'm going to name this Comet.
+\end_layout
+
+\begin_layout Standard
+I'm going to position this at negative 10 in the X,
+ 0,
+ 0,
+ 0 so that we can see it out here in the scene,
+ a little ways away from the sun,
+ 10 meters away.
+ 
+\end_layout
+
+\begin_layout Standard
+I'm going to set its scale at 0.1,
+ 0.1,
+ 0.1 because it's going to be a relatively small thing like the moon and I want to set the rotation on this from 0,
+ 0,
+ 0 to 0,
+ 100,
+ 0.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice that rotated the object where the Z-axis now is facing kind of from where it is to cut right between the sun and the camera.
+ 
+\end_layout
+
+\begin_layout Standard
+We're going to do add a script that we provided.
+\end_layout
+
+\begin_layout Standard
+Within the scripts folder there's a script called Projectile which will make this into a projectile basically projecting the the Comet GameObject forward down the Z-axis as the game plays.
+ 
+\end_layout
+
+\begin_layout Standard
+I'll drag and drop the projectile script onto the Comet and if you look at the inspector now you'll have the projectile script component.
+ 
+\end_layout
+
+\begin_layout Standard
+Notice there are a few properties.
+ There is a projectile speed which says the distance the projectile will move each second in meters.
+ 
+\end_layout
+
+\begin_layout Standard
+Then there is a destroy distance,
+ how far away from the main camera before destroying the projectile GameObject in meters and that's set by default to 20.
+ 
+\end_layout
+
+\begin_layout Standard
+So if I  play this now to demo the projectile,
+ you can see the Comet flying between the sun and the main camera.
+ And if I zoom out here,
+ it keeps flying,
+ flying,
+ flying,
+ and then eventually,
+ boom,
+ it goes away.
+ It gets destroyed when it's 20 meters away from that main camera.
+ Okay.
+ And you can see it actually goes away from the hierarchy as well.
+ But as soon as I hit stop,
+ it comes back.
+ Because remember,
+ any change that happens when playing gets reset back when you stop playing.
+ Okay.
+ And our Comet is back at negative 10 in the extraction here.
+ Okay.
+ Let's make this look a bit more like a Comet.
+ Right now,
+ it's just basically a white sphere.
+ So I'm going to attach a material to this.
+ And remember,
+ we've got these various textures of planets.
+ I didn't actually provide a Comet texture,
+ but we can repurpose one of these other textures.
+ I'm going to go ahead and use the Pluto texture.
+ And once again,
+ if you drag and drop a texture onto a game object,
+ it will create a new material.
+ So in materials now,
+ we should have a Pluto texture material.
+ And on the Comet,
+ the material property of the mesh render should be set to that Pluto texture.
+ And of course,
+ you can make your own texture or use a different one if you so choose.
+ Once again,
+ the projectile makes this fly across the screen.
+ One cool visual effect is to add what's called a trail renderer onto the game object.
+ So a trail would actually render behind this as it flies.
+ So with the Comet selected,
+ I'll go to the bottom of the inspector and click Add Component and choose Effects.
+ And one of the effects that Unity provides is actually a trail renderer.
+ So let me go ahead and select Trail Renderer.
+ And that adds the trail render component.
+ And you can click once again the question mark to read about all the different properties of that.
+ I'm going to modify a few as we go here.
+ So the first thing that we want to do is adjust the width over time.
+ It has a little keyframe point here,
+ and it's set to 1.
+ And I'm going to actually drag this down to 0.1,
+ as close as you can,
+ maybe 0.09.
+ And that's going to make the width of the renderer a little bit smaller than the scale of this current game object,
+ which remember,
+ we set it at 0.1,
+ 0.1,
+ 0.1.
+ And we want this to change over time because we want it to be sort of a little tail that starts wider and gets thinner.
+ So we can actually add a keyframe farther out here.
+ So if I come out here,
+ you know,
+ close to 0.5 and right click,
+ I can add a keyframe.
+ Notice I get a new keyframe there.
+ And I'm going to actually drag this all the way down to 0.
+ And notice the sort of two properties here.
+ The first one shows kind of how far along we are here.
+ And,
+ you know,
+ I want it around 0.30,
+ okay?
+ So once again,
+ we get a little curve here between those two anchor points.
+ The next thing that we want to set is the time.
+ This defines how long the tail of the trail renderer will be,
+ how long it'll last in seconds.
+ I'm going to set it to 2 for 2 seconds.
+ And now we can define various other properties to define,
+ you know,
+ what this will actually look like.
+ So one of those things is the color.
+ So if I click on this,
+ this brings up the gradient editor,
+ which we haven't seen before.
+ But we can actually specify two different things in our gradient.
+ At the top,
+ we can actually specify the alpha or the level of transparency.
+ So at the beginning of the trail renderer,
+ this first indicator,
+ I want it to be 255,
+ which means completely opaque.
+ And then at the end,
+ if I click the right top indicator,
+ I can set this to 0,
+ okay?
+ And that basically is rendered there,
+ the,
+ you know,
+ little checker pattern shows kind of the behind there.
+ So you can see it's going from pure white to completely transparent over time.
+ Once again,
+ it's a gradient.
+ And then the bottom,
+ we can set the color.
+ So the first indicator rather than white,
+ maybe I'll choose,
+ you know,
+ a yellow color.
+ And at the end,
+ you know,
+ maybe also choose,
+ you know,
+ a yellowish color,
+ you know,
+ whatever you want in terms of the color there.
+ Okay,
+ we've got our gradient set.
+ Let me go ahead and close that.
+ Lastly,
+ we need to set the material on this,
+ otherwise it won't render properly.
+ So notice there is a materials property here,
+ and it's not set to anything.
+ Let me go ahead and hit the little target here to bring up the possible materials that we can pick.
+ And you can always make these windows wider if you want to see more.
+ And Unity actually provides some default materials for you.
+ And one of them is called the default line material.
+ And this is what's typically used for a line renderer.
+ You can,
+ you know,
+ pick something different,
+ of course,
+ or you can make your own material as we did before.
+ I'm going to just go with the default line material that Unity provides.
+ And I'll go ahead and close that.
+ So let's go ahead now and play to see this effect.
+ And you can see it goes flying across,
+ it had its texture on it,
+ and you can see the trail renderer behind it.
+ Okay,
+ let's go ahead and stop that.
+ Let's add some sound to the comet.
+ So once again,
+ in our sounds folder,
+ we have a third sound called drone dark and scary.
+ Let me go ahead and preview that in the inspector.
+ Kind of sounds like a spaceship or something.
+ And I'll go ahead and drag and drop that onto the comet.
+ And of course,
+ that will create an audio source component at the bottom of the inspector,
+ set the audio clip accordingly.
+ You know,
+ I want this to loop,
+ so to play,
+ you know,
+ continually while the game object is in the scene.
+ Just like the earth,
+ I want to make this a spatial blend.
+ So let me go all the way from 2D to 3D for this.
+ And I can go ahead and also set some of the spatial properties.
+ So I'll set the minimum distance to one and the maximum distance maybe to 10.
+ And just as before,
+ you know,
+ at the maximum,
+ you could drag the last anchor all the way down to zero.
+ So you won't be able to hear it once it's over the maximum distance.
+ Okay,
+ let's go ahead and play again.
+ So we can both see our comet flying across with the trail renderer and we can hear it.
+ And since it's spatial,
+ you'll hear it from the left side or the right side from wherever the comet is.
+ Okay,
+ now we have our comet game object set up.
+ As I said in the introduction,
+ we actually want multiple comets in our world.
+ So this one comet game object will serve as a template for other comets.
+ Whenever we plan to have multiple game objects that are nearly identical,
+ we should make a prefab out of them.
+ Prefabs are essentially a template of a game object that you can use over and over again.
+ Prefabs are a game asset stored in your project,
+ just like sound files.
+ One way to create a prefab is to simply drag the game object out of the hierarchy and drop it in the project tab.
+ So let me do that.
+ Let me drag the comet and drop it in my assets.
+ Notice it created a new asset called comet.
+ And the prefab asset icon is actually a filled in cube.
+ Notice my cube over here turned blue because now it's based on a prefab rather than these other cubes are just game objects in the scene.
+ Now let's create a new folder on our assets to hold our prefabs.
+ You know,
+ when you're making games,
+ you might end up with lots of prefabs,
+ so it's nice to keep them organized.
+ So in my assets,
+ I'll right-click on the assets folder and create a folder,
+ and I'm going to name this prefabs.
+ And I'll go ahead and drag and drop the comet prefab into that subfolder,
+ and there it is.
+ So just to quickly show how prefabs work,
+ we can actually drag out a couple more comets into the scene now.
+ So I can drag this prefab out into the hierarchy and,
+ you know,
+ create a few comets and,
+ you know,
+ I could reposition them a little bit just so I've got several of them out here.
+ So I've got several game objects.
+ They're all essentially the same properties,
+ but notice I,
+ of course,
+ changed the transform of each so they're in a different location.
+ So they're based on that template,
+ but the template is being modified,
+ you know,
+ in each instance.
+ So I'm modifying the transform component.
+ And if I play this,
+ of course,
+ we're going to see lots of comets go flying across our world.
+ Kind of a cool effect there.
+ Let's go ahead and stop that.
+ Okay.
+ If you tap on the arrow to the right of the game object in the hierarchy,
+ so see these little arrows here?
+ Let me tap on one of these.
+ You actually go into prefab edit mode.
+ So now I'm actually editing the prefab.
+ So for example,
+ over in the inspector,
+ if I scroll down,
+ let me go to the trail renderer as an example and just pick on the color here.
+ And let's just change one of the colors,
+ the beginning color.
+ Let's change it to maybe a red just so we can see that difference and close it.
+ And since I'm editing the prefab itself,
+ when I exit out of prefab editing,
+ so I'll click this little arrow to go back to the normal hierarchy,
+ notice that each of these comets that were based on the prefab's color is now changed.
+ So they're all that red color,
+ okay?
+ Because these are all based on the prefab.
+ Now if you change the property of an individual game object,
+ it overrides the property of the prefab just for this one instance.
+ So for example,
+ on comet one here,
+ if I go to the color and let's change the color once again,
+ let's just go back to a yellow color,
+ close that.
+ You can see that color is different here for this game object.
+ And if I look at the other ones,
+ they're not.
+ They're based on the original prefab,
+ okay?
+ And you can kind of see the little indication.
+ This line here means that it's based on a prefab,
+ but there's a modification or an override for the prefab.
+ And in fact,
+ if you go to that comet one game object,
+ and if I scroll back to the top,
+ you can see,
+ you know,
+ the property that's changed here with this little blue line in the editor.
+ And if at the top of the inspector,
+ there's actually,
+ it indicates that it's based on a prefab here,
+ and they all would say the same thing,
+ but there's this overrides.
+ And if I click the dropdown here,
+ you can see what's actually changed is a property of the trail renderer.
+ Now one nice thing that you can do is you could,
+ you know,
+ try it out on an individual thing.
+ And if you like that change,
+ you could actually apply it or revert it.
+ So if I click revert,
+ it would go back to the red color.
+ But if I click apply,
+ which I'll do now,
+ it'll actually take that yellow color and then apply it back to the prefab,
+ which then gets basically applied back to all of the game objects that are based on that prefab.
+ So you can see the color now is yellow in the instance of all of these game objects.
+ Okay,
+ I actually want to have the comet spawn into the world over time.
+ So let's go ahead and delete all of the comet game objects in our scene right now.
+ So I can actually select one and then shift select the other and right click and choose delete to delete all of those game objects.
+ Now we actually want the comet to spawn over time out in our scene.
+ So I'm going to go ahead and create a new game object,
+ and I'm going to create a empty game object.
+ So an empty game object has a transform but doesn't have any rendering components,
+ so you don't actually see it.
+ So it has a position in space but no visual aspect.
+ And I'm going to name this my comet spawner.
+ And I'm going to set it kind of in the same position as I originally set that comet.
+ So I'll set it to negative 10,
+ 0,
+ 0,
+ and the rotation of 0,
+ 100,
+ 0.
+ So that's where we created that original comet.
+ In my scripts,
+ I actually have a spawner component right here,
+ a spawner script.
+ Let me drag and drop that on my CometSpawner,
+ and notice it attaches that spawner script component.
+ One of the properties is what prefab to spawn,
+ and of course,
+ we're going to spawn the CometPrefab,
+ so I can drag the actual prefab right there into that spot,
+ and then we can set a spawn time,
+ and this is in seconds,
+ so the default is every five seconds.
+ I'll just go with that.
+ For example,
+ you can play with other values there if you want.
+ So let's demo this.
+ So you can see no comet right away,
+ but after about five seconds,
+ it should fire off a projectile,
+ and here it comes.
+ Goes across the world,
+ and then after another five seconds,
+ it should fire another one.
+ So now we've got a spawner spawning these.
+ Notice the game objects come out here,
+ and they say kind of the name of the prefab with clone,
+ and then they fly across the screen.
+ Of course,
+ after they get so far away from the camera,
+ they destroy themselves.
+ So we see that happening there.
+ Let me go ahead and stop this.
+ As a final touch,
+ let's add the rotate around script on our spawner,
+ and set it to rotate around the sun.
+ So let me go ahead and do that.
+ Drag the rotate around script onto the comet spawner.
+ This way,
+ the comet will spawn in different locations around the sun,
+ but always be moving in toward the sun,
+ because it's rotating around the sun,
+ and it's gonna project down this Z axis.
+ And we can set the speed of the rotate around once again.
+ Let me set it to something like seven.
+ Feel free to try different properties.
+ So that's seven degrees per second.
+ And we need to also set the target to the sun.
+ So let me go ahead and set the target as sun.
+ So it's gonna rotate around the sun at seven degrees per second,
+ and let's go ahead and play to demo this.
+ Okay,
+ so you can see the spawner rotating around.
+ Every five seconds,
+ it's going to shoot a comet.
+ The comet comes through.
+ If you're really good,
+ you can actually click on it,
+ and then the camera will target it and follow it.
+ It's gonna follow it until it disappears,
+ at which point it will snap back to the sun,
+ which is the default target.
+ Okay,
+ so we've got a pretty dynamic scene here now with comets spawning all over the place every five seconds and zooming across our world.
+ Plus we've got the sun rotating and the earth rotating and the moon rotating around that.
+ Okay,
+ let's go ahead and stop.
+ And let's save our scene.
+ Prefabs are an important concept,
+ so let's review.
+ Once you set up a game object with all of its components,
+ you can convert it into a prefab.
+ A prefab is essentially a template game object.
+ With the prefab,
+ you can make many additional game objects.
+ The nice thing about game objects created from a prefab is that if you update the prefab,
+ it will automatically update all of the game objects built upon it.
+ Further,
+ you can customize a game object built from a prefab and then revert back to the prefab if you don't like the changes.
+ Or,
+ if you customize a game object built from a prefab,
+ you can apply the changes back to the prefab so that all the other game objects based on that prefab will be updated.
+ Prefabs are a very powerful tool when building games in Unity.
+ ♪♪
+\end_layout
+
+\end_body
+\end_document
