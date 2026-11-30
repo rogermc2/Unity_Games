@@ -174,8 +174,7 @@ Overall,
 \end_layout
 
 \begin_layout Standard
-So,
- both the size of the screen matters and the position of UI elements on the screen.
+Both the size of the screen and the position of UI elements on the screen matter.
  I'll click on our canvas game object.
  One of the most important things about a canvas is the canvas scaler.
  
@@ -262,13 +261,17 @@ In the case of a game object that we want to be based on the corner of the scree
 \end_layout
 
 \begin_layout Standard
-You can see it actually moved the anchor points from the center where it was before up into this top left corner.
+You can see that it moved the anchor points from the center where it was before up into the top left corner.
  Now that I've done that,
  because I held the alt key,
  it repositioned this game object.
  Right now it's at 0,
  0 from the anchor.
- If I go back to my move tool notice that when I move it off the edge a little bit the X is going up and if I move it down a little bit it's going below the anchor so it's going negative.
+ 
+\end_layout
+
+\begin_layout Standard
+If I go back to my move tool notice that when I move it off the edge a little bit the X is going up and if I move it down a little bit it's going below the anchor so it's going negative.
  So now this is based on that anchor position.
  
 \end_layout

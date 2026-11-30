@@ -256,13 +256,21 @@ Before we start fiddling with the canvas to get our UI set up we need to edit th
 
 \begin_layout Standard
 Notice that one of the components is called Standalone Input Module and there's a big warning at the top here that alerts us that we need to replace it with an input system UI input module which we need to do for the event system to work with the new Unity input system that we're using and set up earlier in the project.
- And we can just simply click this Replace button at the bottom,
- which will take care of that for us.
- Now,
- our event system should be set up correctly,
- and we've got a canvas game object that we'll use to create user interface within.
- And that is the topic of our next video.
- Let's go ahead and save our scene.
+ 
+\end_layout
+
+\begin_layout Standard
+We can just click the Replace button at the bottom which will take care of that for us.
+ 
+\end_layout
+
+\begin_layout Standard
+Now our event system should be set up correctly and we've got a canvas game object that we'll use to create a user interface within.
+ 
+\end_layout
+
+\begin_layout Standard
+That is the topic of our next video.
 \end_layout
 
 \end_body

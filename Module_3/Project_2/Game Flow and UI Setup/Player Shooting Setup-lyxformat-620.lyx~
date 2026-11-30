@@ -1,0 +1,367 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command bibtex
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes true
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Player Shooting Setup
+\end_layout
+
+\begin_layout Standard
+The player can now die,
+ but it isn't particularly fun to only get shot at.
+ So now we're going to give the player the ability to shoot back.
+ So back in our level 1 scene,
+ if you go to the scripts folder once again and look at shooting projectiles,
+ you can see that we have a shooting controller script.
+ And I'm gonna go ahead and drag and drop that on my player,
+ which of course if I click on the player I get a new component at the bottom of the inspector called shooting controller.
+ Now the shooting controller script component has various settings that we want to look at.
+ The first setting is the projectile prefab,
+ which is where we will put our projectile that we want to actually fire.
+ We'll do that in a moment.
+ There's also a projectile holder,
+ which is an optional game object that we can create to hold projectiles in the scene to keep the hierarchy clean.
+ We'll actually use that as well in a moment.
+ The next option is is player controlled checkbox.
+ This basically says is shooting player controlled or is it not,
+ like in the case of enemies.
+ This is of course gonna be player controlled,
+ so I want to turn that on.
+ And then the next option is what is the actual fire action.
+ So this once again is the binding of the action to the controls.
+ And we'll set that up here in a moment.
+ But just to finish out looking at the settings,
+ you can see there is a fire rate,
+ which is how fast the projectiles are fired.
+ If you wanted to fire slower,
+ you would increase that number.
+ And then a projectile spread,
+ which is how far apart the projectiles are potentially fired from each other.
+ And then the very last thing is a fire effect,
+ you know,
+ which is a game object that is spawned when we actually fire.
+ So we're gonna actually set up most of these things starting with the projectile.
+ So once again,
+ we've created a lot of these things for you,
+ and you can of course modify them later.
+ But within prefabs,
+ we have a projectiles subfolder.
+ So go ahead and open that,
+ and notice there is a player projectiles folder within that.
+ And here is our player projectile prefab.
+ Now if we drag and drop that on the projectile prefab spot,
+ that will specify that.
+ The next thing that we want to do is set up our fire action binding.
+ So let me go ahead and click plus here.
+ And I'll click add binding.
+ So I can specify a binding here.
+ And if we double click on no binding,
+ it opens up our ability to set a binding.
+ And I'm gonna click the little drop down under path as we've done before,
+ and go ahead and click on mouse,
+ and look at the various options.
+ I want to bind this to the left mouse button.
+ So let me go ahead and select that,
+ and you can see we've got that binding set.
+ And let's go ahead and enter play mode and see what we've got.
+ Okay,
+ my enemy is kind of close to me,
+ so it generally hits me before I can move out of its way.
+ We can resolve that later.
+ But notice now I can,
+ you know,
+ once again move,
+ and I can look.
+ And if I click the left mouse button,
+ I can actually fire.
+ And you can actually even aim at the enemy and destroy the enemy.
+ Now one thing to notice is we get a lot of game objects within our scene view as we're shooting.
+ So notice all of these player projectiles that are being created from that prefab,
+ and eventually they destroy themselves and go away.
+ Let me go ahead and exit the play mode.
+ And we want to create a projectile holder object.
+ So I'm gonna go ahead and in the hierarchy,
+ you know,
+ I can click the little plus.
+ You can also right-click kind of just out in open space within the hierarchy,
+ and it also brings up the ability to create things.
+ So either way.
+ And I'm gonna go ahead and create an empty game object,
+ and I'm going to name this my projectile holder.
+ And if we go back to the player,
+ remember one of the settings was the projectile holder,
+ and I can just drag and drop this on that property.
+ And now when I play,
+ when I'm shooting,
+ notice that we don't see all those shooting projectiles.
+ They're actually inside the projectile holder.
+ So if I click the little cascade to show it,
+ you can see them there.
+ Okay,
+ so it's kind of a way to hide all of those things within my hierarchy at the top level,
+ so it doesn't get,
+ you know,
+ super filled with things that are spawning out in the world.
+ Okay,
+ let's go ahead and stop.
+ Okay,
+ let's go ahead and stop.
+ Now when we fire lots of projectiles,
+ we don't completely flood our hierarchy with them.
+ Instead,
+ they get organized under our projectile holder game object.
+ Let's go ahead and save our scene.
+ That's almost everything set up for shooting,
+ except we would like an effect to be created when we fire.
+ So let's build one of those ourselves from our assets,
+ rather than use a prefab for that.
+ So just like before,
+ I want to create an empty game object to start.
+ So I'll right-click and choose Create Empty,
+ and I'm going to name this my PlayerFireEffect.
+ And we created the game object.
+ Right now,
+ it only has a transform component,
+ and I want to add a few other components based on scripts that we provided.
+ So let me click the Add Component.
+ One way to find scripts is to go down to Scripts,
+ and this is going to show,
+ you know,
+ kind of all the scripts alphabetical in the project.
+ If you know the name of the script,
+ you can just type it up in the search bar.
+ So I'm going to start typing Timed,
+ and we have a script called TimedObjectDestroyer.
+ I'm going to select that.
+ This script will destroy whatever game object is attached to it after a few seconds,
+ so our hierarchy doesn't get overwhelmed,
+ and our game doesn't get overwhelmed tracking,
+ you know,
+ potentially millions of game objects.
+ So you can see one of the settings is the lifetime of the object,
+ and this is currently set at 5 or 5 seconds.
+ So after 5 seconds,
+ it's going to destroy this game object,
+ and I'll just stick with the default for now.
+ Now I want to add one additional component.
+ Let me click on Add,
+ and I want to add an audio source,
+ so it actually plays a sound,
+ you know,
+ when the user fires a projectile.
+ So let me start by typing Audio,
+ and once again,
+ we're searching through things,
+ and we can see there's an AudioSource component,
+ which we've used in the past.
+ And once again,
+ the AudioSource component has various settings on it.
+ Once again,
+ you could always click the little question mark to look at the documentation on it.
+ For purposes of example,
+ I want to pick the audio clip,
+ and we provided various audio clips for you.
+ So once again,
+ in the Assets,
+ under Audio,
+ under Sound Effects,
+ you can see there is a player fire sound effect.
+ And let me go ahead and drag and drop that in the audio clip spot.
+ Now this sound effect,
+ we just want to play once,
+ so we do not want to loop,
+ so we won't check that,
+ as we've done in the past.
+ Notice there's this Play on Awake that's currently checked.
+ This lets Unity know that the AudioSource will play its sound as soon as it's created in the scene.
+ We do want that checked,
+ which is the default.
+ There's also a Volume setting,
+ of course,
+ which does what you would expect.
+ It controls how loud the sound is.
+ If you think the fire sound is too loud later,
+ you can go back and adjust this to be quieter.
+ I'm just going to leave it at the default for now.
+ There's also a Pitch setting,
+ which controls how high or low pitch the audio is played back at.
+ We're going to leave this at 1,
+ which is the default.
+ But you can try playing with this setting to see if you like the audio pitched up or pitched down,
+ for example.
+ That's one cool thing to control dynamically through code as well,
+ which we will do in a later project.
+ And once again,
+ we have the Spatial Blend property,
+ which is another important setting.
+ This controls how the audio is handled within the game space or within the scene.
+ Is it a 2D sound effect that doesn't matter how far it is from the audio listener?
+ Or is it a 3D sound where the distance actually matters?
+ Now,
+ since this is a 2D game,
+ we typically want to stick with 2D Spatial Blend in this sort of project.
+ So we'll go with the default there.
+ So now this game object is essentially set up.
+ If you click play,
+ we basically hear the shoot effect and then it will go away after about five seconds.
+ Of course,
+ we don't want this in our scene at the beginning.
+ We want it based on when the player actually fires,
+ clicking the left mouse button.
+ So we want to take this game object that we set up and turn it into a prefab.
+ So once again,
+ I will clean up what I'm looking at over here and go into Prefabs and go into Effects.
+ And I've got Player Effects.
+ And let me go ahead and drag and drop this game object out of the hierarchy into that subfolder.
+ And this will make it into a prefab.
+ So we've created a Player Effect prefab.
+ This is actually a file that's stored on disk within our assets.
+ And of course,
+ we still have the one out here.
+ So let me go ahead and right click on this and delete the original one that we created because we've now got a prefab created out of it.
+ And if I go back to the player and go to the bottom where we have our shooting controller,
+ the last option is the Fire Effect.
+ And I want to go ahead and drag the Player Fire Effect onto that setting.
+ And let's go ahead and enter play mode.
+ So now when I'm shooting,
+ you can hear the sound effect that plays and it actually creates all these prefabs as well.
+ And our script doesn't actually put them in the projectile holder.
+ That's something,
+ you know,
+ a modification you could do if you so chose at a later point.
+ Let's go ahead and stop.
+ And I'll go ahead and save the scene.
+ Now one last thing to do is to change the tag on our player game object.
+ Remember,
+ game object is going to have tags.
+ So if I click on the main camera,
+ the tag is set to main camera.
+ If I click on the player,
+ notice it's untagged.
+ So if I click on the little drop down here,
+ there's various tags that are pre-set up in Unity.
+ And one of those happens to be player because the player is,
+ of course,
+ an important thing.
+ So we want to choose the player tag for the player.
+ Now some of our scripts actually depend on this to help identify the player.
+ So we want this.
+ So let's click player in this case.
+ Now our player is basically set up.
+ And whenever we've set up a game object that we think we're going to use over and over again,
+ we want to turn it into a prefab often.
+ So once again,
+ within our prefab folder,
+ we don't have a player folder yet.
+ So let me go ahead and right click on prefabs and choose create and pick folder option.
+ And I'm going to name this player.
+ So we'll hold all of our player prefabs here.
+ And I'm just going to drag my player game object from the hierarchy and drop it right in that folder.
+ And that will create a player prefab that we can use perhaps in future scenes or levels.
+ And let's go ahead and save our scene once again.
+\end_layout
+
+\end_body
+\end_document

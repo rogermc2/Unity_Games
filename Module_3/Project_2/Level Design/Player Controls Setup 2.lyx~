@@ -213,29 +213,36 @@ You can see A buttons on different types of controllers but one of the options i
 
 \begin_layout Standard
 The third method is to just search through these.
- So I can click on keyboard and,
- you know,
- pick by location of key.
- Now if I scroll down,
- I can select the D.
- And notice it sets it to the D on the keyboard.
- And we've got our WASD set up,
+ I can click on the keyboard and pick by ehe location of a key.
+ If I scroll down I can select the D.
+ Notice that it sets it to the D on the keyboard.
+ 
+\end_layout
+
+\begin_layout Standard
+So we've got our WASD set up,
  W for up,
  S for down,
- A for left,
- and D for right.
- So we've got our control inputs binded to various actions here for our move action.
- Now if we enter play mode by hitting the play button,
- we now have our move action set up.
- So here in my game view,
- I'm going to go ahead and scale back to 1x.
- And if I hit W,
- notice I go up,
+ A for left and D for right.
+ We've got our control inputs bound to various actions for our move action.
+\end_layout
+
+\begin_layout Standard
+If we enter play mode by hitting the play button we now have our move action set up.
+ 
+\end_layout
+
+\begin_layout Standard
+Here in my game view I'm going to scale it back to 1x.
+ Then,
+ if I hit W I go up,
  S to go down.
- If I hit A or D,
- I can now have control over the player.
- And once again,
- we can see we're getting an error here on the look action.
+ If I hit A or D I can now have control over the player.
+ 
+\end_layout
+
+\begin_layout Standard
+We can see we're getting an error here on the look action.
  If I click on that,
  we can look at the console window because we dealt with the move action but not yet the look action.
  So let's go ahead and close this and stop playing.

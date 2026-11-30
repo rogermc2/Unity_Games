@@ -245,11 +245,16 @@ Here in my game view I'm going to scale it back to 1x.
 We can see we're getting an error here on the look action.
  If I click on that,
  we can look at the console window because we dealt with the move action but not yet the look action.
- So let's go ahead and close this and stop playing.
- Before further ado,
- let's just save our scene so we don't lose any work if something happens.
- Now we must assign a binding for our look action.
- So let's go down on the player and look at the look action.
+ 
+\end_layout
+
+\begin_layout Standard
+So let's close this and stop playing.
+ 
+\end_layout
+
+\begin_layout Standard
+Now we must assign a binding for our look action so  go down on the player and look at the look action.
  And just like we did before,
  we'll hit the plus key.
  And we're going to select add binding.

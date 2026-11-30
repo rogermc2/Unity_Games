@@ -174,8 +174,7 @@ Overall,
 \end_layout
 
 \begin_layout Standard
-So,
- both the size of the screen matters and the position of UI elements on the screen.
+Both the size of the screen and the position of UI elements on the screen matter.
  I'll click on our canvas game object.
  One of the most important things about a canvas is the canvas scaler.
  
@@ -340,8 +339,11 @@ Our little pivot points are shown right there and the position is 0,
 These pivot points are based on the parent game object.
  So the parent of the pause screen is the canvas.
  But if I go to the title the parent of this is the pause screen and its anchor points or its pivot points are the center of the pause screen.
- But if I always want the pause title to be toward the top center of the screen,
- I can do the same thing using this little tool here.
+ 
+\end_layout
+
+\begin_layout Standard
+If I always want the pause title to be toward the top center of the screen I can do the same thing using this little tool here.
  I could go to the top center.
  Once again,
  maybe hold down the shift and the alt.

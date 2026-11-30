@@ -115,7 +115,7 @@ Our game is nearly playable but we don't yet have the ability to win the game.
 \end_layout
 
 \begin_layout Standard
-If you're in the main menu scene switch to the level 1 scene and enter the play mode.
+If you're in the main menu scene switch to the level 1 scene and enter  play mode.
  Notice that in the console we get a warning message which says there are 10 enemies to defeat but only one enemy found at start.
  The level cannot be completed.
  We wrote our scripts in a way that detects common issues and output messages into the console and this is one of those such messages.
@@ -206,9 +206,12 @@ I'm going to rename my canvas to in-game UI so that it's got a logical name then
 \end_layout
 
 \begin_layout Standard
-So in our prefab folder we've got a UI folder and I'll  drag in the in-game UI right there.
- And now I've got a prefab created for the in-game UI.
- And let's go ahead and save our scene.
+So in our prefab folder we've got a UI folder and I'll drag in the in-game UI right there and now I've got a prefab created for the in-game UI.
+ 
+\end_layout
+
+\begin_layout Standard
+Go ahead and save our scene.
 \end_layout
 
 \end_body
