@@ -6,6 +6,7 @@ public class PlayerController2D : MonoBehaviour
 {
     // Public variables
     public float speed = 5f; // The speed at which the player moves
+    public float jumpForce = 5f;
     public bool canMoveDiagonally = true; // Controls whether the player can move diagonally
     
     public InputActionReference moveAction;
